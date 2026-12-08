@@ -1,0 +1,138 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2009.vpi";
+S_0000017e749b6130 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0000017e74979120 .scope module, "tb_field_add" "tb_field_add" 3 1;
+ .timescale 0 0;
+P_0000017e749b5330 .param/l "P" 1 3 7, C4<11000001100100010011100111001011100001001100011010000000101001101110000101000001000101101101101000000110000001010110000101110100101000001100111110100001001000011110011011100101110000100100010100001111100001111101011001001111110000000000000000000000000001>;
+v0000017e74a1d970_0 .var "a", 253 0;
+v0000017e74a1dc90_0 .var "b", 253 0;
+v0000017e74a1e410_0 .net "result", 253 0, L_0000017e74a1dfb0;  1 drivers
+S_0000017e749be3c0 .scope module, "uut" "field_add" 3 9, 4 1 0, S_0000017e74979120;
+ .timescale 0 0;
+    .port_info 0 /INPUT 254 "a";
+    .port_info 1 /INPUT 254 "b";
+    .port_info 2 /OUTPUT 254 "result";
+P_0000017e749b5ab0 .param/l "P" 1 4 7, C4<11000001100100010011100111001011100001001100011010000000101001101110000101000001000101101101101000000110000001010110000101110100101000001100111110100001001000011110011011100101110000100100010100001111100001111101011001001111110000000000000000000000000001>;
+L_0000017e74a1e898 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000017e749be660_0 .net/2u *"_ivl_0", 0 0, L_0000017e74a1e898;  1 drivers
+v0000017e749934b0_0 .net *"_ivl_12", 0 0, L_0000017e74a1d8d0;  1 drivers
+v0000017e74993820_0 .net *"_ivl_14", 254 0, L_0000017e74a1e230;  1 drivers
+v0000017e749b6490_0 .net *"_ivl_17", 253 0, L_0000017e74a1e550;  1 drivers
+v0000017e749792b0_0 .net *"_ivl_18", 254 0, L_0000017e74a1e4b0;  1 drivers
+v0000017e74992ce0_0 .net *"_ivl_2", 254 0, L_0000017e74a1ddd0;  1 drivers
+L_0000017e74a1e970 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000017e74992d80_0 .net *"_ivl_21", 0 0, L_0000017e74a1e970;  1 drivers
+v0000017e74992e20_0 .net *"_ivl_22", 254 0, L_0000017e74a1e730;  1 drivers
+L_0000017e74a1e8e0 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000017e74992ec0_0 .net/2u *"_ivl_4", 0 0, L_0000017e74a1e8e0;  1 drivers
+v0000017e74992f60_0 .net *"_ivl_6", 254 0, L_0000017e74a1e5f0;  1 drivers
+v0000017e74a1de70_0 .net "a", 253 0, v0000017e74a1d970_0;  1 drivers
+v0000017e74a1e690_0 .net "b", 253 0, v0000017e74a1dc90_0;  1 drivers
+L_0000017e74a1e928 .functor BUFT 1, C4<011000001100100010011100111001011100001001100011010000000101001101110000101000001000101101101101000000110000001010110000101110100101000001100111110100001001000011110011011100101110000100100010100001111100001111101011001001111110000000000000000000000000001>, C4<0>, C4<0>, C4<0>;
+v0000017e74a1e370_0 .net "modulus_extended", 254 0, L_0000017e74a1e928;  1 drivers
+v0000017e74a1e2d0_0 .net "result", 253 0, L_0000017e74a1dfb0;  alias, 1 drivers
+v0000017e74a1da10_0 .net "sum", 254 0, L_0000017e74a1df10;  1 drivers
+L_0000017e74a1ddd0 .concat [ 254 1 0 0], v0000017e74a1d970_0, L_0000017e74a1e898;
+L_0000017e74a1e5f0 .concat [ 254 1 0 0], v0000017e74a1dc90_0, L_0000017e74a1e8e0;
+L_0000017e74a1df10 .arith/sum 255, L_0000017e74a1ddd0, L_0000017e74a1e5f0;
+L_0000017e74a1d8d0 .cmp/ge 255, L_0000017e74a1df10, L_0000017e74a1e928;
+L_0000017e74a1e230 .arith/sub 255, L_0000017e74a1df10, L_0000017e74a1e928;
+L_0000017e74a1e550 .part L_0000017e74a1df10, 0, 254;
+L_0000017e74a1e4b0 .concat [ 254 1 0 0], L_0000017e74a1e550, L_0000017e74a1e970;
+L_0000017e74a1e730 .functor MUXZ 255, L_0000017e74a1e4b0, L_0000017e74a1e230, L_0000017e74a1d8d0, C4<>;
+L_0000017e74a1dfb0 .part L_0000017e74a1e730, 0, 254;
+    .scope S_0000017e74979120;
+T_0 ;
+    %pushi/vec4 1, 0, 254;
+    %store/vec4 v0000017e74a1d970_0, 0, 254;
+    %pushi/vec4 2, 0, 254;
+    %store/vec4 v0000017e74a1dc90_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000017e74a1e410_0;
+    %cmpi/ne 3, 0, 254;
+    %jmp/0xz  T_0.0, 6;
+    %vpi_call/w 3 15 "$fatal", 32'sb00000000000000000000000000000001, "Test 1 failed" {0 0 0};
+T_0.0 ;
+    %vpi_call/w 3 16 "$display", "Test 1 passed: 1 + 2 = 3" {0 0 0};
+    %pushi/vec4 3247520203, 0, 32;
+    %concati/vec4 2227601574, 0, 32;
+    %concati/vec4 3779139290, 0, 32;
+    %concati/vec4 3232509588, 0, 37;
+    %concati/vec4 3483443686, 0, 35;
+    %concati/vec4 3854714127, 0, 32;
+    %concati/vec4 2278969280, 0, 32;
+    %concati/vec4 0, 0, 22;
+    %store/vec4 v0000017e74a1d970_0, 0, 254;
+    %pushi/vec4 1, 0, 254;
+    %store/vec4 v0000017e74a1dc90_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000017e74a1e410_0;
+    %cmpi/ne 0, 0, 254;
+    %jmp/0xz  T_0.2, 6;
+    %vpi_call/w 3 21 "$fatal", 32'sb00000000000000000000000000000001, "Test 2 failed" {0 0 0};
+T_0.2 ;
+    %vpi_call/w 3 22 "$display", "Test 2 passed: (P-1) + 1 = 0" {0 0 0};
+    %pushi/vec4 3247520203, 0, 32;
+    %concati/vec4 2227601574, 0, 32;
+    %concati/vec4 3779139290, 0, 32;
+    %concati/vec4 3232509588, 0, 37;
+    %concati/vec4 3483443686, 0, 35;
+    %concati/vec4 3854714127, 0, 32;
+    %concati/vec4 2278969280, 0, 32;
+    %concati/vec4 0, 0, 22;
+    %store/vec4 v0000017e74a1d970_0, 0, 254;
+    %pushi/vec4 3247520203, 0, 32;
+    %concati/vec4 2227601574, 0, 32;
+    %concati/vec4 3779139290, 0, 32;
+    %concati/vec4 3232509588, 0, 37;
+    %concati/vec4 3483443686, 0, 35;
+    %concati/vec4 3854714127, 0, 32;
+    %concati/vec4 2278969280, 0, 32;
+    %concati/vec4 0, 0, 22;
+    %store/vec4 v0000017e74a1dc90_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000017e74a1e410_0;
+    %pushi/vec4 3247520203, 0, 32;
+    %concati/vec4 2227601574, 0, 32;
+    %concati/vec4 3779139290, 0, 32;
+    %concati/vec4 3232509588, 0, 37;
+    %concati/vec4 3483443686, 0, 35;
+    %concati/vec4 3854714127, 0, 32;
+    %concati/vec4 2278969279, 0, 32;
+    %concati/vec4 4194303, 0, 22;
+    %cmp/ne;
+    %jmp/0xz  T_0.4, 6;
+    %vpi_call/w 3 27 "$fatal", 32'sb00000000000000000000000000000001, "Test 3 failed" {0 0 0};
+T_0.4 ;
+    %vpi_call/w 3 28 "$display", "Test 3 passed: (P-1) + (P-1) = P-2" {0 0 0};
+    %pushi/vec4 0, 0, 254;
+    %store/vec4 v0000017e74a1d970_0, 0, 254;
+    %pushi/vec4 0, 0, 254;
+    %store/vec4 v0000017e74a1dc90_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000017e74a1e410_0;
+    %cmpi/ne 0, 0, 254;
+    %jmp/0xz  T_0.6, 6;
+    %vpi_call/w 3 33 "$fatal", 32'sb00000000000000000000000000000001, "Test 4 failed" {0 0 0};
+T_0.6 ;
+    %vpi_call/w 3 34 "$display", "Test 4 passed: 0 + 0 = 0" {0 0 0};
+    %vpi_call/w 3 36 "$display", "All BN254 field addition tests passed!" {0 0 0};
+    %vpi_call/w 3 37 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    ".\rtl\testbench\tb_field_add.v";
+    ".\rtl\field_add.v";

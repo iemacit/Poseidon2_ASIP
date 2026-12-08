@@ -1,0 +1,104 @@
+module poseidon2_iterative_core (
+    input wire clk,
+    input wire rst_n,
+    input wire start,
+
+    input wire [253:0] in0,
+    input wire [253:0] in1,
+    input wire [253:0] in2,
+
+    output reg [253:0] out0,
+    output reg [253:0] out1,
+    output reg [253:0] out2,
+
+    output reg busy,
+    output reg done
+);
+
+    reg [5:0] round_index;
+    reg [253:0] state0, state1, state2;
+
+    wire [253:0] init0, init1, init2;
+    wire [253:0] rc0, rc1, rc2;
+
+    wire [253:0] next0, next1, next2;
+    wire is_partial;
+
+    poseidon2_external_linear initial_linear (
+        .x0(in0),
+        .x1(in1),
+        .x2(in2),
+        .y0(init0),
+        .y1(init1),
+        .y2(init2)
+    );
+
+    poseidon2_round_constants constants_unit (
+        .round_index(round_index),
+        .rc0(rc0),
+        .rc1(rc1),
+        .rc2(rc2)
+    );
+
+    assign is_partial =
+        (round_index >= 6'd4) && (round_index < 6'd60);
+
+    poseidon2_round_unit round_unit (
+        .x0(state0),
+        .x1(state1),
+        .x2(state2),
+        .rc0(rc0),
+        .rc1(rc1),
+        .rc2(rc2),
+        .is_partial(is_partial),
+        .y0(next0),
+        .y1(next1),
+        .y2(next2)
+    );
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            state0 <= 254'd0;
+            state1 <= 254'd0;
+            state2 <= 254'd0;
+
+            out0 <= 254'd0;
+            out1 <= 254'd0;
+            out2 <= 254'd0;
+
+            round_index <= 6'd0;
+            busy <= 1'b0;
+            done <= 1'b0;
+        end
+        else begin
+            done <= 1'b0;
+
+            if (start && !busy) begin
+                state0 <= init0;
+                state1 <= init1;
+                state2 <= init2;
+
+                round_index <= 6'd0;
+                busy <= 1'b1;
+            end
+            else if (busy) begin
+                state0 <= next0;
+                state1 <= next1;
+                state2 <= next2;
+
+                if (round_index == 6'd63) begin
+                    out0 <= next0;
+                    out1 <= next1;
+                    out2 <= next2;
+
+                    busy <= 1'b0;
+                    done <= 1'b1;
+                end
+                else begin
+                    round_index <= round_index + 1'b1;
+                end
+            end
+        end
+    end
+
+endmodule

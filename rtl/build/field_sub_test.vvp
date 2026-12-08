@@ -1,0 +1,121 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2009.vpi";
+S_0000028a21b8d000 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0000028a21b4b8f0 .scope module, "tb_field_sub" "tb_field_sub" 3 1;
+ .timescale 0 0;
+P_0000028a21b4a490 .param/l "P" 1 3 7, C4<11000001100100010011100111001011100001001100011010000000101001101110000101000001000101101101101000000110000001010110000101110100101000001100111110100001001000011110011011100101110000100100010100001111100001111101011001001111110000000000000000000000000001>;
+v0000028a21bf6c20_0 .var "a", 253 0;
+v0000028a21bf64a0_0 .var "b", 253 0;
+v0000028a21bf6860_0 .net "result", 253 0, L_0000028a21bf6220;  1 drivers
+S_0000028a21ba7fe0 .scope module, "uut" "field_sub" 3 9, 4 1 0, S_0000028a21b4b8f0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 254 "a";
+    .port_info 1 /INPUT 254 "b";
+    .port_info 2 /OUTPUT 254 "result";
+P_0000028a21b49a90 .param/l "P" 1 4 7, C4<11000001100100010011100111001011100001001100011010000000101001101110000101000001000101101101101000000110000001010110000101110100101000001100111110100001001000011110011011100101110000100100010100001111100001111101011001001111110000000000000000000000000001>;
+L_0000028a21bf6f68 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000028a21b634b0_0 .net/2u *"_ivl_0", 0 0, L_0000028a21bf6f68;  1 drivers
+v0000028a21b63820_0 .net *"_ivl_10", 0 0, L_0000028a21bf62c0;  1 drivers
+v0000028a21b8c9e0_0 .net *"_ivl_12", 254 0, L_0000028a21bf6540;  1 drivers
+v0000028a21b8ca80_0 .net *"_ivl_14", 254 0, L_0000028a21bf60e0;  1 drivers
+v0000028a21ba8170_0 .net *"_ivl_16", 254 0, L_0000028a21bf6ae0;  1 drivers
+L_0000028a21bf6fb0 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000028a21ba8210_0 .net/2u *"_ivl_4", 0 0, L_0000028a21bf6fb0;  1 drivers
+v0000028a21b62ce0_0 .net "a", 253 0, v0000028a21bf6c20_0;  1 drivers
+v0000028a21b62d80_0 .net "a_ext", 254 0, L_0000028a21bf6180;  1 drivers
+v0000028a21b62e20_0 .net "b", 253 0, v0000028a21bf64a0_0;  1 drivers
+v0000028a21b62ec0_0 .net "b_ext", 254 0, L_0000028a21bf6040;  1 drivers
+v0000028a21b62f60_0 .net "diff", 254 0, L_0000028a21bf67c0;  1 drivers
+L_0000028a21bf6ff8 .functor BUFT 1, C4<011000001100100010011100111001011100001001100011010000000101001101110000101000001000101101101101000000110000001010110000101110100101000001100111110100001001000011110011011100101110000100100010100001111100001111101011001001111110000000000000000000000000001>, C4<0>, C4<0>, C4<0>;
+v0000028a21b63000_0 .net "p_ext", 254 0, L_0000028a21bf6ff8;  1 drivers
+v0000028a21bf6b80_0 .net "result", 253 0, L_0000028a21bf6220;  alias, 1 drivers
+L_0000028a21bf6180 .concat [ 254 1 0 0], v0000028a21bf6c20_0, L_0000028a21bf6f68;
+L_0000028a21bf6040 .concat [ 254 1 0 0], v0000028a21bf64a0_0, L_0000028a21bf6fb0;
+L_0000028a21bf62c0 .cmp/ge 254, v0000028a21bf6c20_0, v0000028a21bf64a0_0;
+L_0000028a21bf6540 .arith/sub 255, L_0000028a21bf6180, L_0000028a21bf6040;
+L_0000028a21bf60e0 .arith/sum 255, L_0000028a21bf6180, L_0000028a21bf6ff8;
+L_0000028a21bf6ae0 .arith/sub 255, L_0000028a21bf60e0, L_0000028a21bf6040;
+L_0000028a21bf67c0 .functor MUXZ 255, L_0000028a21bf6ae0, L_0000028a21bf6540, L_0000028a21bf62c0, C4<>;
+L_0000028a21bf6220 .part L_0000028a21bf67c0, 0, 254;
+    .scope S_0000028a21b4b8f0;
+T_0 ;
+    %pushi/vec4 5, 0, 254;
+    %store/vec4 v0000028a21bf6c20_0, 0, 254;
+    %pushi/vec4 3, 0, 254;
+    %store/vec4 v0000028a21bf64a0_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000028a21bf6860_0;
+    %cmpi/ne 2, 0, 254;
+    %jmp/0xz  T_0.0, 6;
+    %vpi_call/w 3 15 "$fatal", 32'sb00000000000000000000000000000001, "Test 1 failed" {0 0 0};
+T_0.0 ;
+    %vpi_call/w 3 16 "$display", "Test 1 passed: 5 - 3 = 2" {0 0 0};
+    %pushi/vec4 3, 0, 254;
+    %store/vec4 v0000028a21bf6c20_0, 0, 254;
+    %pushi/vec4 5, 0, 254;
+    %store/vec4 v0000028a21bf64a0_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000028a21bf6860_0;
+    %pushi/vec4 3247520203, 0, 32;
+    %concati/vec4 2227601574, 0, 32;
+    %concati/vec4 3779139290, 0, 32;
+    %concati/vec4 3232509588, 0, 37;
+    %concati/vec4 3483443686, 0, 35;
+    %concati/vec4 3854714127, 0, 32;
+    %concati/vec4 2278969279, 0, 32;
+    %concati/vec4 4194303, 0, 22;
+    %cmp/ne;
+    %jmp/0xz  T_0.2, 6;
+    %vpi_call/w 3 21 "$fatal", 32'sb00000000000000000000000000000001, "Test 2 failed" {0 0 0};
+T_0.2 ;
+    %vpi_call/w 3 22 "$display", "Test 2 passed: 3 - 5 = P-2" {0 0 0};
+    %pushi/vec4 7, 0, 254;
+    %store/vec4 v0000028a21bf6c20_0, 0, 254;
+    %pushi/vec4 7, 0, 254;
+    %store/vec4 v0000028a21bf64a0_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000028a21bf6860_0;
+    %cmpi/ne 0, 0, 254;
+    %jmp/0xz  T_0.4, 6;
+    %vpi_call/w 3 27 "$fatal", 32'sb00000000000000000000000000000001, "Test 3 failed" {0 0 0};
+T_0.4 ;
+    %vpi_call/w 3 28 "$display", "Test 3 passed: 7 - 7 = 0" {0 0 0};
+    %pushi/vec4 0, 0, 254;
+    %store/vec4 v0000028a21bf6c20_0, 0, 254;
+    %pushi/vec4 1, 0, 254;
+    %store/vec4 v0000028a21bf64a0_0, 0, 254;
+    %delay 10, 0;
+    %load/vec4 v0000028a21bf6860_0;
+    %pushi/vec4 3247520203, 0, 32;
+    %concati/vec4 2227601574, 0, 32;
+    %concati/vec4 3779139290, 0, 32;
+    %concati/vec4 3232509588, 0, 37;
+    %concati/vec4 3483443686, 0, 35;
+    %concati/vec4 3854714127, 0, 32;
+    %concati/vec4 2278969280, 0, 32;
+    %concati/vec4 0, 0, 22;
+    %cmp/ne;
+    %jmp/0xz  T_0.6, 6;
+    %vpi_call/w 3 33 "$fatal", 32'sb00000000000000000000000000000001, "Test 4 failed" {0 0 0};
+T_0.6 ;
+    %vpi_call/w 3 34 "$display", "Test 4 passed: 0 - 1 = P-1" {0 0 0};
+    %vpi_call/w 3 36 "$display", "All BN254 field subtraction tests passed!" {0 0 0};
+    %vpi_call/w 3 37 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    ".\rtl\testbench\tb_field_sub.v";
+    ".\rtl\field_sub.v";
