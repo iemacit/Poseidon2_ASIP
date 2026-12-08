@@ -1,0 +1,9 @@
+﻿{
+  "python_version": "3.11.1",
+  "host_cpu": "Intel Core i7-11600H",
+  "host_cpu_frequency": "2.90 GHz",
+  "host_architecture": "x86-64",
+  "benchmark_average_us": 240.20,
+  "benchmark_minimum_us": 234.67,
+  "benchmark_throughput": 4163.15
+}

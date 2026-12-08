@@ -1,0 +1,16 @@
+{
+    "project": "Poseidon2_ASIP",
+    "implementation": "Montgomery Iterative Core",
+    "field": "BN254",
+    "state_width": 3,
+    "total_rounds": 64,
+    "full_rounds": 8,
+    "partial_rounds": 56,
+    "sbox": "x^5",
+    "input": ["0", "1", "2"],
+    "clock_cycles": 82816,
+    "python_reference_match": true,
+    "simulation_status": "PASS",
+    "tool": "Icarus Verilog",
+    "optimization_status": "Baseline"
+}

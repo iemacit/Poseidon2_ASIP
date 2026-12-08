@@ -1,0 +1,21 @@
+{
+    "project": "Poseidon2_ASIP",
+    "implementation": "Fast Montgomery Iterative Core",
+    "field": "BN254",
+    "state_width": 3,
+    "total_rounds": 64,
+    "full_rounds": 8,
+    "partial_rounds": 56,
+    "sbox": "x^5",
+    "input": ["0", "1", "2"],
+    "clock_cycles": 41856,
+    "previous_clock_cycles": 82816,
+    "cycles_saved": 40960,
+    "cycle_reduction_percent": 49.46,
+    "cycle_based_speedup": 1.978,
+    "python_reference_match": true,
+    "simulation_status": "PASS",
+    "tool": "Icarus Verilog",
+    "multiplier_architecture": "Radix-4 unrolled Montgomery",
+    "optimization_status": "Fast RTL baseline"
+}

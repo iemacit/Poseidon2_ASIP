@@ -1,0 +1,14 @@
+﻿{
+    "project":  "Poseidon2_ASIP",
+    "implementation":  "Poseidon2 RV64 Decoder Random Test",
+    "vector_source":  "Poseidon2 Sponge Python reference vectors",
+    "total_tests":  100,
+    "passed_tests":  100,
+    "failed_tests":  0,
+    "success_rate_percent":  100,
+    "maximum_message_elements":  16,
+    "last_test_cycles":  376734,
+    "python_reference_match":  true,
+    "simulation_status":  "PASS",
+    "tool":  "Icarus Verilog"
+}

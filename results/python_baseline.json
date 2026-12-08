@@ -1,0 +1,15 @@
+﻿{
+  "algorithm": "Poseidon2",
+  "field": "BN254",
+  "state_width": 3,
+  "sbox": "x^5",
+  "full_rounds": 8,
+  "partial_rounds": 56,
+  "input": [0, 1, 2],
+  "iterations_per_repeat": 1000,
+  "repeats": 5,
+  "average_time_us": 240.20,
+  "minimum_time_us": 234.67,
+  "throughput_per_second": 4163.15,
+  "implementation": "Python reference"
+}

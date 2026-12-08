@@ -1,0 +1,23 @@
+﻿{
+    "project":  "Poseidon2_ASIP",
+    "implementation":  "Poseidon2 Sponge Core",
+    "field":  "BN254",
+    "state_width":  3,
+    "rate":  2,
+    "capacity":  1,
+    "sbox":  "x^5",
+    "total_rounds":  64,
+    "full_rounds":  8,
+    "partial_rounds":  56,
+    "total_tests":  100,
+    "passed_tests":  100,
+    "failed_tests":  0,
+    "success_rate_percent":  100,
+    "maximum_message_elements":  16,
+    "maximum_observed_cycles":  376731,
+    "python_reference_match":  true,
+    "simulation_status":  "PASS",
+    "tool":  "Icarus Verilog",
+    "padding":  "Custom: append field element 1, then zero-pad to rate 2",
+    "optimization":  "Radix-4 unrolled Montgomery multiplication"
+}

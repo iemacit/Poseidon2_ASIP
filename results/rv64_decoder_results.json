@@ -1,0 +1,24 @@
+﻿{
+    "project":  "Poseidon2_ASIP",
+    "implementation":  "Poseidon2 RV64 Decoder and Accelerator",
+    "custom_opcode":  "0x0B (CUSTOM_0)",
+    "supported_commands":  [
+                               "P2LOAD",
+                               "P2CFG",
+                               "P2START",
+                               "P2WAIT",
+                               "P2READ"
+                           ],
+    "test_message":  [
+                         1,
+                         2
+                     ],
+    "expected_hash":  "19a4b62a3ec1c18d26e06c4ccb89cfd4cc36424b4c76f51cc7af393b41acca4e",
+    "total_tests":  16,
+    "passed_tests":  16,
+    "failed_tests":  0,
+    "success_rate_percent":  100,
+    "python_reference_match":  true,
+    "simulation_status":  "PASS",
+    "tool":  "Icarus Verilog"
+}
