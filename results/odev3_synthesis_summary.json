@@ -1,0 +1,14 @@
+{
+  "tool": "Yosys 0.52",
+  "top_module": "poseidon2_rv64_decoder",
+  "hierarchical_generic_cells": 212124,
+  "dffe_cells": 19213,
+  "dff_cells": 18,
+  "total_dffe_dff_register_cells": 19231,
+  "memories": 0,
+  "memory_bits": 0,
+  "processes": 0,
+  "check_problems": 0,
+  "status": "PASS",
+  "scope": "Generic synthesis and structural checks; not FPGA-specific mapping, timing, or power analysis"
+}

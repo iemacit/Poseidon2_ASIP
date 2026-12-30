@@ -1,0 +1,34 @@
+======================================
+POSEIDON2 RV64 DECODER FULL TEST
+======================================
+PASS: P2LOAD element 0 (4 chunks)
+PASS: P2LOAD element 1 (4 chunks)
+PASS: P2CFG
+--------------------------------------
+DEBUG: LOADED MESSAGE
+Message element 0 = 0000000000000000000000000000000000000000000000000000000000000001
+Message element 1 = 0000000000000000000000000000000000000000000000000000000000000002
+--------------------------------------
+PASS: Illegal instruction detection
+PASS: P2START accepted
+Poseidon2 Sponge calculation started...
+PASS: Sponge calculation completed
+DEBUG: INTERNAL SPONGE HASH
+Internal hash = 19a4b62a3ec1c18d26e06c4ccb89cfd4cc36424b4c76f51cc7af393b41acca4e
+PASS: P2WAIT
+PASS: P2READ chunk 0
+PASS: P2READ chunk 1
+PASS: P2READ chunk 2
+PASS: P2READ chunk 3
+--------------------------------------
+Expected: 19a4b62a3ec1c18d26e06c4ccb89cfd4cc36424b4c76f51cc7af393b41acca4e
+Actual:   19a4b62a3ec1c18d26e06c4ccb89cfd4cc36424b4c76f51cc7af393b41acca4e
+--------------------------------------
+SUCCESS: HASH OUTPUT MATCHES PYTHON!
+--------------------------------------
+Total tests: 16
+Passed: 16
+Failed: 0
+SUCCESS: RV64 DECODER FULL TEST PASSED!
+--------------------------------------
+rtl/testbench/tb_poseidon2_rv64_compiler_codes.v:347: $finish called at 837426000 (1ps)

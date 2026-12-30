@@ -1,0 +1,19 @@
+Poseidon2 ASIP Odev 3 - Synthesis Summary
+========================================
+Tool: Yosys 0.52
+Top module: poseidon2_rv64_decoder
+Hierarchical generic cells: 212124
+DFFE cells: 19213
+DFF cells: 18
+Total DFFE + DFF: 19231
+Memories: 0
+Memory bits: 0
+Processes: 0
+Yosys CHECK problems: 0
+Status: PASS
+
+Scope:
+Generic synthesis and structural checks only.
+These figures are not FPGA LUT/BRAM counts, physical area,
+Fmax, timing closure, or power measurements.
+Source log: results/yosys_rv64_synthesis.log

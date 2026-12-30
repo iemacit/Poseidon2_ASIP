@@ -1,0 +1,16 @@
+Poseidon2 ASIP — WSL Source-Based Validation
+================================================
+PASS: python/test_field.py
+PASS: python/test_permutation.py
+PASS: python/test_sponge.py
+PASS: python/test_odev3_regression.py
+PASS: python/test_hash_10000.py
+PASS: field_add_wsl
+PASS: poseidon2_sponge_wsl
+PASS: rv64_compiler_codes_wsl
+
+Passed: 8
+Failed: 0
+Skipped: 0
+Legacy Windows .vvp files used: NO
+RTL tests are compiled from Verilog source using WSL Icarus Verilog.

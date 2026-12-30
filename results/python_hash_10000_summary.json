@@ -1,0 +1,14 @@
+{
+  "test": "Python Poseidon2 hash 10000 regression",
+  "seed": 5232026,
+  "total_vectors": 10000,
+  "passed": 10000,
+  "failed": 0,
+  "special_vectors": 4,
+  "random_vectors": 9996,
+  "repeatability_tests": 20,
+  "repeatability_passed": 20,
+  "elapsed_seconds": 1.87,
+  "reference_model": "python/permutation.py",
+  "hash_definition": "poseidon2_permutation([0,msg0,msg1])[1]"
+}

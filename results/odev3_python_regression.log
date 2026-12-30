@@ -1,0 +1,18 @@
+{
+  "suite": "Odev3 Python sponge edge + deterministic randomized regression",
+  "seed": 5232026,
+  "random_vectors": 1000,
+  "edge_cases": 11,
+  "total_vectors": 1011,
+  "checks_per_vector": [
+    "digest is integer",
+    "digest in [0,p)",
+    "repeatability"
+  ],
+  "passed": 1011,
+  "failed": 0,
+  "unique_digests": 1011,
+  "elapsed_seconds": 2.746,
+  "scope": "Python reference-model software test; not RTL, CPU, FPGA or physical performance measurement"
+}
+PASS: ODEV3 PYTHON REGRESSION

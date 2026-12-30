@@ -1,0 +1,58 @@
+Poseidon2 ASIP Odev 3 - Final Validation Report
+==================================================
+Date: 2026-12-30
+
+PYTHON REFERENCE REGRESSION
+Tests: 1011 | Passed: 1011 | Failed: 0
+
+FAST MONTGOMERY RTL RANDOM TEST
+Tests: 10000 | Passed: 10000 | Failed: 0
+Total busy cycles: 1280000
+Simulation wall time: 36.914 seconds
+Log: results/montgomery_fast_10000_rtl.log
+
+MUTATION TESTING
+Injected mutants: 2 | Detected: 2 | Detection rate: 100%
+Mutant 1: 100 tests, 94 failures; mutant detected.
+Mutant 2: 100 tests, 89 failures; mutant detected.
+Original RTL source was not modified.
+Logs: results/mutation_test_1.log, results/mutation_test_2.log
+
+ITERATIVE CORE RTL CYCLE COMPARISON
+Fast core: 41856 cycles
+Standard core: 82816 cycles
+Cycle reduction: 49.46%
+Cycle-based ratio: 1.978x
+Reference output matched.
+
+PREVIOUSLY VERIFIED SYSTEM TESTS
+RV64 decoder random: 100/100 passed
+RV64 decoder + accelerator system: 16/16 passed
+
+LIMITATIONS
+- RTL simulation is not FPGA or physical hardware measurement.
+- No physical Fmax, power, or area result is claimed.
+- 10000 vectors test the fast Montgomery multiplier, not 10000 full hashes.
+- Each mutation test used 100 vectors.
+
+All listed results are based on executed tests and recorded logs.
+
+Poseidon2 ASIP Odev 3 - Synthesis Summary
+========================================
+Tool: Yosys 0.52
+Top module: poseidon2_rv64_decoder
+Hierarchical generic cells: 212124
+DFFE cells: 19213
+DFF cells: 18
+Total DFFE + DFF: 19231
+Memories: 0
+Memory bits: 0
+Processes: 0
+Yosys CHECK problems: 0
+Status: PASS
+
+Scope:
+Generic synthesis and structural checks only.
+These figures are not FPGA LUT/BRAM counts, physical area,
+Fmax, timing closure, or power measurements.
+Source log: results/yosys_rv64_synthesis.log

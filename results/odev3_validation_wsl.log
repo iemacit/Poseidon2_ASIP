@@ -1,0 +1,897 @@
+=== Poseidon2 ASIP | Odev 3 Validation ===
+[PASS] test_field.py (0.012s)
+All field tests passed!
+[PASS] test_permutation.py (0.013s)
+Reference vector test passed!
+Output range test passed!
+All Poseidon2 tests passed!
+[PASS] test_sponge.py (0.017s)
+PASS | Length:  0 | Hash: 23ce3237512e418e32c63d445d45f573de243bcf5fca0250a8c8f9c31fc65c7f
+PASS | Length:  1 | Hash: 0c379c10d3e5d3e6a4dc033cdabe0874082a9bc61d921fd4c5150a2a915fac83
+PASS | Length:  1 | Hash: 0eb8bb0af6a0be481b943577dacc0cdf5ed5282ba09e9347f35559a9376ea097
+PASS | Length:  2 | Hash: 19a4b62a3ec1c18d26e06c4ccb89cfd4cc36424b4c76f51cc7af393b41acca4e
+PASS | Length:  2 | Hash: 19ace05db56e4587c529939083c48a53a1ce455c61c3ccc7010aaa92e459a208
+PASS | Length:  3 | Hash: 1383f727715d458083cb88d23174677344afc9780c8f15d8827156ebf834a76b
+PASS | Length:  4 | Hash: 13f90981e8ae1055a662aeaaf49dc8527fa0db86fb444fe2aa4ac652cce555be
+PASS | Length:  2 | Hash: 1f461131b21e90d179dcf66c3bac1d7a66bfa087347da77911fc754c29d8bdbe
+PASS | Length:  1 | Hash: 27d01c3b37f240121b3d5b0273aafebb28efd235fbbada1a5b043dbf41d5caa5
+PASS | Length:  2 | Hash: 0fdedb888e99bdfc87f7f5f1b18ab99f7c474bebaa308a13ea7898b370cb1bf8
+PASS | Length:  5 | Hash: 135e0a241b33602486e3f8f91bac7df02df3407decd7d57e067c579392b6473f
+
+==================================================
+POSEIDON2 SPONGE TEST SUMMARY
+==================================================
+Total tests: 11
+Passed: 11
+Failed: 0
+SUCCESS: ALL SPONGE REFERENCE TESTS PASSED!
+==================================================
+[PASS] test_odev3_regression.py (1.713s)
+{
+  "suite": "Odev3 Python sponge edge + deterministic randomized regression",
+  "seed": 5232026,
+  "random_vectors": 1000,
+  "edge_cases": 11,
+  "total_vectors": 1011,
+  "checks_per_vector": [
+    "digest is integer",
+    "digest in [0,p)",
+    "repeatability"
+  ],
+  "passed": 1011,
+  "failed": 0,
+  "unique_digests": 1011,
+  "elapsed_seconds": 1.682,
+  "scope": "Python reference-model software test; not RTL, CPU, FPGA or physical performance measurement"
+}
+PASS: ODEV3 PYTHON REGRESSION
+[FAIL] field_add_test.vvp (0.003s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_field_add.v:15: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:16: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:21: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:22: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:27: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:28: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:33: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:34: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:36: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_add.v:37: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/field_add_test.vvp: Program not runnable, 10 errors.
+[FAIL] field_mul_test.vvp (0.002s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_field_mul.v:15: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:16: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:21: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:22: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:27: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:28: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:33: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:34: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:36: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul.v:37: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/field_mul_test.vvp: Program not runnable, 10 errors.
+[FAIL] field_sub_test.vvp (0.002s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_field_sub.v:15: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:16: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:21: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:22: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:27: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:28: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:33: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:34: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:36: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_sub.v:37: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/field_sub_test.vvp: Program not runnable, 10 errors.
+[FAIL] montgomery_core_test.vvp (0.006s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:66: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:67: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:68: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:71: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:72: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:73: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:75: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:76: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:77: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:78: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:85: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:88: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:92: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_core_test.vvp: Program not runnable, 14 errors.
+[FAIL] montgomery_random_test.vvp (0.003s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:43: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:67: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:71: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:72: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:73: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:77: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:82: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:83: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:84: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:85: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:86: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:89: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_random.v:93: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_random_test.vvp: Program not runnable, 14 errors.
+[FAIL] montgomery_fast_core_test.vvp (0.006s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:81: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:84: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:85: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:86: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:87: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:90: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:94: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:95: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:96: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:97: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:98: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:99: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:100: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:106: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:107: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:108: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:111: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:112: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:113: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:114: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:115: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:119: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:121: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_fast_core_test.vvp: Program not runnable, 24 errors.
+[FAIL] montgomery_fast_random_test.vvp (0.002s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:45: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:69: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:73: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:74: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:75: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:79: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:83: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:84: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:85: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:86: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:87: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:90: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:92: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_field_mul_montgomery_fast_random.v:94: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_fast_random_test.vvp: Program not runnable, 14 errors.
+[FAIL] montgomery_round_unit_test.vvp (0.005s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:71: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:79: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:80: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:82: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:88: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:90: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:138: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:139: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:140: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:141: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:144: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:146: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery.v:148: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_round_unit_test.vvp: Program not runnable, 13 errors.
+[FAIL] montgomery_fast_round_test.vvp (0.005s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:56: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:62: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:63: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:64: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:65: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:69: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:70: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:71: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:124: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:125: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:126: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:127: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:128: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:129: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:132: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:134: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_round_unit_montgomery_fast.v:136: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_fast_round_test.vvp: Program not runnable, 17 errors.
+[FAIL] montgomery_sbox_test.vvp (0.002s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:49: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:53: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:54: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:55: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:56: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:60: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:80: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:81: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:82: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:83: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:86: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:88: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery.v:90: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_sbox_test.vvp: Program not runnable, 13 errors.
+[FAIL] montgomery_fast_sbox_test.vvp (0.002s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:51: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:55: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:56: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:57: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:61: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:82: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:83: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:84: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:85: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:86: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:87: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:90: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:92: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sbox_montgomery_fast.v:94: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/montgomery_fast_sbox_test.vvp: Program not runnable, 14 errors.
+[FAIL] full_round_test.vvp (0.003s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_full_round.v:27: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_full_round.v:29: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_full_round.v:39: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_full_round.v:41: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_full_round.v:43: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_full_round.v:44: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/full_round_test.vvp: Program not runnable, 6 errors.
+[FAIL] partial_round_test.vvp (0.003s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_partial_round.v:29: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_partial_round.v:31: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_partial_round.v:43: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_partial_round.v:45: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_partial_round.v:56: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_partial_round.v:58: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_partial_round.v:60: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_partial_round.v:61: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/partial_round_test.vvp: Program not runnable, 8 errors.
+[FAIL] poseidon2_internal_linear_test.vvp (0.002s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:29: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:31: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:39: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:41: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:49: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:51: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:53: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_internal_linear.v:54: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/poseidon2_internal_linear_test.vvp: Program not runnable, 8 errors.
+[FAIL] poseidon2_external_linear_test.vvp (0.002s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_external_linear.v:29: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_external_linear.v:31: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_external_linear.v:39: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_external_linear.v:41: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_external_linear.v:49: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_external_linear.v:51: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_external_linear.v:53: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_external_linear.v:54: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/poseidon2_external_linear_test.vvp: Program not runnable, 8 errors.
+[FAIL] poseidon2_permutation_test.vvp (0.127s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_permutation.v:36: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_permutation.v:37: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_permutation.v:38: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_permutation.v:39: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_permutation.v:44: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_permutation.v:46: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_permutation.v:47: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_permutation.v:49: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/poseidon2_permutation_test.vvp: Program not runnable, 8 errors.
+[FAIL] poseidon2_random_test.vvp (0.007s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_random.v:57: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:92: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:103: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:111: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:116: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:117: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:118: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:120: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:121: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:123: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:124: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:126: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:127: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:136: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:137: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:138: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:139: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:141: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:142: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:143: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:146: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:148: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:150: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_random.v:152: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/poseidon2_random_test.vvp: Program not runnable, 24 errors.
+[FAIL] poseidon2_sponge_test.vvp (0.007s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_sponge.v:51: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:59: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:60: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:61: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:62: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:101: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:102: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:103: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:104: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:111: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:126: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:127: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:128: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:129: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:130: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:131: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:132: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:135: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:137: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:139: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:141: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:147: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:148: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/poseidon2_sponge_test.vvp: Program not runnable, 24 errors.
+[PASS] poseidon2_sponge_check.vvp (0.007s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+[FAIL] poseidon2_hash_test.vvp (0.006s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_hash_core.v:58: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:59: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:60: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:61: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:64: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:65: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:66: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:69: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:70: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:71: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:72: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:73: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:76: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:79: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:82: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_core.v:83: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/poseidon2_hash_test.vvp: Program not runnable, 16 errors.
+[FAIL] poseidon2_hash_random_test.vvp (0.006s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_hash_random.v:50: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:58: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:59: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:60: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:61: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:83: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:92: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:93: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:94: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:95: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:100: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:113: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:114: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:115: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:116: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:117: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:118: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:119: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:122: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:124: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:126: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:128: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:134: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_hash_random.v:135: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/poseidon2_hash_random_test.vvp: Program not runnable, 25 errors.
+[FAIL] rv64_decoder_test.vvp (0.008s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:92: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:93: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:94: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:95: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:96: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:118: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:119: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:120: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:121: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:143: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:144: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:145: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:162: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:167: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:179: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:184: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:190: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:193: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:194: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:195: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:196: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:199: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:202: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:207: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:210: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:216: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:219: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:220: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:225: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:226: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:227: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:234: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:237: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:243: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:247: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:250: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:255: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:259: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:262: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:267: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:271: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:274: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:279: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:283: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:286: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:296: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:297: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:298: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:299: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:302: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:303: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:306: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:307: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:308: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:309: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:310: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:311: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:312: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:314: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:320: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:321: Error: System task/function $fatal() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/rv64_decoder_test.vvp: Program not runnable, 61 errors.
+[PASS] rv64_decoder_check.vvp (0.008s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+[FAIL] rv64_decoder_random_test.vvp (0.009s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:101: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:102: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:103: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:124: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:125: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:159: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:168: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:169: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:170: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:171: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:198: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:202: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:218: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:219: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:232: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:233: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:250: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:251: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:258: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:263: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:268: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:273: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:289: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:301: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:302: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:303: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:305: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:310: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:311: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:312: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:313: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:315: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:316: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:317: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:320: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:322: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:324: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:326: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:332: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:333: Error: System task/function $fatal() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/rv64_decoder_random_test.vvp: Program not runnable, 40 errors.
+[FAIL] rv64_accelerator_test.vvp (0.008s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:97: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:105: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:106: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:107: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:130: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:135: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:140: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:145: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:155: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:162: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:169: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:176: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:185: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:186: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:187: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:188: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:191: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:193: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:194: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:198: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:199: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:202: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:204: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:209: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:210: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/rv64_accelerator_test.vvp: Program not runnable, 25 errors.
+[PASS] rv64_accelerator_check.vvp (0.007s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+[FAIL] final_rv64_decoder_test.vvp (0.009s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:92: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:93: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:94: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:95: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:96: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:118: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:119: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:120: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:121: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:143: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:144: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:145: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:162: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:167: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:179: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:184: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:190: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:193: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:194: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:195: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:196: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:199: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:202: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:207: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:210: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:216: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:219: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:220: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:225: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:226: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:227: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:234: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:237: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:243: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:247: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:250: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:255: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:259: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:262: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:267: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:271: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:274: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:279: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:283: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:286: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:296: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:297: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:298: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:299: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:302: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:303: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:306: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:307: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:308: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:309: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:310: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:311: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:312: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:314: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:320: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder.v:321: Error: System task/function $fatal() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/final_rv64_decoder_test.vvp: Program not runnable, 61 errors.
+[FAIL] final_rv64_accelerator_test.vvp (0.008s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:97: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:105: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:106: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:107: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:130: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:135: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:140: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:145: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:155: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:162: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:169: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:176: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:185: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:186: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:187: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:188: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:191: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:193: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:194: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:198: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:199: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:202: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:204: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:209: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_accelerator.v:210: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/final_rv64_accelerator_test.vvp: Program not runnable, 25 errors.
+[FAIL] final_rv64_random_test.vvp (0.008s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:101: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:102: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:103: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:124: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:125: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:159: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:168: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:169: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:170: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:171: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:198: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:202: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:218: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:219: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:232: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:233: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:250: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:251: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:258: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:263: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:268: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:273: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:289: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:301: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:302: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:303: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:305: Error: System task/function $fatal() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:310: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:311: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:312: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:313: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:315: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:316: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:317: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:320: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:322: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:324: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:326: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:332: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_rv64_decoder_random.v:333: Error: System task/function $fatal() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/final_rv64_random_test.vvp: Program not runnable, 40 errors.
+[FAIL] final_sponge_test.vvp (0.007s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_sponge.v:51: Error: System task/function $readmemh() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:59: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:60: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:61: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:62: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:101: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:102: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:103: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:104: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:111: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:126: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:127: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:128: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:129: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:130: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:131: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:132: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:135: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:137: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:139: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:141: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:147: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_sponge.v:148: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/final_sponge_test.vvp: Program not runnable, 24 errors.
+[FAIL] final_montgomery_normal_core_test.vvp (0.006s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:66: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:67: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:68: Error: System task/function $finish() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:71: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:72: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:73: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:75: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:76: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:77: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:78: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:85: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:88: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery.v:92: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/final_montgomery_normal_core_test.vvp: Program not runnable, 14 errors.
+[FAIL] final_montgomery_fast_core_test.vvp (0.006s)
+C:\iverilog\lib\ivl\system.vpi: Unable to find a `C:\iverilog\lib\ivl\system.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_sys.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_sys.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\vhdl_textio.vpi: Unable to find a `C:\iverilog\lib\ivl\vhdl_textio.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2005_math.vpi: Unable to find a `C:\iverilog\lib\ivl\v2005_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\va_math.vpi: Unable to find a `C:\iverilog\lib\ivl\va_math.vpi.vpi' module on the search path.
+C:\iverilog\lib\ivl\v2009.vpi: Unable to find a `C:\iverilog\lib\ivl\v2009.vpi.vpi' module on the search path.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:81: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:84: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:85: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:86: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:87: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:90: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:91: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:94: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:95: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:96: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:97: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:98: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:99: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:100: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:106: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:107: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:108: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:111: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:112: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:113: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:114: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:115: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:119: Error: System task/function $display() is not defined by any module.
+.\rtl\testbench\tb_poseidon2_iterative_core_montgomery_fast.v:121: Error: System task/function $finish() is not defined by any module.
+/home/legion/Poseidon2/Poseidon2_ASIP/rtl/build/final_montgomery_fast_core_test.vvp: Program not runnable, 24 errors.
+
+Summary saved: /home/legion/Poseidon2/Poseidon2_ASIP/results/odev3_validation_summary.json
+Passed=7 Failed=29 Skipped=0

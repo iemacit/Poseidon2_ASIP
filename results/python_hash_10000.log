@@ -1,0 +1,13 @@
+Poseidon2 Python Hash Regression
+========================================
+Seed: 5232026
+Total vectors: 10000
+Special vectors: 4
+Random vectors: 9996
+Passed: 10000
+Failed: 0
+Repeatability: 20/20
+Elapsed seconds: 1.870
+Reference: python/permutation.py
+
+PASS

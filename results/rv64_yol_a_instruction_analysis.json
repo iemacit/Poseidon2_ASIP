@@ -1,0 +1,16 @@
+﻿{
+  "compiler": "xPack GNU RISC-V Embedded GCC 15.2.0",
+  "objdump": "GNU objdump 2.45",
+  "target": "riscv-none-elf",
+  "march": "rv64im",
+  "mabi": "lp64",
+  "optimization": "-O2",
+  "source": "benchmarks/poseidon2_custom_loop.c",
+  "object": "results/poseidon2_custom_loop_O2.o",
+  "static_custom_instruction_sites": 5,
+  "message_length_example": 2,
+  "dynamic_custom_instructions": 15,
+  "dynamic_standard_instructions": 68,
+  "dynamic_total_instructions": 83,
+  "instruction_count_method": "Calculated from optimized disassembly loop structure; not hardware execution measurement."
+}

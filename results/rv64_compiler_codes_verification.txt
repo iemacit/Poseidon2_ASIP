@@ -1,0 +1,46 @@
+POSEIDON2 RV64 COMPILER-GENERATED INSTRUCTION RTL VERIFICATION
+==============================================================
+
+Compiler:
+riscv-none-elf-gcc 15.2.0
+
+Compile flags:
+-O2 -march=rv64im -mabi=lp64
+
+Source:
+benchmarks/poseidon2_custom_loop.c
+
+Verified machine instructions:
+P2LOAD  0x0106800B
+P2CFG   0x0005900B
+P2START 0x0000200B
+P2WAIT  0x0000300B
+P2READ  0x0007C70B
+
+P2READ destination register:
+x14
+
+RTL testbench:
+rtl/testbench/tb_poseidon2_rv64_compiler_codes.v
+
+Simulation:
+Icarus Verilog
+
+Results:
+Total tests: 16
+Passed: 16
+Failed: 0
+
+Expected hash:
+19a4b62a3ec1c18d26e06c4ccb89cfd4cc36424b4c76f51cc7af393b41acca4e
+
+Actual hash:
+19a4b62a3ec1c18d26e06c4ccb89cfd4cc36424b4c76f51cc7af393b41acca4e
+
+Compiler-generated instruction RTL verification: PASS
+Hash comparison: PASS
+
+Limitation:
+No physical RV64 CPU execution or complete CPU integration
+is claimed. This verifies compiler-generated instruction
+encoding and the RTL decoder/accelerator interface.

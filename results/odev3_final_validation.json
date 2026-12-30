@@ -1,0 +1,68 @@
+{
+  "project": "Poseidon2_ASIP",
+  "date": "2026-12-30",
+  "python_regression": {
+    "total": 1011,
+    "passed": 1011,
+    "failed": 0,
+    "scope": "Python reference model"
+  },
+  "fast_montgomery_rtl": {
+    "total_vectors": 10000,
+    "passed": 10000,
+    "failed": 0,
+    "busy_cycles_total": 1280000,
+    "simulation_seconds": 36.914,
+    "log": "montgomery_fast_10000_rtl.log",
+    "scope": "Icarus Verilog RTL simulation"
+  },
+  "mutation_testing": {
+    "mutants_injected": 2,
+    "mutants_detected": 2,
+    "detection_rate_percent": 100,
+    "mutant_1_tests": 100,
+    "mutant_1_passed": 6,
+    "mutant_1_failed": 94,
+    "mutant_2_tests": 100,
+    "mutant_2_passed": 11,
+    "mutant_2_failed": 89,
+    "original_rtl_modified": false,
+    "logs": [
+      "mutation_test_1.log",
+      "mutation_test_2.log"
+    ]
+  },
+  "iterative_core_comparison": {
+    "fast_cycles": 41856,
+    "standard_cycles": 82816,
+    "cycle_reduction_percent": 49.46,
+    "cycle_based_speedup": 1.978,
+    "python_reference_match": true,
+    "scope": "RTL simulation cycle comparison, not physical clock speed"
+  },
+  "previously_verified_system_tests": {
+    "rv64_decoder_random": "100/100 passed",
+    "rv64_decoder_accelerator_system": "16/16 passed",
+    "python_reference_regression": "1011/1011 passed"
+  },
+  "limitations": [
+    "RTL simulation results are not FPGA measurements.",
+    "No physical Fmax, power, or area measurement is claimed.",
+    "10000 tests cover the fast Montgomery multiplier, not 10000 complete Poseidon2 hashes.",
+    "Mutation testing used 100 vectors per injected mutant."
+  ],
+  "yosys_synthesis": {
+    "tool": "Yosys 0.52",
+    "top_module": "poseidon2_rv64_decoder",
+    "hierarchical_generic_cells": 212124,
+    "dffe_cells": 19213,
+    "dff_cells": 18,
+    "total_dffe_dff_register_cells": 19231,
+    "memories": 0,
+    "memory_bits": 0,
+    "processes": 0,
+    "check_problems": 0,
+    "status": "PASS",
+    "scope": "Generic synthesis and structural checks; not FPGA-specific mapping, timing, or power analysis"
+  }
+}

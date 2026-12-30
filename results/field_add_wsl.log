@@ -1,0 +1,6 @@
+Test 1 passed: 1 + 2 = 3
+Test 2 passed: (P-1) + 1 = 0
+Test 3 passed: (P-1) + (P-1) = P-2
+Test 4 passed: 0 + 0 = 0
+All BN254 field addition tests passed!
+rtl/testbench/tb_field_add.v:37: $finish called at 40 (1s)

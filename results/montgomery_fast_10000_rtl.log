@@ -1,0 +1,8 @@
+--------------------------------
+Total tests: 10000
+Passed: 10000
+Failed: 0
+Busy clock cycles: 1280000
+--------------------------------
+SUCCESS: ALL 10000 FAST MONTGOMERY TESTS PASSED!
+rtl/testbench/tb_field_mul_montgomery_fast_random.v:98: $finish called at 12900036000 (1ps)

@@ -1,0 +1,114 @@
+
+====================================
+POSEIDON2 SPONGE RTL RANDOM TEST
+====================================
+PASS Test 1 / 100 | Length: 0 | Cycles: 41859
+PASS Test 2 / 100 | Length: 1 | Cycles: 41859
+PASS Test 3 / 100 | Length: 1 | Cycles: 41859
+PASS Test 4 / 100 | Length: 2 | Cycles: 83718
+PASS Test 5 / 100 | Length: 2 | Cycles: 83718
+PASS Test 6 / 100 | Length: 3 | Cycles: 83718
+PASS Test 7 / 100 | Length: 4 | Cycles: 125577
+PASS Test 8 / 100 | Length: 2 | Cycles: 83718
+PASS Test 9 / 100 | Length: 1 | Cycles: 41859
+PASS Test 10 / 100 | Length: 2 | Cycles: 83718
+PASS Test 11 / 100 | Length: 16 | Cycles: 376731
+PASS Test 12 / 100 | Length: 9 | Cycles: 209295
+PASS Test 13 / 100 | Length: 10 | Cycles: 251154
+PASS Test 14 / 100 | Length: 15 | Cycles: 334872
+PASS Test 15 / 100 | Length: 3 | Cycles: 83718
+PASS Test 16 / 100 | Length: 15 | Cycles: 334872
+PASS Test 17 / 100 | Length: 11 | Cycles: 251154
+PASS Test 18 / 100 | Length: 12 | Cycles: 293013
+PASS Test 19 / 100 | Length: 5 | Cycles: 125577
+PASS Test 20 / 100 | Length: 7 | Cycles: 167436
+PASS Test 21 / 100 | Length: 3 | Cycles: 83718
+PASS Test 22 / 100 | Length: 8 | Cycles: 209295
+PASS Test 23 / 100 | Length: 4 | Cycles: 125577
+PASS Test 24 / 100 | Length: 10 | Cycles: 251154
+PASS Test 25 / 100 | Length: 6 | Cycles: 167436
+PASS Test 26 / 100 | Length: 12 | Cycles: 293013
+PASS Test 27 / 100 | Length: 11 | Cycles: 251154
+PASS Test 28 / 100 | Length: 5 | Cycles: 125577
+PASS Test 29 / 100 | Length: 6 | Cycles: 167436
+PASS Test 30 / 100 | Length: 14 | Cycles: 334872
+PASS Test 31 / 100 | Length: 12 | Cycles: 293013
+PASS Test 32 / 100 | Length: 12 | Cycles: 293013
+PASS Test 33 / 100 | Length: 16 | Cycles: 376731
+PASS Test 34 / 100 | Length: 6 | Cycles: 167436
+PASS Test 35 / 100 | Length: 2 | Cycles: 83718
+PASS Test 36 / 100 | Length: 16 | Cycles: 376731
+PASS Test 37 / 100 | Length: 10 | Cycles: 251154
+PASS Test 38 / 100 | Length: 9 | Cycles: 209295
+PASS Test 39 / 100 | Length: 5 | Cycles: 125577
+PASS Test 40 / 100 | Length: 11 | Cycles: 251154
+PASS Test 41 / 100 | Length: 14 | Cycles: 334872
+PASS Test 42 / 100 | Length: 13 | Cycles: 293013
+PASS Test 43 / 100 | Length: 9 | Cycles: 209295
+PASS Test 44 / 100 | Length: 8 | Cycles: 209295
+PASS Test 45 / 100 | Length: 7 | Cycles: 167436
+PASS Test 46 / 100 | Length: 10 | Cycles: 251154
+PASS Test 47 / 100 | Length: 13 | Cycles: 293013
+PASS Test 48 / 100 | Length: 12 | Cycles: 293013
+PASS Test 49 / 100 | Length: 12 | Cycles: 293013
+PASS Test 50 / 100 | Length: 14 | Cycles: 334872
+PASS Test 51 / 100 | Length: 2 | Cycles: 83718
+PASS Test 52 / 100 | Length: 7 | Cycles: 167436
+PASS Test 53 / 100 | Length: 1 | Cycles: 41859
+PASS Test 54 / 100 | Length: 1 | Cycles: 41859
+PASS Test 55 / 100 | Length: 15 | Cycles: 334872
+PASS Test 56 / 100 | Length: 12 | Cycles: 293013
+PASS Test 57 / 100 | Length: 9 | Cycles: 209295
+PASS Test 58 / 100 | Length: 11 | Cycles: 251154
+PASS Test 59 / 100 | Length: 12 | Cycles: 293013
+PASS Test 60 / 100 | Length: 8 | Cycles: 209295
+PASS Test 61 / 100 | Length: 14 | Cycles: 334872
+PASS Test 62 / 100 | Length: 0 | Cycles: 41859
+PASS Test 63 / 100 | Length: 15 | Cycles: 334872
+PASS Test 64 / 100 | Length: 14 | Cycles: 334872
+PASS Test 65 / 100 | Length: 14 | Cycles: 334872
+PASS Test 66 / 100 | Length: 8 | Cycles: 209295
+PASS Test 67 / 100 | Length: 10 | Cycles: 251154
+PASS Test 68 / 100 | Length: 1 | Cycles: 41859
+PASS Test 69 / 100 | Length: 14 | Cycles: 334872
+PASS Test 70 / 100 | Length: 12 | Cycles: 293013
+PASS Test 71 / 100 | Length: 12 | Cycles: 293013
+PASS Test 72 / 100 | Length: 14 | Cycles: 334872
+PASS Test 73 / 100 | Length: 8 | Cycles: 209295
+PASS Test 74 / 100 | Length: 0 | Cycles: 41859
+PASS Test 75 / 100 | Length: 16 | Cycles: 376731
+PASS Test 76 / 100 | Length: 2 | Cycles: 83718
+PASS Test 77 / 100 | Length: 10 | Cycles: 251154
+PASS Test 78 / 100 | Length: 12 | Cycles: 293013
+PASS Test 79 / 100 | Length: 2 | Cycles: 83718
+PASS Test 80 / 100 | Length: 7 | Cycles: 167436
+PASS Test 81 / 100 | Length: 9 | Cycles: 209295
+PASS Test 82 / 100 | Length: 6 | Cycles: 167436
+PASS Test 83 / 100 | Length: 7 | Cycles: 167436
+PASS Test 84 / 100 | Length: 6 | Cycles: 167436
+PASS Test 85 / 100 | Length: 6 | Cycles: 167436
+PASS Test 86 / 100 | Length: 4 | Cycles: 125577
+PASS Test 87 / 100 | Length: 16 | Cycles: 376731
+PASS Test 88 / 100 | Length: 10 | Cycles: 251154
+PASS Test 89 / 100 | Length: 4 | Cycles: 125577
+PASS Test 90 / 100 | Length: 12 | Cycles: 293013
+PASS Test 91 / 100 | Length: 9 | Cycles: 209295
+PASS Test 92 / 100 | Length: 15 | Cycles: 334872
+PASS Test 93 / 100 | Length: 10 | Cycles: 251154
+PASS Test 94 / 100 | Length: 9 | Cycles: 209295
+PASS Test 95 / 100 | Length: 15 | Cycles: 334872
+PASS Test 96 / 100 | Length: 5 | Cycles: 125577
+PASS Test 97 / 100 | Length: 13 | Cycles: 293013
+PASS Test 98 / 100 | Length: 11 | Cycles: 251154
+PASS Test 99 / 100 | Length: 6 | Cycles: 167436
+PASS Test 100 / 100 | Length: 16 | Cycles: 376731
+
+====================================
+POSEIDON2 SPONGE TEST SUMMARY
+====================================
+Total tests: 100
+Passed: 100
+Failed: 0
+SUCCESS: ALL 100 SPONGE TESTS PASSED!
+====================================
+rtl/testbench/tb_poseidon2_sponge.v:141: $finish called at 214322130000 (1ps)

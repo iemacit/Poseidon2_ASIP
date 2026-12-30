@@ -1,0 +1,43 @@
+﻿POSEIDON2 RV64 CUSTOM LOOP - COMPILER VERIFICATION
+
+Compiler:
+riscv-none-elf-gcc 15.2.0
+
+Compile flags:
+-O2 -march=rv64im -mabi=lp64
+
+Source:
+benchmarks/poseidon2_custom_loop.c
+
+Object:
+results/poseidon2_custom_loop_O2.o
+
+Disassembly:
+results/poseidon2_custom_loop_O2_disassembly.txt
+
+ELF:
+ELF64, little-endian, RISC-V, relocatable
+
+Architecture:
+rv64i2p1_m2p0_zmmul1p0
+
+Custom instruction sites:
+P2LOAD  0x0106800B
+P2CFG   0x0005900B
+P2START 0x0000200B
+P2WAIT  0x0000300B
+P2READ  0x0007C70B
+
+Dynamic custom instruction model:
+I_custom = 4N + 7
+
+N=2  -> 15 instructions
+N=16 -> 71 instructions
+
+Verification:
+Compilation PASS
+Disassembly PASS
+ELF architecture verification PASS
+
+Note:
+No physical RV64 processor execution or hardware speedup measurement is claimed.
