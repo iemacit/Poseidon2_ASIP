@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Reproducible Odev 3 validation runner for Poseidon2_ASIP.
+
+Runs the Python reference-model tests and, when Icarus Verilog's vvp is
+available, runs the precompiled RTL regression suite in rtl/build/*.vvp.
+It never labels Python tests as hardware/RTL execution.
+"""
+from __future__ import annotations
+import json
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "results"
+RESULTS.mkdir(exist_ok=True)
+PY_TESTS = [
+    "test_field.py",
+    "test_permutation.py",
+    "test_sponge.py",
+    "test_odev3_regression.py",
+]
+RTL_TESTS = [
+    "field_add_test.vvp", "field_mul_test.vvp", "field_sub_test.vvp",
+    "montgomery_core_test.vvp", "montgomery_random_test.vvp",
+    "montgomery_fast_core_test.vvp", "montgomery_fast_random_test.vvp",
+    "montgomery_round_unit_test.vvp", "montgomery_fast_round_test.vvp",
+    "montgomery_sbox_test.vvp", "montgomery_fast_sbox_test.vvp",
+    "full_round_test.vvp", "partial_round_test.vvp",
+    "poseidon2_internal_linear_test.vvp", "poseidon2_external_linear_test.vvp",
+    "poseidon2_permutation_test.vvp", "poseidon2_random_test.vvp",
+    "poseidon2_sponge_test.vvp", "poseidon2_sponge_check.vvp",
+    "poseidon2_hash_test.vvp", "poseidon2_hash_random_test.vvp",
+    "rv64_decoder_test.vvp", "rv64_decoder_check.vvp",
+    "rv64_decoder_random_test.vvp", "rv64_accelerator_test.vvp",
+    "rv64_accelerator_check.vvp", "final_rv64_decoder_test.vvp",
+    "final_rv64_accelerator_test.vvp", "final_rv64_random_test.vvp",
+    "final_sponge_test.vvp", "final_montgomery_normal_core_test.vvp",
+    "final_montgomery_fast_core_test.vvp",
+]
+
+results = []
+def run(label: str, command: list[str], cwd: Path) -> dict:
+    start = time.perf_counter()
+    proc = subprocess.run(command, cwd=cwd, text=True, stdout=subprocess.PIPE,
+                          stderr=subprocess.STDOUT, check=False)
+    elapsed = round(time.perf_counter() - start, 3)
+    item = {"test": label, "command": command, "return_code": proc.returncode,
+            "status": "PASS" if proc.returncode == 0 else "FAIL",
+            "elapsed_seconds": elapsed, "output": proc.stdout}
+    results.append(item)
+    print(f"[{item['status']}] {label} ({elapsed}s)")
+    if proc.stdout.strip():
+        print(proc.stdout.strip())
+    return item
+
+print("=== Poseidon2 ASIP | Odev 3 Validation ===")
+for test in PY_TESTS:
+    run(test, [sys.executable, str(ROOT / "python" / test)], ROOT)
+
+vvp = shutil.which("vvp")
+if vvp:
+    for test in RTL_TESTS:
+        path = ROOT / "rtl" / "build" / test
+        if path.exists():
+            run(test, [vvp, str(path)], ROOT)
+        else:
+            results.append({"test": test, "status": "SKIP", "reason": "compiled test not found"})
+else:
+    results.append({"test": "RTL regression suite", "status": "SKIP",
+                    "reason": "Icarus Verilog vvp is not installed/on PATH; precompiled .vvp files alone cannot be executed"})
+    print("[SKIP] RTL regression suite — vvp not found")
+
+summary = {
+    "project": "Poseidon2_ASIP",
+    "validation_runner": "python/run_odev3_validation.py",
+    "python_tests": len(PY_TESTS),
+    "passed": sum(x.get("status") == "PASS" for x in results),
+    "failed": sum(x.get("status") == "FAIL" for x in results),
+    "skipped": sum(x.get("status") == "SKIP" for x in results),
+    "rtl_execution_claimed": any(x.get("test", "").endswith(".vvp") and x.get("status") == "PASS" for x in results),
+    "results": results,
+}
+(RESULTS / "odev3_validation_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+log = ["Poseidon2 ASIP Odev 3 Validation Summary", "=" * 42]
+for x in results:
+    log.append(f"{x['status']}: {x['test']}" + (f" — {x.get('reason')}" if x.get("reason") else ""))
+log += ["", f"Passed: {summary['passed']}", f"Failed: {summary['failed']}", f"Skipped: {summary['skipped']}",
+        "Scope: Python results are reference-model checks. RTL status is PASS only if vvp actually executes the compiled testbench."]
+(RESULTS / "odev3_validation_summary.txt").write_text("\n".join(log) + "\n", encoding="utf-8")
+print(f"\nSummary saved: {RESULTS / 'odev3_validation_summary.json'}")
+print(f"Passed={summary['passed']} Failed={summary['failed']} Skipped={summary['skipped']}")
+sys.exit(1 if summary["failed"] else 0)
