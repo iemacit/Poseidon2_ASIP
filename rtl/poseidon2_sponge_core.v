@@ -68,7 +68,7 @@ module poseidon2_sponge_core #(
                 selected_block0 =
                     message_reg[(element0_index * 254) +: 254];
         end
-        else if (element0_index == message_length_reg) begin
+        else if (element0_index == {24'd0, message_length_reg}) begin
             selected_block0 = 254'd1;
         end
 
@@ -77,7 +77,7 @@ module poseidon2_sponge_core #(
                 selected_block1 =
                     message_reg[(element1_index * 254) +: 254];
         end
-        else if (element1_index == message_length_reg) begin
+        else if (element1_index == {24'd0, message_length_reg}) begin
             selected_block1 = 254'd1;
         end
 

@@ -12,8 +12,11 @@ module field_add (
     assign sum = {1'b0, a} + {1'b0, b};
     assign modulus_extended = {1'b0, P};
 
+    wire [254:0] reduced;
+    assign reduced = sum - modulus_extended;
+
     assign result = (sum >= modulus_extended)
-                  ? sum - modulus_extended
+                  ? reduced[253:0]
                   : sum[253:0];
 
 endmodule

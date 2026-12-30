@@ -52,6 +52,8 @@ module field_mul_montgomery_fast (
 
     assign shifted_result2 = corrected_result2 >> 1;
 
+    wire [257:0] reduced_result = shifted_result2 - P_EXT;
+
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
             a_reg <= 258'd0;
@@ -80,9 +82,9 @@ module field_mul_montgomery_fast (
 
                 if (bit_index == 8'd254) begin
                     if (shifted_result2 >= P_EXT)
-                        result <= shifted_result2 - P_EXT;
+                        result <= reduced_result[253:0];
                     else
-                        result <= shifted_result2;
+                        result <= shifted_result2[253:0];
 
                     busy <= 1'b0;
                     done <= 1'b1;

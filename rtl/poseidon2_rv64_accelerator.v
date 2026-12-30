@@ -105,8 +105,8 @@ module poseidon2_rv64_accelerator #(
                     // rs2_data[9:8] = chunk index
 
                     P2LOAD: begin
-                        element_index = rs2_data[7:0];
-                        chunk_index = rs2_data[9:8];
+                        element_index = {24'd0, rs2_data[7:0]};
+                        chunk_index = {30'd0, rs2_data[9:8]};
 
                         if (element_index < MAX_MSG_ELEMENTS) begin
 
