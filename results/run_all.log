@@ -1,0 +1,61 @@
+Python 3.12.3
+Verilator 5.020 2024-01-01 rev (Debian 5.020-1)
+Yosys 0.33 (git sha1 2584903a060)
+"nextpnr-ecp5" -- Next Generation Place and Route (Version 0.6-3build5)
+lint: 0 warnings
+field_add vectors=100000 mismatches=0
+field_sub vectors=100000 mismatches=0
+montgomery_fast vectors=10000 mismatches=0
+coverage bins hit=27/27
+PASS
+tb_poseidon2_sponge
+Total tests: 100
+Passed: 100
+Failed: 0
+tb_poseidon2_rv64_decoder_random
+Total tests : 100
+Passed      : 100
+Failed      : 0
+tb_poseidon2_rv64_compiler_codes
+Total tests: 16
+Passed: 16
+Failed: 0
+mutant1 Failed: 4
+mutant2 Failed: 89
+field_add
+   TRELLIS_COMB:  2976/83640     3%
+   TRELLIS_FF:   763/83640     0%
+   MULT18X18D:     0/  156     0%
+   DP16KD:     0/  208     0%
+   Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 50.09 MHz (PASS at 50.00 MHz)
+   Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+   Info: curr total
+   Info:  0.5  0.5  Source sr_TRELLIS_FF_Q_506.Q
+   Info:  1.1  1.6    Net sr[1] budget 0.000000 ns (3,32) -> (4,32)
+   Info:                Sink u.sum_CCU2C_S0_127$CCU2_COMB1.B
+   first/last: Source sr_TRELLIS_FF_Q_506.Q | Setup out_TRELLIS_FF_Q_244.M
+field_sub
+   TRELLIS_COMB:  1758/83640     2%
+   TRELLIS_FF:   763/83640     0%
+   MULT18X18D:     0/  156     0%
+   DP16KD:     0/  208     0%
+   Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 61.64 MHz (PASS at 50.00 MHz)
+   Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+   Info: curr total
+   Info:  0.5  0.5  Source sr_TRELLIS_FF_Q_507.Q
+   Info:  1.0  1.5    Net sr[0] budget 0.000000 ns (2,29) -> (3,29)
+   Info:                Sink u.result_LUT4_Z_C_CCU2C_S0$CCU2_COMB0.A
+   first/last: Source sr_TRELLIS_FF_Q_507.Q | Setup out_TRELLIS_FF_Q_220.M
+montgomery_fast
+   TRELLIS_COMB:  5442/83640     6%
+   TRELLIS_FF:  1794/83640     2%
+   MULT18X18D:     0/  156     0%
+   DP16KD:     0/  208     0%
+   Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 24.51 MHz (FAIL at 50.00 MHz)
+   Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+   Info: curr total
+   Info:  0.5  0.5  Source u.bit_index_TRELLIS_FF_Q_6.Q
+   Info:  1.8  2.4    Net u.bit_index[1] budget 0.000000 ns (90,11) -> (73,9)
+   Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.M
+   first/last: Source u.bit_index_TRELLIS_FF_Q_6.Q | Setup u.result_TRELLIS_FF_Q_236.M
+ALL DONE

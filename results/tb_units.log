@@ -1,0 +1,18 @@
+field_add vectors=100000 mismatches=0
+field_sub vectors=100000 mismatches=0
+montgomery_fast vectors=10000 mismatches=0
+add: wrap=50223 nowrap=49777 sum_eq_p=343
+sub: borrow=49719 noborrow=50281 equal=339
+mont: final_sub=419 no_sub=9581 zero_result=13
+cross[0] add=1 sub=1
+cross[1] add=5 sub=5
+cross[2] add=1 sub=1
+cross[3] add=5 sub=5
+cross[4] add=99976 sub=99976
+cross[5] add=5 sub=5
+cross[6] add=1 sub=1
+cross[7] add=5 sub=5
+cross[8] add=1 sub=1
+coverage bins hit=27/27
+PASS
+- verif/tb_units.v:72: Verilog $finish
