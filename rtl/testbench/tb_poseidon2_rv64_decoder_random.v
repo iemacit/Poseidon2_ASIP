@@ -328,7 +328,7 @@ module tb_poseidon2_rv64_decoder_random;
     end
 
     initial begin
-        #20000000000;
+        #(64'd20000000000);
         $display("ERROR: GLOBAL SIMULATION TIMEOUT!");
         $fatal(1);
     end
