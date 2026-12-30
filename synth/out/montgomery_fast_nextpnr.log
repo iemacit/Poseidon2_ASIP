@@ -1,0 +1,1754 @@
+
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:      5408/83640     6%
+Info:         logic LUTs:   3850/83640     4%
+Info:         carry LUTs:   1558/83640     1%
+Info:           RAM LUTs:      0/10455     0%
+Info:          RAMW LUTs:      0/20910     0%
+
+Info:      Total DFFs:      1794/83640     2%
+
+Info: Packing IOs..
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     521 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info: Promoting globals...
+Info:     promoting clock net clk$TRELLIS_IO_IN to global network
+Info: Checksum: 0x019c9ea7
+
+Info: Annotating ports with timing budgets for target frequency 50.00 MHz
+Info: Checksum: 0xad1e16bf
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:     4/  365     1%
+Info: 	                DCCA:     1/   56     1%
+Info: 	              DP16KD:     0/  208     0%
+Info: 	          MULT18X18D:     0/  156     0%
+Info: 	              ALU54B:     0/   78     0%
+Info: 	             EHXPLLL:     0/    4     0%
+Info: 	             EXTREFB:     0/    2     0%
+Info: 	                DCUA:     0/    2     0%
+Info: 	           PCSCLKDIV:     0/    2     0%
+Info: 	             IOLOGIC:     0/  224     0%
+Info: 	            SIOLOGIC:     0/  141     0%
+Info: 	                 GSR:     0/    1     0%
+Info: 	               JTAGG:     0/    1     0%
+Info: 	                OSCG:     0/    1     0%
+Info: 	               SEDGA:     0/    1     0%
+Info: 	                 DTR:     0/    1     0%
+Info: 	             USRMCLK:     0/    1     0%
+Info: 	             CLKDIVF:     0/    4     0%
+Info: 	           ECLKSYNCB:     0/   10     0%
+Info: 	             DLLDELD:     0/    8     0%
+Info: 	              DDRDLL:     0/    4     0%
+Info: 	             DQSBUFM:     0/   14     0%
+Info: 	     TRELLIS_ECLKBUF:     0/    8     0%
+Info: 	        ECLKBRIDGECS:     0/    2     0%
+Info: 	                DCSC:     0/    2     0%
+Info: 	          TRELLIS_FF:  1794/83640     2%
+Info: 	        TRELLIS_COMB:  5442/83640     6%
+Info: 	        TRELLIS_RAMW:     0/10455     0%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 4516 cells, random placement wirelen = 487058.
+Info:     at initial placer iter 0, wirelen = 2491
+Info:     at initial placer iter 1, wirelen = 2385
+Info:     at initial placer iter 2, wirelen = 1651
+Info:     at initial placer iter 3, wirelen = 2350
+Info: Running main analytical placer, max placement attempts per cell = 6554010.
+Info:     at iteration #1, type ALL: wirelen solved = 1671, spread = 50223, legal = 60734; time = 0.42s
+Info:     at iteration #2, type ALL: wirelen solved = 3197, spread = 45393, legal = 55954; time = 0.44s
+Info:     at iteration #3, type ALL: wirelen solved = 3867, spread = 38946, legal = 50742; time = 0.46s
+Info:     at iteration #4, type ALL: wirelen solved = 4694, spread = 39217, legal = 52101; time = 0.45s
+Info:     at iteration #5, type ALL: wirelen solved = 5610, spread = 37908, legal = 57708; time = 0.49s
+Info:     at iteration #6, type ALL: wirelen solved = 6240, spread = 35842, legal = 58622; time = 0.50s
+Info:     at iteration #7, type ALL: wirelen solved = 7520, spread = 35035, legal = 58674; time = 0.36s
+Info:     at iteration #8, type ALL: wirelen solved = 8231, spread = 34455, legal = 58325; time = 0.29s
+Info: HeAP Placer Time: 4.88s
+Info:   of which solving equations: 2.51s
+Info:   of which spreading cells: 0.21s
+Info:   of which strict legalisation: 1.53s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 8765, wirelen = 50742
+Info:   at iteration #5: temp = 0.000000, timing cost = 6824, wirelen = 36205
+Info:   at iteration #10: temp = 0.000000, timing cost = 7079, wirelen = 33637
+Info:   at iteration #15: temp = 0.000000, timing cost = 6800, wirelen = 32616
+Info:   at iteration #20: temp = 0.000000, timing cost = 6708, wirelen = 31915
+Info:   at iteration #25: temp = 0.000000, timing cost = 6690, wirelen = 31648
+Info:   at iteration #30: temp = 0.000000, timing cost = 6729, wirelen = 31564
+Info:   at iteration #34: temp = 0.000000, timing cost = 6724, wirelen = 31531 
+Info: SA placement time 11.86s
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 18.53 MHz (FAIL at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 9.06 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 2.92 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 23 endpoint(s)
+Info:          + represents [1,23) endpoint(s)
+Info: [-33961, -31307) |****+
+Info: [-31307, -28653) |******+
+Info: [-28653, -25999) | 
+Info: [-25999, -23345) | 
+Info: [-23345, -20691) |*+
+Info: [-20691, -18037) |***+
+Info: [-18037, -15383) |**+
+Info: [-15383, -12729) |**+
+Info: [-12729, -10075) |*+
+Info: [-10075,  -7421) |+
+Info: [ -7421,  -4767) | 
+Info: [ -4767,  -2113) | 
+Info: [ -2113,    541) | 
+Info: [   541,   3195) | 
+Info: [  3195,   5849) | 
+Info: [  5849,   8503) | 
+Info: [  8503,  11157) |***+
+Info: [ 11157,  13811) |******************************************+
+Info: [ 13811,  16465) |*************************************************+
+Info: [ 16465,  19119) |************************************************************ 
+Info: Checksum: 0xf8b76d86
+Info: Routing globals...
+Info:     routing clock net $glbnet$clk$TRELLIS_IO_IN using global 0
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 17674 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      337        662 |  337   662 |     17102|       0.32       0.32|
+Info:       2000 |      788       1211 |  451   549 |     16674|       0.11       0.43|
+Info:       3000 |     1140       1859 |  352   648 |     16499|       0.09       0.53|
+Info:       4000 |     1482       2517 |  342   658 |     16369|       0.10       0.63|
+Info:       5000 |     1847       3152 |  365   635 |     16177|       0.11       0.73|
+Info:       6000 |     2185       3814 |  338   662 |     16009|       0.10       0.83|
+Info:       7000 |     2434       4565 |  249   751 |     15799|       0.10       0.93|
+Info:       8000 |     2759       5240 |  325   675 |     15836|       0.12       1.05|
+Info:       9000 |     3135       5864 |  376   624 |     15543|       0.13       1.18|
+Info:      10000 |     3489       6510 |  354   646 |     15353|       0.12       1.30|
+Info:      11000 |     3857       7142 |  368   632 |     15289|       0.13       1.43|
+Info:      12000 |     4395       7604 |  538   462 |     15063|       0.12       1.55|
+Info:      13000 |     4759       8240 |  364   636 |     15008|       0.12       1.67|
+Info:      14000 |     5206       8793 |  447   553 |     15108|       0.13       1.80|
+Info:      15000 |     5397       9602 |  191   809 |     14985|       0.10       1.90|
+Info:      16000 |     5743      10256 |  346   654 |     14948|       0.12       2.02|
+Info:      17000 |     6057      10942 |  314   686 |     14913|       0.15       2.17|
+Info:      18000 |     6416      11583 |  359   641 |     14847|       0.13       2.30|
+Info:      19000 |     6806      12193 |  390   610 |     14715|       0.13       2.42|
+Info:      20000 |     7035      12964 |  229   771 |     14667|       0.12       2.55|
+Info:      21000 |     7556      13443 |  521   479 |     14604|       0.14       2.69|
+Info:      22000 |     8129      13870 |  573   427 |     14525|       0.14       2.82|
+Info:      23000 |     8558      14441 |  429   571 |     14445|       0.16       2.98|
+Info:      24000 |     9113      14886 |  555   445 |     14429|       0.15       3.12|
+Info:      25000 |     9575      15424 |  462   538 |     14344|       0.17       3.29|
+Info:      26000 |     9782      16217 |  207   793 |     14415|       0.17       3.46|
+Info:      27000 |     9968      17031 |  186   814 |     14330|       0.15       3.61|
+Info:      28000 |    10345      17654 |  377   623 |     14244|       0.13       3.74|
+Info:      29000 |    10966      18033 |  621   379 |     14124|       0.14       3.88|
+Info:      30000 |    11483      18516 |  517   483 |     14072|       0.14       4.02|
+Info:      31000 |    11917      19082 |  434   566 |     14024|       0.15       4.17|
+Info:      32000 |    12373      19626 |  456   544 |     13988|       0.20       4.37|
+Info:      33000 |    12692      20307 |  319   681 |     13887|       0.12       4.49|
+Info:      34000 |    13193      20806 |  501   499 |     13806|       0.16       4.65|
+Info:      35000 |    13727      21272 |  534   466 |     13707|       0.16       4.80|
+Info:      36000 |    14272      21727 |  545   455 |     13685|       0.16       4.96|
+Info:      37000 |    14595      22404 |  323   677 |     13566|       0.12       5.09|
+Info:      38000 |    15176      22823 |  581   419 |     13526|       0.18       5.27|
+Info:      39000 |    15598      23401 |  422   578 |     13503|       0.14       5.41|
+Info:      40000 |    16123      23876 |  525   475 |     13477|       0.17       5.58|
+Info:      41000 |    16653      24346 |  530   470 |     13388|       0.14       5.73|
+Info:      42000 |    17081      24918 |  428   572 |     13317|       0.15       5.88|
+Info:      43000 |    17660      25339 |  579   421 |     13218|       0.19       6.07|
+Info:      44000 |    18172      25827 |  512   488 |     13176|       0.16       6.23|
+Info:      45000 |    18672      26327 |  500   500 |     13193|       0.16       6.39|
+Info:      46000 |    18909      27090 |  237   763 |     13081|       0.14       6.53|
+Info:      47000 |    19428      27571 |  519   481 |     13007|       0.15       6.68|
+Info:      48000 |    19935      28064 |  507   493 |     13117|       0.16       6.83|
+Info:      49000 |    20318      28681 |  383   617 |     12875|       0.18       7.01|
+Info:      50000 |    20801      29198 |  483   517 |     12805|       0.18       7.19|
+Info:      51000 |    21371      29628 |  570   430 |     12577|       0.17       7.36|
+Info:      52000 |    21935      30064 |  564   436 |     12545|       0.21       7.57|
+Info:      53000 |    22349      30650 |  414   586 |     12450|       0.17       7.75|
+Info:      54000 |    22880      31119 |  531   469 |     12377|       0.27       8.01|
+Info:      55000 |    23474      31525 |  594   406 |     12268|       0.19       8.20|
+Info:      56000 |    23942      32057 |  468   532 |     12267|       0.41       8.61|
+Info:      57000 |    24360      32639 |  418   582 |     12094|       0.20       8.80|
+Info:      58000 |    24890      33109 |  530   470 |     11967|       0.24       9.05|
+Info:      59000 |    25512      33487 |  622   378 |     11847|       0.20       9.25|
+Info:      60000 |    26106      33893 |  594   406 |     11772|       0.23       9.48|
+Info:      61000 |    26629      34370 |  523   477 |     11662|       0.17       9.65|
+Info:      62000 |    27180      34819 |  551   449 |     11612|       0.23       9.88|
+Info:      63000 |    27699      35300 |  519   481 |     11531|       0.21      10.09|
+Info:      64000 |    28264      35735 |  565   435 |     11364|       0.22      10.30|
+Info:      65000 |    28836      36163 |  572   428 |     11219|       0.25      10.56|
+Info:      66000 |    29446      36553 |  610   390 |     11074|       0.23      10.78|
+Info:      67000 |    30090      36909 |  644   356 |     10964|       0.23      11.01|
+Info:      68000 |    30663      37336 |  573   427 |     10944|       0.27      11.28|
+Info:      69000 |    31261      37738 |  598   402 |     10894|       0.23      11.51|
+Info:      70000 |    31868      38131 |  607   393 |     10784|       0.21      11.72|
+Info:      71000 |    32349      38650 |  481   519 |     10722|       0.20      11.92|
+Info:      72000 |    32798      39201 |  449   551 |     10787|       0.17      12.09|
+Info:      73000 |    33334      39665 |  536   464 |     10571|       0.17      12.27|
+Info:      74000 |    33989      40010 |  655   345 |     10377|       0.19      12.46|
+Info:      75000 |    34692      40307 |  703   297 |     10294|       0.21      12.67|
+Info:      76000 |    35429      40570 |  737   263 |     10214|       0.22      12.89|
+Info:      77000 |    35906      41093 |  477   523 |     10172|       0.21      13.10|
+Info:      78000 |    36523      41476 |  617   383 |     10012|       0.15      13.25|
+Info:      79000 |    37129      41870 |  606   394 |      9791|       0.19      13.44|
+Info:      80000 |    37633      42366 |  504   496 |      9595|       0.19      13.62|
+Info:      81000 |    38160      42839 |  527   473 |      9309|       0.20      13.82|
+Info:      82000 |    38786      43213 |  626   374 |      9136|       0.21      14.03|
+Info:      83000 |    39464      43535 |  678   322 |      9052|       0.19      14.22|
+Info:      84000 |    40170      43829 |  706   294 |      9020|       0.24      14.46|
+Info:      85000 |    40795      44204 |  625   375 |      8948|       0.29      14.75|
+Info:      86000 |    41423      44576 |  628   372 |      8829|       0.25      15.00|
+Info:      87000 |    41890      45109 |  467   533 |      8845|       0.50      15.49|
+Info:      88000 |    42468      45531 |  578   422 |      8815|       0.30      15.79|
+Info:      89000 |    42937      46062 |  469   531 |      8808|       0.38      16.17|
+Info:      90000 |    43597      46402 |  660   340 |      8687|       0.17      16.34|
+Info:      91000 |    44318      46681 |  721   279 |      8636|       0.21      16.55|
+Info:      92000 |    45055      46944 |  737   263 |      8577|       0.20      16.75|
+Info:      93000 |    45903      47096 |  848   152 |      8546|       0.17      16.92|
+Info:      94000 |    46766      47233 |  863   137 |      8477|       0.18      17.10|
+Info:      95000 |    47539      47460 |  773   227 |      8355|       0.19      17.29|
+Info:      96000 |    48219      47780 |  680   320 |      8135|       0.15      17.44|
+Info:      97000 |    48774      48225 |  555   445 |      7801|       0.16      17.59|
+Info:      98000 |    49118      48637 |  344   412 |      7325|       0.14      17.73|
+Info:      99000 |    49356      49008 |  238   371 |      6832|       0.22      17.95|
+Info:     100000 |    49861      49329 |  505   321 |      6507|       0.25      18.20|
+Info:     101000 |    50152      49737 |  291   408 |      5838|       0.12      18.32|
+Info:     102000 |    50565      50277 |  413   540 |      5301|       0.16      18.48|
+Info:     103000 |    50733      51108 |  168   831 |      4685|       0.13      18.62|
+Info:     104000 |    51039      51802 |  306   694 |      4251|       0.21      18.83|
+Info:     105000 |    51406      52435 |  367   633 |      3886|       0.30      19.13|
+Info:     106000 |    51704      53137 |  298   702 |      3314|       0.29      19.42|
+Info:     107000 |    51919      53922 |  215   785 |      2797|       0.19      19.61|
+Info:     108000 |    52154      54684 |  235   762 |      2396|       0.18      19.79|
+Info:     109000 |    52509      55329 |  355   645 |      1919|       0.20      20.00|
+Info:     110000 |    52743      56095 |  234   766 |      1237|       0.21      20.20|
+Info:     111000 |    53057      56742 |  314   647 |       686|       0.18      20.38|
+Info:     112000 |    53317      57394 |  260   652 |        84|       0.19      20.57|
+Info:     112136 |    53362      57480 |   45    86 |         0|       0.09      20.67|
+Info: Routing complete.
+Info: Router1 time 20.67s
+Info: Checksum: 0x3e2fb748
+
+Info: Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source u.bit_index_TRELLIS_FF_Q_6.Q
+Info:  1.8  2.4    Net u.bit_index[1] budget 0.000000 ns (90,11) -> (73,9)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:96.34-96.50
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.3  2.6  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  0.0  2.6    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D1 budget 0.000000 ns (73,9) -> (73,9)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.62-157.64
+Info:  0.2  2.9  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.0  2.9    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1 budget 0.000000 ns (73,9) -> (73,9)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.70-157.72
+Info:  0.2  3.1  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C_L6MUX21_Z_2_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  1.3  4.4    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z_C[1] budget 0.000000 ns (73,9) -> (83,8)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_ALUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2  4.6  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_ALUT_LUT4_Z.F
+Info:  0.0  4.6    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_ALUT budget 0.000000 ns (83,8) -> (83,8)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:133.22-133.24
+Info:  0.2  4.8  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  1.0  5.8    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0[3] budget 0.000000 ns (83,8) -> (83,12)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2  6.0  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.F
+Info:  0.0  6.0    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1_PFUMX_Z_ALUT budget 0.000000 ns (83,12) -> (83,12)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.30-157.32
+Info:  0.2  6.2  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  0.0  6.2    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1 budget 0.000000 ns (83,12) -> (83,12)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.54-157.56
+Info:  0.2  6.4  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.0  6.4    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D0 budget 0.000000 ns (83,12) -> (83,12)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.FXA
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.66-157.68
+Info:  0.2  6.7  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  1.3  8.0    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D0_L6MUX21_Z_D0_PFUMX_Z_C0[4] budget 0.000000 ns (83,12) -> (88,17)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.3  8.3  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  0.0  8.3    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1_L6MUX21_Z_D1 budget 0.000000 ns (88,17) -> (88,17)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.62-157.64
+Info:  0.2  8.5  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.0  8.5    Net u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1 budget 0.000000 ns (88,17) -> (88,17)
+Info:                Sink u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.70-157.72
+Info:  0.2  8.7  Source u.selected_a1_LUT4_Z_A_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  1.9 10.6    Net u.selected_a1_LUT4_Z_A[0] budget 0.000000 ns (88,17) -> (77,26)
+Info:                Sink u.selected_a1_LUT4_Z_253.A
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 10.9  Source u.selected_a1_LUT4_Z_253.F
+Info:  1.2 12.1    Net u.selected_a1[0] budget 0.000000 ns (77,26) -> (74,25)
+Info:                Sink u.add_result1_CCU2C_S0_128$CCU2_COMB0.B
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:23.18-23.29
+Info:  0.4 12.5  Source u.add_result1_CCU2C_S0_128$CCU2_COMB0.FCO
+Info:  0.0 12.5    Net u.add_result1_CCU2C_S0_128$CCU2_FCI_INT budget 0.000000 ns (74,25) -> (74,25)
+Info:                Sink u.add_result1_CCU2C_S0_128$CCU2_COMB1.FCI
+Info:  0.0 12.5  Source u.add_result1_CCU2C_S0_128$CCU2_COMB1.FCO
+Info:  0.0 12.5    Net u.add_result1_CCU2C_S0_41_COUT[1] budget 0.000000 ns (74,25) -> (74,25)
+Info:                Sink u.add_result1_CCU2C_S0_38$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 12.6  Source u.add_result1_CCU2C_S0_38$CCU2_COMB0.FCO
+Info:  0.0 12.6    Net u.add_result1_CCU2C_S0_38$CCU2_FCI_INT budget 0.000000 ns (74,25) -> (74,25)
+Info:                Sink u.add_result1_CCU2C_S0_38$CCU2_COMB1.FCI
+Info:  0.0 12.6  Source u.add_result1_CCU2C_S0_38$CCU2_COMB1.FCO
+Info:  0.0 12.6    Net u.add_result1_CCU2C_S0_41_COUT[3] budget 0.000000 ns (74,25) -> (74,25)
+Info:                Sink u.add_result1_CCU2C_S0_27$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 12.7  Source u.add_result1_CCU2C_S0_27$CCU2_COMB0.FCO
+Info:  0.0 12.7    Net u.add_result1_CCU2C_S0_27$CCU2_FCI_INT budget 0.000000 ns (74,25) -> (74,25)
+Info:                Sink u.add_result1_CCU2C_S0_27$CCU2_COMB1.FCI
+Info:  0.0 12.7  Source u.add_result1_CCU2C_S0_27$CCU2_COMB1.FCO
+Info:  0.0 12.7    Net u.add_result1_CCU2C_S0_41_COUT[5] budget 0.000000 ns (74,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_16$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 12.7  Source u.add_result1_CCU2C_S0_16$CCU2_COMB0.FCO
+Info:  0.0 12.7    Net u.add_result1_CCU2C_S0_16$CCU2_FCI_INT budget 0.000000 ns (75,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_16$CCU2_COMB1.FCI
+Info:  0.0 12.7  Source u.add_result1_CCU2C_S0_16$CCU2_COMB1.FCO
+Info:  0.0 12.7    Net u.add_result1_CCU2C_S0_41_COUT[7] budget 0.000000 ns (75,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_5$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 12.8  Source u.add_result1_CCU2C_S0_5$CCU2_COMB0.FCO
+Info:  0.0 12.8    Net u.add_result1_CCU2C_S0_5$CCU2_FCI_INT budget 0.000000 ns (75,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_5$CCU2_COMB1.FCI
+Info:  0.0 12.8  Source u.add_result1_CCU2C_S0_5$CCU2_COMB1.FCO
+Info:  0.0 12.8    Net u.add_result1_CCU2C_S0_41_COUT[9] budget 0.000000 ns (75,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_122$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 12.9  Source u.add_result1_CCU2C_S0_122$CCU2_COMB0.FCO
+Info:  0.0 12.9    Net u.add_result1_CCU2C_S0_122$CCU2_FCI_INT budget 0.000000 ns (75,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_122$CCU2_COMB1.FCI
+Info:  0.0 12.9  Source u.add_result1_CCU2C_S0_122$CCU2_COMB1.FCO
+Info:  0.0 12.9    Net u.add_result1_CCU2C_S0_41_COUT[11] budget 0.000000 ns (75,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_111$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 12.9  Source u.add_result1_CCU2C_S0_111$CCU2_COMB0.FCO
+Info:  0.0 12.9    Net u.add_result1_CCU2C_S0_111$CCU2_FCI_INT budget 0.000000 ns (75,25) -> (75,25)
+Info:                Sink u.add_result1_CCU2C_S0_111$CCU2_COMB1.FCI
+Info:  0.0 12.9  Source u.add_result1_CCU2C_S0_111$CCU2_COMB1.FCO
+Info:  0.0 12.9    Net u.add_result1_CCU2C_S0_41_COUT[13] budget 0.000000 ns (75,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_100$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.0  Source u.add_result1_CCU2C_S0_100$CCU2_COMB0.FCO
+Info:  0.0 13.0    Net u.add_result1_CCU2C_S0_100$CCU2_FCI_INT budget 0.000000 ns (76,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_100$CCU2_COMB1.FCI
+Info:  0.0 13.0  Source u.add_result1_CCU2C_S0_100$CCU2_COMB1.FCO
+Info:  0.0 13.0    Net u.add_result1_CCU2C_S0_41_COUT[15] budget 0.000000 ns (76,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_89$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.1  Source u.add_result1_CCU2C_S0_89$CCU2_COMB0.FCO
+Info:  0.0 13.1    Net u.add_result1_CCU2C_S0_89$CCU2_FCI_INT budget 0.000000 ns (76,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_89$CCU2_COMB1.FCI
+Info:  0.0 13.1  Source u.add_result1_CCU2C_S0_89$CCU2_COMB1.FCO
+Info:  0.0 13.1    Net u.add_result1_CCU2C_S0_41_COUT[17] budget 0.000000 ns (76,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_78$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.2  Source u.add_result1_CCU2C_S0_78$CCU2_COMB0.FCO
+Info:  0.0 13.2    Net u.add_result1_CCU2C_S0_78$CCU2_FCI_INT budget 0.000000 ns (76,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_78$CCU2_COMB1.FCI
+Info:  0.0 13.2  Source u.add_result1_CCU2C_S0_78$CCU2_COMB1.FCO
+Info:  0.0 13.2    Net u.add_result1_CCU2C_S0_41_COUT[19] budget 0.000000 ns (76,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_67$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.2  Source u.add_result1_CCU2C_S0_67$CCU2_COMB0.FCO
+Info:  0.0 13.2    Net u.add_result1_CCU2C_S0_67$CCU2_FCI_INT budget 0.000000 ns (76,25) -> (76,25)
+Info:                Sink u.add_result1_CCU2C_S0_67$CCU2_COMB1.FCI
+Info:  0.0 13.2  Source u.add_result1_CCU2C_S0_67$CCU2_COMB1.FCO
+Info:  0.0 13.2    Net u.add_result1_CCU2C_S0_41_COUT[21] budget 0.000000 ns (76,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_56$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.3  Source u.add_result1_CCU2C_S0_56$CCU2_COMB0.FCO
+Info:  0.0 13.3    Net u.add_result1_CCU2C_S0_56$CCU2_FCI_INT budget 0.000000 ns (77,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_56$CCU2_COMB1.FCI
+Info:  0.0 13.3  Source u.add_result1_CCU2C_S0_56$CCU2_COMB1.FCO
+Info:  0.0 13.3    Net u.add_result1_CCU2C_S0_41_COUT[23] budget 0.000000 ns (77,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_45$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.4  Source u.add_result1_CCU2C_S0_45$CCU2_COMB0.FCO
+Info:  0.0 13.4    Net u.add_result1_CCU2C_S0_45$CCU2_FCI_INT budget 0.000000 ns (77,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_45$CCU2_COMB1.FCI
+Info:  0.0 13.4  Source u.add_result1_CCU2C_S0_45$CCU2_COMB1.FCO
+Info:  0.0 13.4    Net u.add_result1_CCU2C_S0_41_COUT[25] budget 0.000000 ns (77,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_40$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.4  Source u.add_result1_CCU2C_S0_40$CCU2_COMB0.FCO
+Info:  0.0 13.4    Net u.add_result1_CCU2C_S0_40$CCU2_FCI_INT budget 0.000000 ns (77,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_40$CCU2_COMB1.FCI
+Info:  0.0 13.4  Source u.add_result1_CCU2C_S0_40$CCU2_COMB1.FCO
+Info:  0.0 13.4    Net u.add_result1_CCU2C_S0_41_COUT[27] budget 0.000000 ns (77,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_39$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.5  Source u.add_result1_CCU2C_S0_39$CCU2_COMB0.FCO
+Info:  0.0 13.5    Net u.add_result1_CCU2C_S0_39$CCU2_FCI_INT budget 0.000000 ns (77,25) -> (77,25)
+Info:                Sink u.add_result1_CCU2C_S0_39$CCU2_COMB1.FCI
+Info:  0.0 13.5  Source u.add_result1_CCU2C_S0_39$CCU2_COMB1.FCO
+Info:  0.0 13.5    Net u.add_result1_CCU2C_S0_41_COUT[29] budget 0.000000 ns (77,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_37$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.6  Source u.add_result1_CCU2C_S0_37$CCU2_COMB0.FCO
+Info:  0.0 13.6    Net u.add_result1_CCU2C_S0_37$CCU2_FCI_INT budget 0.000000 ns (78,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_37$CCU2_COMB1.FCI
+Info:  0.0 13.6  Source u.add_result1_CCU2C_S0_37$CCU2_COMB1.FCO
+Info:  0.0 13.6    Net u.add_result1_CCU2C_S0_41_COUT[31] budget 0.000000 ns (78,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_36$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.6  Source u.add_result1_CCU2C_S0_36$CCU2_COMB0.FCO
+Info:  0.0 13.6    Net u.add_result1_CCU2C_S0_36$CCU2_FCI_INT budget 0.000000 ns (78,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_36$CCU2_COMB1.FCI
+Info:  0.0 13.6  Source u.add_result1_CCU2C_S0_36$CCU2_COMB1.FCO
+Info:  0.0 13.6    Net u.add_result1_CCU2C_S0_41_COUT[33] budget 0.000000 ns (78,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_35$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.7  Source u.add_result1_CCU2C_S0_35$CCU2_COMB0.FCO
+Info:  0.0 13.7    Net u.add_result1_CCU2C_S0_35$CCU2_FCI_INT budget 0.000000 ns (78,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_35$CCU2_COMB1.FCI
+Info:  0.0 13.7  Source u.add_result1_CCU2C_S0_35$CCU2_COMB1.FCO
+Info:  0.0 13.7    Net u.add_result1_CCU2C_S0_41_COUT[35] budget 0.000000 ns (78,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_34$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.8  Source u.add_result1_CCU2C_S0_34$CCU2_COMB0.FCO
+Info:  0.0 13.8    Net u.add_result1_CCU2C_S0_34$CCU2_FCI_INT budget 0.000000 ns (78,25) -> (78,25)
+Info:                Sink u.add_result1_CCU2C_S0_34$CCU2_COMB1.FCI
+Info:  0.0 13.8  Source u.add_result1_CCU2C_S0_34$CCU2_COMB1.FCO
+Info:  0.0 13.8    Net u.add_result1_CCU2C_S0_41_COUT[37] budget 0.000000 ns (78,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_33$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.9  Source u.add_result1_CCU2C_S0_33$CCU2_COMB0.FCO
+Info:  0.0 13.9    Net u.add_result1_CCU2C_S0_33$CCU2_FCI_INT budget 0.000000 ns (79,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_33$CCU2_COMB1.FCI
+Info:  0.0 13.9  Source u.add_result1_CCU2C_S0_33$CCU2_COMB1.FCO
+Info:  0.0 13.9    Net u.add_result1_CCU2C_S0_41_COUT[39] budget 0.000000 ns (79,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_32$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 13.9  Source u.add_result1_CCU2C_S0_32$CCU2_COMB0.FCO
+Info:  0.0 13.9    Net u.add_result1_CCU2C_S0_32$CCU2_FCI_INT budget 0.000000 ns (79,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_32$CCU2_COMB1.FCI
+Info:  0.0 13.9  Source u.add_result1_CCU2C_S0_32$CCU2_COMB1.FCO
+Info:  0.0 13.9    Net u.add_result1_CCU2C_S0_41_COUT[41] budget 0.000000 ns (79,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_31$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.0  Source u.add_result1_CCU2C_S0_31$CCU2_COMB0.FCO
+Info:  0.0 14.0    Net u.add_result1_CCU2C_S0_31$CCU2_FCI_INT budget 0.000000 ns (79,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_31$CCU2_COMB1.FCI
+Info:  0.0 14.0  Source u.add_result1_CCU2C_S0_31$CCU2_COMB1.FCO
+Info:  0.0 14.0    Net u.add_result1_CCU2C_S0_41_COUT[43] budget 0.000000 ns (79,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_30$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.1  Source u.add_result1_CCU2C_S0_30$CCU2_COMB0.FCO
+Info:  0.0 14.1    Net u.add_result1_CCU2C_S0_30$CCU2_FCI_INT budget 0.000000 ns (79,25) -> (79,25)
+Info:                Sink u.add_result1_CCU2C_S0_30$CCU2_COMB1.FCI
+Info:  0.0 14.1  Source u.add_result1_CCU2C_S0_30$CCU2_COMB1.FCO
+Info:  0.0 14.1    Net u.add_result1_CCU2C_S0_41_COUT[45] budget 0.000000 ns (79,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_29$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.1  Source u.add_result1_CCU2C_S0_29$CCU2_COMB0.FCO
+Info:  0.0 14.1    Net u.add_result1_CCU2C_S0_29$CCU2_FCI_INT budget 0.000000 ns (80,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_29$CCU2_COMB1.FCI
+Info:  0.0 14.1  Source u.add_result1_CCU2C_S0_29$CCU2_COMB1.FCO
+Info:  0.0 14.1    Net u.add_result1_CCU2C_S0_41_COUT[47] budget 0.000000 ns (80,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_28$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.2  Source u.add_result1_CCU2C_S0_28$CCU2_COMB0.FCO
+Info:  0.0 14.2    Net u.add_result1_CCU2C_S0_28$CCU2_FCI_INT budget 0.000000 ns (80,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_28$CCU2_COMB1.FCI
+Info:  0.0 14.2  Source u.add_result1_CCU2C_S0_28$CCU2_COMB1.FCO
+Info:  0.0 14.2    Net u.add_result1_CCU2C_S0_41_COUT[49] budget 0.000000 ns (80,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_26$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.3  Source u.add_result1_CCU2C_S0_26$CCU2_COMB0.FCO
+Info:  0.0 14.3    Net u.add_result1_CCU2C_S0_26$CCU2_FCI_INT budget 0.000000 ns (80,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_26$CCU2_COMB1.FCI
+Info:  0.0 14.3  Source u.add_result1_CCU2C_S0_26$CCU2_COMB1.FCO
+Info:  0.0 14.3    Net u.add_result1_CCU2C_S0_41_COUT[51] budget 0.000000 ns (80,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_25$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.4  Source u.add_result1_CCU2C_S0_25$CCU2_COMB0.FCO
+Info:  0.0 14.4    Net u.add_result1_CCU2C_S0_25$CCU2_FCI_INT budget 0.000000 ns (80,25) -> (80,25)
+Info:                Sink u.add_result1_CCU2C_S0_25$CCU2_COMB1.FCI
+Info:  0.0 14.4  Source u.add_result1_CCU2C_S0_25$CCU2_COMB1.FCO
+Info:  0.0 14.4    Net u.add_result1_CCU2C_S0_41_COUT[53] budget 0.000000 ns (80,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_24$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.4  Source u.add_result1_CCU2C_S0_24$CCU2_COMB0.FCO
+Info:  0.0 14.4    Net u.add_result1_CCU2C_S0_24$CCU2_FCI_INT budget 0.000000 ns (81,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_24$CCU2_COMB1.FCI
+Info:  0.0 14.4  Source u.add_result1_CCU2C_S0_24$CCU2_COMB1.FCO
+Info:  0.0 14.4    Net u.add_result1_CCU2C_S0_41_COUT[55] budget 0.000000 ns (81,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_23$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.5  Source u.add_result1_CCU2C_S0_23$CCU2_COMB0.FCO
+Info:  0.0 14.5    Net u.add_result1_CCU2C_S0_23$CCU2_FCI_INT budget 0.000000 ns (81,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_23$CCU2_COMB1.FCI
+Info:  0.0 14.5  Source u.add_result1_CCU2C_S0_23$CCU2_COMB1.FCO
+Info:  0.0 14.5    Net u.add_result1_CCU2C_S0_41_COUT[57] budget 0.000000 ns (81,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_22$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.6  Source u.add_result1_CCU2C_S0_22$CCU2_COMB0.FCO
+Info:  0.0 14.6    Net u.add_result1_CCU2C_S0_22$CCU2_FCI_INT budget 0.000000 ns (81,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_22$CCU2_COMB1.FCI
+Info:  0.0 14.6  Source u.add_result1_CCU2C_S0_22$CCU2_COMB1.FCO
+Info:  0.0 14.6    Net u.add_result1_CCU2C_S0_41_COUT[59] budget 0.000000 ns (81,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_21$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.6  Source u.add_result1_CCU2C_S0_21$CCU2_COMB0.FCO
+Info:  0.0 14.6    Net u.add_result1_CCU2C_S0_21$CCU2_FCI_INT budget 0.000000 ns (81,25) -> (81,25)
+Info:                Sink u.add_result1_CCU2C_S0_21$CCU2_COMB1.FCI
+Info:  0.0 14.6  Source u.add_result1_CCU2C_S0_21$CCU2_COMB1.FCO
+Info:  0.0 14.6    Net u.add_result1_CCU2C_S0_41_COUT[61] budget 0.000000 ns (81,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_20$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.7  Source u.add_result1_CCU2C_S0_20$CCU2_COMB0.FCO
+Info:  0.0 14.7    Net u.add_result1_CCU2C_S0_20$CCU2_FCI_INT budget 0.000000 ns (82,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_20$CCU2_COMB1.FCI
+Info:  0.0 14.7  Source u.add_result1_CCU2C_S0_20$CCU2_COMB1.FCO
+Info:  0.0 14.7    Net u.add_result1_CCU2C_S0_41_COUT[63] budget 0.000000 ns (82,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_19$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.8  Source u.add_result1_CCU2C_S0_19$CCU2_COMB0.FCO
+Info:  0.0 14.8    Net u.add_result1_CCU2C_S0_19$CCU2_FCI_INT budget 0.000000 ns (82,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_19$CCU2_COMB1.FCI
+Info:  0.0 14.8  Source u.add_result1_CCU2C_S0_19$CCU2_COMB1.FCO
+Info:  0.0 14.8    Net u.add_result1_CCU2C_S0_41_COUT[65] budget 0.000000 ns (82,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_18$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.9  Source u.add_result1_CCU2C_S0_18$CCU2_COMB0.FCO
+Info:  0.0 14.9    Net u.add_result1_CCU2C_S0_18$CCU2_FCI_INT budget 0.000000 ns (82,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_18$CCU2_COMB1.FCI
+Info:  0.0 14.9  Source u.add_result1_CCU2C_S0_18$CCU2_COMB1.FCO
+Info:  0.0 14.9    Net u.add_result1_CCU2C_S0_41_COUT[67] budget 0.000000 ns (82,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_17$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 14.9  Source u.add_result1_CCU2C_S0_17$CCU2_COMB0.FCO
+Info:  0.0 14.9    Net u.add_result1_CCU2C_S0_17$CCU2_FCI_INT budget 0.000000 ns (82,25) -> (82,25)
+Info:                Sink u.add_result1_CCU2C_S0_17$CCU2_COMB1.FCI
+Info:  0.0 14.9  Source u.add_result1_CCU2C_S0_17$CCU2_COMB1.FCO
+Info:  0.0 14.9    Net u.add_result1_CCU2C_S0_41_COUT[69] budget 0.000000 ns (82,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_15$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.0  Source u.add_result1_CCU2C_S0_15$CCU2_COMB0.FCO
+Info:  0.0 15.0    Net u.add_result1_CCU2C_S0_15$CCU2_FCI_INT budget 0.000000 ns (83,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_15$CCU2_COMB1.FCI
+Info:  0.0 15.0  Source u.add_result1_CCU2C_S0_15$CCU2_COMB1.FCO
+Info:  0.0 15.0    Net u.add_result1_CCU2C_S0_41_COUT[71] budget 0.000000 ns (83,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_14$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.1  Source u.add_result1_CCU2C_S0_14$CCU2_COMB0.FCO
+Info:  0.0 15.1    Net u.add_result1_CCU2C_S0_14$CCU2_FCI_INT budget 0.000000 ns (83,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_14$CCU2_COMB1.FCI
+Info:  0.0 15.1  Source u.add_result1_CCU2C_S0_14$CCU2_COMB1.FCO
+Info:  0.0 15.1    Net u.add_result1_CCU2C_S0_41_COUT[73] budget 0.000000 ns (83,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_13$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.1  Source u.add_result1_CCU2C_S0_13$CCU2_COMB0.FCO
+Info:  0.0 15.1    Net u.add_result1_CCU2C_S0_13$CCU2_FCI_INT budget 0.000000 ns (83,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_13$CCU2_COMB1.FCI
+Info:  0.0 15.1  Source u.add_result1_CCU2C_S0_13$CCU2_COMB1.FCO
+Info:  0.0 15.1    Net u.add_result1_CCU2C_S0_41_COUT[75] budget 0.000000 ns (83,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_12$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.2  Source u.add_result1_CCU2C_S0_12$CCU2_COMB0.FCO
+Info:  0.0 15.2    Net u.add_result1_CCU2C_S0_12$CCU2_FCI_INT budget 0.000000 ns (83,25) -> (83,25)
+Info:                Sink u.add_result1_CCU2C_S0_12$CCU2_COMB1.FCI
+Info:  0.0 15.2  Source u.add_result1_CCU2C_S0_12$CCU2_COMB1.FCO
+Info:  0.0 15.2    Net u.add_result1_CCU2C_S0_41_COUT[77] budget 0.000000 ns (83,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_11$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.3  Source u.add_result1_CCU2C_S0_11$CCU2_COMB0.FCO
+Info:  0.0 15.3    Net u.add_result1_CCU2C_S0_11$CCU2_FCI_INT budget 0.000000 ns (84,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_11$CCU2_COMB1.FCI
+Info:  0.0 15.3  Source u.add_result1_CCU2C_S0_11$CCU2_COMB1.FCO
+Info:  0.0 15.3    Net u.add_result1_CCU2C_S0_41_COUT[79] budget 0.000000 ns (84,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_10$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.4  Source u.add_result1_CCU2C_S0_10$CCU2_COMB0.FCO
+Info:  0.0 15.4    Net u.add_result1_CCU2C_S0_10$CCU2_FCI_INT budget 0.000000 ns (84,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_10$CCU2_COMB1.FCI
+Info:  0.0 15.4  Source u.add_result1_CCU2C_S0_10$CCU2_COMB1.FCO
+Info:  0.0 15.4    Net u.add_result1_CCU2C_S0_41_COUT[81] budget 0.000000 ns (84,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_9$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.4  Source u.add_result1_CCU2C_S0_9$CCU2_COMB0.FCO
+Info:  0.0 15.4    Net u.add_result1_CCU2C_S0_9$CCU2_FCI_INT budget 0.000000 ns (84,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_9$CCU2_COMB1.FCI
+Info:  0.0 15.4  Source u.add_result1_CCU2C_S0_9$CCU2_COMB1.FCO
+Info:  0.0 15.4    Net u.add_result1_CCU2C_S0_41_COUT[83] budget 0.000000 ns (84,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_8$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.5  Source u.add_result1_CCU2C_S0_8$CCU2_COMB0.FCO
+Info:  0.0 15.5    Net u.add_result1_CCU2C_S0_8$CCU2_FCI_INT budget 0.000000 ns (84,25) -> (84,25)
+Info:                Sink u.add_result1_CCU2C_S0_8$CCU2_COMB1.FCI
+Info:  0.0 15.5  Source u.add_result1_CCU2C_S0_8$CCU2_COMB1.FCO
+Info:  0.0 15.5    Net u.add_result1_CCU2C_S0_41_COUT[85] budget 0.000000 ns (84,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_7$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.6  Source u.add_result1_CCU2C_S0_7$CCU2_COMB0.FCO
+Info:  0.0 15.6    Net u.add_result1_CCU2C_S0_7$CCU2_FCI_INT budget 0.000000 ns (85,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_7$CCU2_COMB1.FCI
+Info:  0.0 15.6  Source u.add_result1_CCU2C_S0_7$CCU2_COMB1.FCO
+Info:  0.0 15.6    Net u.add_result1_CCU2C_S0_41_COUT[87] budget 0.000000 ns (85,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_6$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.6  Source u.add_result1_CCU2C_S0_6$CCU2_COMB0.FCO
+Info:  0.0 15.6    Net u.add_result1_CCU2C_S0_6$CCU2_FCI_INT budget 0.000000 ns (85,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_6$CCU2_COMB1.FCI
+Info:  0.0 15.6  Source u.add_result1_CCU2C_S0_6$CCU2_COMB1.FCO
+Info:  0.0 15.6    Net u.add_result1_CCU2C_S0_41_COUT[89] budget 0.000000 ns (85,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_4$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.7  Source u.add_result1_CCU2C_S0_4$CCU2_COMB0.FCO
+Info:  0.0 15.7    Net u.add_result1_CCU2C_S0_4$CCU2_FCI_INT budget 0.000000 ns (85,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_4$CCU2_COMB1.FCI
+Info:  0.0 15.7  Source u.add_result1_CCU2C_S0_4$CCU2_COMB1.FCO
+Info:  0.0 15.7    Net u.add_result1_CCU2C_S0_41_COUT[91] budget 0.000000 ns (85,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_3$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.8  Source u.add_result1_CCU2C_S0_3$CCU2_COMB0.FCO
+Info:  0.0 15.8    Net u.add_result1_CCU2C_S0_3$CCU2_FCI_INT budget 0.000000 ns (85,25) -> (85,25)
+Info:                Sink u.add_result1_CCU2C_S0_3$CCU2_COMB1.FCI
+Info:  0.0 15.8  Source u.add_result1_CCU2C_S0_3$CCU2_COMB1.FCO
+Info:  0.0 15.8    Net u.add_result1_CCU2C_S0_41_COUT[93] budget 0.000000 ns (85,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0_2$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.8  Source u.add_result1_CCU2C_S0_2$CCU2_COMB0.FCO
+Info:  0.0 15.8    Net u.add_result1_CCU2C_S0_2$CCU2_FCI_INT budget 0.000000 ns (86,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0_2$CCU2_COMB1.FCI
+Info:  0.0 15.8  Source u.add_result1_CCU2C_S0_2$CCU2_COMB1.FCO
+Info:  0.0 15.8    Net u.add_result1_CCU2C_S0_41_COUT[95] budget 0.000000 ns (86,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 15.9  Source u.add_result1_CCU2C_S0_1$CCU2_COMB0.FCO
+Info:  0.0 15.9    Net u.add_result1_CCU2C_S0_1$CCU2_FCI_INT budget 0.000000 ns (86,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0_1$CCU2_COMB1.FCI
+Info:  0.0 15.9  Source u.add_result1_CCU2C_S0_1$CCU2_COMB1.FCO
+Info:  0.0 15.9    Net u.add_result1_CCU2C_S0_41_COUT[97] budget 0.000000 ns (86,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.0  Source u.add_result1_CCU2C_S0$CCU2_COMB0.FCO
+Info:  0.0 16.0    Net u.add_result1_CCU2C_S0$CCU2_FCI_INT budget 0.000000 ns (86,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0$CCU2_COMB1.FCI
+Info:  0.0 16.0  Source u.add_result1_CCU2C_S0$CCU2_COMB1.FCO
+Info:  0.0 16.0    Net u.add_result1_CCU2C_S0_41_COUT[99] budget 0.000000 ns (86,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0_127$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.1  Source u.add_result1_CCU2C_S0_127$CCU2_COMB0.FCO
+Info:  0.0 16.1    Net u.add_result1_CCU2C_S0_127$CCU2_FCI_INT budget 0.000000 ns (86,25) -> (86,25)
+Info:                Sink u.add_result1_CCU2C_S0_127$CCU2_COMB1.FCI
+Info:  0.0 16.1  Source u.add_result1_CCU2C_S0_127$CCU2_COMB1.FCO
+Info:  0.0 16.1    Net u.add_result1_CCU2C_S0_41_COUT[101] budget 0.000000 ns (86,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_126$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.1  Source u.add_result1_CCU2C_S0_126$CCU2_COMB0.FCO
+Info:  0.0 16.1    Net u.add_result1_CCU2C_S0_126$CCU2_FCI_INT budget 0.000000 ns (87,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_126$CCU2_COMB1.FCI
+Info:  0.0 16.1  Source u.add_result1_CCU2C_S0_126$CCU2_COMB1.FCO
+Info:  0.0 16.1    Net u.add_result1_CCU2C_S0_41_COUT[103] budget 0.000000 ns (87,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_125$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.2  Source u.add_result1_CCU2C_S0_125$CCU2_COMB0.FCO
+Info:  0.0 16.2    Net u.add_result1_CCU2C_S0_125$CCU2_FCI_INT budget 0.000000 ns (87,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_125$CCU2_COMB1.FCI
+Info:  0.0 16.2  Source u.add_result1_CCU2C_S0_125$CCU2_COMB1.FCO
+Info:  0.0 16.2    Net u.add_result1_CCU2C_S0_41_COUT[105] budget 0.000000 ns (87,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_124$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.3  Source u.add_result1_CCU2C_S0_124$CCU2_COMB0.FCO
+Info:  0.0 16.3    Net u.add_result1_CCU2C_S0_124$CCU2_FCI_INT budget 0.000000 ns (87,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_124$CCU2_COMB1.FCI
+Info:  0.0 16.3  Source u.add_result1_CCU2C_S0_124$CCU2_COMB1.FCO
+Info:  0.0 16.3    Net u.add_result1_CCU2C_S0_41_COUT[107] budget 0.000000 ns (87,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_123$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.3  Source u.add_result1_CCU2C_S0_123$CCU2_COMB0.FCO
+Info:  0.0 16.3    Net u.add_result1_CCU2C_S0_123$CCU2_FCI_INT budget 0.000000 ns (87,25) -> (87,25)
+Info:                Sink u.add_result1_CCU2C_S0_123$CCU2_COMB1.FCI
+Info:  0.0 16.3  Source u.add_result1_CCU2C_S0_123$CCU2_COMB1.FCO
+Info:  0.0 16.3    Net u.add_result1_CCU2C_S0_41_COUT[109] budget 0.000000 ns (87,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_121$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.4  Source u.add_result1_CCU2C_S0_121$CCU2_COMB0.FCO
+Info:  0.0 16.4    Net u.add_result1_CCU2C_S0_121$CCU2_FCI_INT budget 0.000000 ns (88,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_121$CCU2_COMB1.FCI
+Info:  0.0 16.4  Source u.add_result1_CCU2C_S0_121$CCU2_COMB1.FCO
+Info:  0.0 16.4    Net u.add_result1_CCU2C_S0_41_COUT[111] budget 0.000000 ns (88,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_120$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.5  Source u.add_result1_CCU2C_S0_120$CCU2_COMB0.FCO
+Info:  0.0 16.5    Net u.add_result1_CCU2C_S0_120$CCU2_FCI_INT budget 0.000000 ns (88,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_120$CCU2_COMB1.FCI
+Info:  0.0 16.5  Source u.add_result1_CCU2C_S0_120$CCU2_COMB1.FCO
+Info:  0.0 16.5    Net u.add_result1_CCU2C_S0_41_COUT[113] budget 0.000000 ns (88,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_119$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.6  Source u.add_result1_CCU2C_S0_119$CCU2_COMB0.FCO
+Info:  0.0 16.6    Net u.add_result1_CCU2C_S0_119$CCU2_FCI_INT budget 0.000000 ns (88,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_119$CCU2_COMB1.FCI
+Info:  0.0 16.6  Source u.add_result1_CCU2C_S0_119$CCU2_COMB1.FCO
+Info:  0.0 16.6    Net u.add_result1_CCU2C_S0_41_COUT[115] budget 0.000000 ns (88,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_118$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.6  Source u.add_result1_CCU2C_S0_118$CCU2_COMB0.FCO
+Info:  0.0 16.6    Net u.add_result1_CCU2C_S0_118$CCU2_FCI_INT budget 0.000000 ns (88,25) -> (88,25)
+Info:                Sink u.add_result1_CCU2C_S0_118$CCU2_COMB1.FCI
+Info:  0.0 16.6  Source u.add_result1_CCU2C_S0_118$CCU2_COMB1.FCO
+Info:  0.0 16.6    Net u.add_result1_CCU2C_S0_41_COUT[117] budget 0.000000 ns (88,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_117$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.7  Source u.add_result1_CCU2C_S0_117$CCU2_COMB0.FCO
+Info:  0.0 16.7    Net u.add_result1_CCU2C_S0_117$CCU2_FCI_INT budget 0.000000 ns (89,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_117$CCU2_COMB1.FCI
+Info:  0.0 16.7  Source u.add_result1_CCU2C_S0_117$CCU2_COMB1.FCO
+Info:  0.0 16.7    Net u.add_result1_CCU2C_S0_41_COUT[119] budget 0.000000 ns (89,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_116$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.8  Source u.add_result1_CCU2C_S0_116$CCU2_COMB0.FCO
+Info:  0.0 16.8    Net u.add_result1_CCU2C_S0_116$CCU2_FCI_INT budget 0.000000 ns (89,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_116$CCU2_COMB1.FCI
+Info:  0.0 16.8  Source u.add_result1_CCU2C_S0_116$CCU2_COMB1.FCO
+Info:  0.0 16.8    Net u.add_result1_CCU2C_S0_41_COUT[121] budget 0.000000 ns (89,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_115$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.8  Source u.add_result1_CCU2C_S0_115$CCU2_COMB0.FCO
+Info:  0.0 16.8    Net u.add_result1_CCU2C_S0_115$CCU2_FCI_INT budget 0.000000 ns (89,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_115$CCU2_COMB1.FCI
+Info:  0.0 16.8  Source u.add_result1_CCU2C_S0_115$CCU2_COMB1.FCO
+Info:  0.0 16.8    Net u.add_result1_CCU2C_S0_41_COUT[123] budget 0.000000 ns (89,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_114$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 16.9  Source u.add_result1_CCU2C_S0_114$CCU2_COMB0.FCO
+Info:  0.0 16.9    Net u.add_result1_CCU2C_S0_114$CCU2_FCI_INT budget 0.000000 ns (89,25) -> (89,25)
+Info:                Sink u.add_result1_CCU2C_S0_114$CCU2_COMB1.FCI
+Info:  0.0 16.9  Source u.add_result1_CCU2C_S0_114$CCU2_COMB1.FCO
+Info:  0.0 16.9    Net u.add_result1_CCU2C_S0_41_COUT[125] budget 0.000000 ns (89,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_113$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.0  Source u.add_result1_CCU2C_S0_113$CCU2_COMB0.FCO
+Info:  0.0 17.0    Net u.add_result1_CCU2C_S0_113$CCU2_FCI_INT budget 0.000000 ns (90,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_113$CCU2_COMB1.FCI
+Info:  0.0 17.0  Source u.add_result1_CCU2C_S0_113$CCU2_COMB1.FCO
+Info:  0.0 17.0    Net u.add_result1_CCU2C_S0_41_COUT[127] budget 0.000000 ns (90,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_112$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.1  Source u.add_result1_CCU2C_S0_112$CCU2_COMB0.FCO
+Info:  0.0 17.1    Net u.add_result1_CCU2C_S0_112$CCU2_FCI_INT budget 0.000000 ns (90,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_112$CCU2_COMB1.FCI
+Info:  0.0 17.1  Source u.add_result1_CCU2C_S0_112$CCU2_COMB1.FCO
+Info:  0.0 17.1    Net u.add_result1_CCU2C_S0_41_COUT[129] budget 0.000000 ns (90,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_110$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.1  Source u.add_result1_CCU2C_S0_110$CCU2_COMB0.FCO
+Info:  0.0 17.1    Net u.add_result1_CCU2C_S0_110$CCU2_FCI_INT budget 0.000000 ns (90,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_110$CCU2_COMB1.FCI
+Info:  0.0 17.1  Source u.add_result1_CCU2C_S0_110$CCU2_COMB1.FCO
+Info:  0.0 17.1    Net u.add_result1_CCU2C_S0_41_COUT[131] budget 0.000000 ns (90,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_109$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.2  Source u.add_result1_CCU2C_S0_109$CCU2_COMB0.FCO
+Info:  0.0 17.2    Net u.add_result1_CCU2C_S0_109$CCU2_FCI_INT budget 0.000000 ns (90,25) -> (90,25)
+Info:                Sink u.add_result1_CCU2C_S0_109$CCU2_COMB1.FCI
+Info:  0.0 17.2  Source u.add_result1_CCU2C_S0_109$CCU2_COMB1.FCO
+Info:  0.0 17.2    Net u.add_result1_CCU2C_S0_41_COUT[133] budget 0.000000 ns (90,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_108$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.3  Source u.add_result1_CCU2C_S0_108$CCU2_COMB0.FCO
+Info:  0.0 17.3    Net u.add_result1_CCU2C_S0_108$CCU2_FCI_INT budget 0.000000 ns (91,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_108$CCU2_COMB1.FCI
+Info:  0.0 17.3  Source u.add_result1_CCU2C_S0_108$CCU2_COMB1.FCO
+Info:  0.0 17.3    Net u.add_result1_CCU2C_S0_41_COUT[135] budget 0.000000 ns (91,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_107$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.3  Source u.add_result1_CCU2C_S0_107$CCU2_COMB0.FCO
+Info:  0.0 17.3    Net u.add_result1_CCU2C_S0_107$CCU2_FCI_INT budget 0.000000 ns (91,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_107$CCU2_COMB1.FCI
+Info:  0.0 17.3  Source u.add_result1_CCU2C_S0_107$CCU2_COMB1.FCO
+Info:  0.0 17.3    Net u.add_result1_CCU2C_S0_41_COUT[137] budget 0.000000 ns (91,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_106$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.4  Source u.add_result1_CCU2C_S0_106$CCU2_COMB0.FCO
+Info:  0.0 17.4    Net u.add_result1_CCU2C_S0_106$CCU2_FCI_INT budget 0.000000 ns (91,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_106$CCU2_COMB1.FCI
+Info:  0.0 17.4  Source u.add_result1_CCU2C_S0_106$CCU2_COMB1.FCO
+Info:  0.0 17.4    Net u.add_result1_CCU2C_S0_41_COUT[139] budget 0.000000 ns (91,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_105$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.5  Source u.add_result1_CCU2C_S0_105$CCU2_COMB0.FCO
+Info:  0.0 17.5    Net u.add_result1_CCU2C_S0_105$CCU2_FCI_INT budget 0.000000 ns (91,25) -> (91,25)
+Info:                Sink u.add_result1_CCU2C_S0_105$CCU2_COMB1.FCI
+Info:  0.0 17.5  Source u.add_result1_CCU2C_S0_105$CCU2_COMB1.FCO
+Info:  0.0 17.5    Net u.add_result1_CCU2C_S0_41_COUT[141] budget 0.000000 ns (91,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_104$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.6  Source u.add_result1_CCU2C_S0_104$CCU2_COMB0.FCO
+Info:  0.0 17.6    Net u.add_result1_CCU2C_S0_104$CCU2_FCI_INT budget 0.000000 ns (92,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_104$CCU2_COMB1.FCI
+Info:  0.0 17.6  Source u.add_result1_CCU2C_S0_104$CCU2_COMB1.FCO
+Info:  0.0 17.6    Net u.add_result1_CCU2C_S0_41_COUT[143] budget 0.000000 ns (92,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_103$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.6  Source u.add_result1_CCU2C_S0_103$CCU2_COMB0.FCO
+Info:  0.0 17.6    Net u.add_result1_CCU2C_S0_103$CCU2_FCI_INT budget 0.000000 ns (92,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_103$CCU2_COMB1.FCI
+Info:  0.0 17.6  Source u.add_result1_CCU2C_S0_103$CCU2_COMB1.FCO
+Info:  0.0 17.6    Net u.add_result1_CCU2C_S0_41_COUT[145] budget 0.000000 ns (92,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_102$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.7  Source u.add_result1_CCU2C_S0_102$CCU2_COMB0.FCO
+Info:  0.0 17.7    Net u.add_result1_CCU2C_S0_102$CCU2_FCI_INT budget 0.000000 ns (92,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_102$CCU2_COMB1.FCI
+Info:  0.0 17.7  Source u.add_result1_CCU2C_S0_102$CCU2_COMB1.FCO
+Info:  0.0 17.7    Net u.add_result1_CCU2C_S0_41_COUT[147] budget 0.000000 ns (92,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_101$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.8  Source u.add_result1_CCU2C_S0_101$CCU2_COMB0.FCO
+Info:  0.0 17.8    Net u.add_result1_CCU2C_S0_101$CCU2_FCI_INT budget 0.000000 ns (92,25) -> (92,25)
+Info:                Sink u.add_result1_CCU2C_S0_101$CCU2_COMB1.FCI
+Info:  0.0 17.8  Source u.add_result1_CCU2C_S0_101$CCU2_COMB1.FCO
+Info:  0.0 17.8    Net u.add_result1_CCU2C_S0_41_COUT[149] budget 0.000000 ns (92,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_99$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.8  Source u.add_result1_CCU2C_S0_99$CCU2_COMB0.FCO
+Info:  0.0 17.8    Net u.add_result1_CCU2C_S0_99$CCU2_FCI_INT budget 0.000000 ns (93,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_99$CCU2_COMB1.FCI
+Info:  0.0 17.8  Source u.add_result1_CCU2C_S0_99$CCU2_COMB1.FCO
+Info:  0.0 17.8    Net u.add_result1_CCU2C_S0_41_COUT[151] budget 0.000000 ns (93,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_98$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 17.9  Source u.add_result1_CCU2C_S0_98$CCU2_COMB0.FCO
+Info:  0.0 17.9    Net u.add_result1_CCU2C_S0_98$CCU2_FCI_INT budget 0.000000 ns (93,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_98$CCU2_COMB1.FCI
+Info:  0.0 17.9  Source u.add_result1_CCU2C_S0_98$CCU2_COMB1.FCO
+Info:  0.0 17.9    Net u.add_result1_CCU2C_S0_41_COUT[153] budget 0.000000 ns (93,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_97$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.0  Source u.add_result1_CCU2C_S0_97$CCU2_COMB0.FCO
+Info:  0.0 18.0    Net u.add_result1_CCU2C_S0_97$CCU2_FCI_INT budget 0.000000 ns (93,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_97$CCU2_COMB1.FCI
+Info:  0.0 18.0  Source u.add_result1_CCU2C_S0_97$CCU2_COMB1.FCO
+Info:  0.0 18.0    Net u.add_result1_CCU2C_S0_41_COUT[155] budget 0.000000 ns (93,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_96$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.0  Source u.add_result1_CCU2C_S0_96$CCU2_COMB0.FCO
+Info:  0.0 18.0    Net u.add_result1_CCU2C_S0_96$CCU2_FCI_INT budget 0.000000 ns (93,25) -> (93,25)
+Info:                Sink u.add_result1_CCU2C_S0_96$CCU2_COMB1.FCI
+Info:  0.0 18.0  Source u.add_result1_CCU2C_S0_96$CCU2_COMB1.FCO
+Info:  0.0 18.0    Net u.add_result1_CCU2C_S0_41_COUT[157] budget 0.000000 ns (93,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_95$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.1  Source u.add_result1_CCU2C_S0_95$CCU2_COMB0.FCO
+Info:  0.0 18.1    Net u.add_result1_CCU2C_S0_95$CCU2_FCI_INT budget 0.000000 ns (94,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_95$CCU2_COMB1.FCI
+Info:  0.0 18.1  Source u.add_result1_CCU2C_S0_95$CCU2_COMB1.FCO
+Info:  0.0 18.1    Net u.add_result1_CCU2C_S0_41_COUT[159] budget 0.000000 ns (94,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_94$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.2  Source u.add_result1_CCU2C_S0_94$CCU2_COMB0.FCO
+Info:  0.0 18.2    Net u.add_result1_CCU2C_S0_94$CCU2_FCI_INT budget 0.000000 ns (94,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_94$CCU2_COMB1.FCI
+Info:  0.0 18.2  Source u.add_result1_CCU2C_S0_94$CCU2_COMB1.FCO
+Info:  0.0 18.2    Net u.add_result1_CCU2C_S0_41_COUT[161] budget 0.000000 ns (94,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_93$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.3  Source u.add_result1_CCU2C_S0_93$CCU2_COMB0.FCO
+Info:  0.0 18.3    Net u.add_result1_CCU2C_S0_93$CCU2_FCI_INT budget 0.000000 ns (94,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_93$CCU2_COMB1.FCI
+Info:  0.0 18.3  Source u.add_result1_CCU2C_S0_93$CCU2_COMB1.FCO
+Info:  0.0 18.3    Net u.add_result1_CCU2C_S0_41_COUT[163] budget 0.000000 ns (94,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_92$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.3  Source u.add_result1_CCU2C_S0_92$CCU2_COMB0.FCO
+Info:  0.0 18.3    Net u.add_result1_CCU2C_S0_92$CCU2_FCI_INT budget 0.000000 ns (94,25) -> (94,25)
+Info:                Sink u.add_result1_CCU2C_S0_92$CCU2_COMB1.FCI
+Info:  0.0 18.3  Source u.add_result1_CCU2C_S0_92$CCU2_COMB1.FCO
+Info:  0.0 18.3    Net u.add_result1_CCU2C_S0_41_COUT[165] budget 0.000000 ns (94,25) -> (95,25)
+Info:                Sink u.add_result1_CCU2C_S0_91$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.4  Source u.add_result1_CCU2C_S0_91$CCU2_COMB0.FCO
+Info:  0.0 18.4    Net u.add_result1_CCU2C_S0_91$CCU2_FCI_INT budget 0.000000 ns (95,25) -> (95,25)
+Info:                Sink u.add_result1_CCU2C_S0_91$CCU2_COMB1.FCI
+Info:  0.0 18.4  Source u.add_result1_CCU2C_S0_91$CCU2_COMB1.FCO
+Info:  0.0 18.4    Net u.add_result1_CCU2C_S0_41_COUT[167] budget 0.000000 ns (95,25) -> (95,25)
+Info:                Sink u.add_result1_CCU2C_S0_90$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 18.5  Source u.add_result1_CCU2C_S0_90$CCU2_COMB0.FCO
+Info:  0.0 18.5    Net u.add_result1_CCU2C_S0_90$CCU2_FCI_INT budget 0.000000 ns (95,25) -> (95,25)
+Info:                Sink u.add_result1_CCU2C_S0_90$CCU2_COMB1.FCI
+Info:  0.0 18.5  Source u.add_result1_CCU2C_S0_90$CCU2_COMB1.FCO
+Info:  0.0 18.5    Net u.add_result1_CCU2C_S0_41_COUT[169] budget 0.000000 ns (95,25) -> (95,25)
+Info:                Sink u.add_result1_CCU2C_S0_88$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:37.26-37.45
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.4 18.9  Source u.add_result1_CCU2C_S0_88$CCU2_COMB0.F
+Info:  1.3 20.3    Net u.add_result1[170] budget 0.000000 ns (95,25) -> (95,24)
+Info:                Sink u.add_result1_CCU2C_B0_88$CCU2_COMB0.B
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:24.18-24.29
+Info:  0.4 20.7  Source u.add_result1_CCU2C_B0_88$CCU2_COMB0.FCO
+Info:  0.0 20.7    Net u.add_result1_CCU2C_B0_88$CCU2_FCI_INT budget 0.000000 ns (95,24) -> (95,24)
+Info:                Sink u.add_result1_CCU2C_B0_88$CCU2_COMB1.FCI
+Info:  0.0 20.7  Source u.add_result1_CCU2C_B0_88$CCU2_COMB1.FCO
+Info:  0.0 20.7    Net u.add_result1_CCU2C_B0_41_COUT[171] budget 0.000000 ns (95,24) -> (95,24)
+Info:                Sink u.add_result1_CCU2C_B0_87$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 20.8  Source u.add_result1_CCU2C_B0_87$CCU2_COMB0.FCO
+Info:  0.0 20.8    Net u.add_result1_CCU2C_B0_87$CCU2_FCI_INT budget 0.000000 ns (95,24) -> (95,24)
+Info:                Sink u.add_result1_CCU2C_B0_87$CCU2_COMB1.FCI
+Info:  0.0 20.8  Source u.add_result1_CCU2C_B0_87$CCU2_COMB1.FCO
+Info:  0.0 20.8    Net u.add_result1_CCU2C_B0_41_COUT[173] budget 0.000000 ns (95,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_86$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 20.9  Source u.add_result1_CCU2C_B0_86$CCU2_COMB0.FCO
+Info:  0.0 20.9    Net u.add_result1_CCU2C_B0_86$CCU2_FCI_INT budget 0.000000 ns (96,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_86$CCU2_COMB1.FCI
+Info:  0.0 20.9  Source u.add_result1_CCU2C_B0_86$CCU2_COMB1.FCO
+Info:  0.0 20.9    Net u.add_result1_CCU2C_B0_41_COUT[175] budget 0.000000 ns (96,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_85$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 20.9  Source u.add_result1_CCU2C_B0_85$CCU2_COMB0.FCO
+Info:  0.0 20.9    Net u.add_result1_CCU2C_B0_85$CCU2_FCI_INT budget 0.000000 ns (96,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_85$CCU2_COMB1.FCI
+Info:  0.0 20.9  Source u.add_result1_CCU2C_B0_85$CCU2_COMB1.FCO
+Info:  0.0 20.9    Net u.add_result1_CCU2C_B0_41_COUT[177] budget 0.000000 ns (96,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_84$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.0  Source u.add_result1_CCU2C_B0_84$CCU2_COMB0.FCO
+Info:  0.0 21.0    Net u.add_result1_CCU2C_B0_84$CCU2_FCI_INT budget 0.000000 ns (96,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_84$CCU2_COMB1.FCI
+Info:  0.0 21.0  Source u.add_result1_CCU2C_B0_84$CCU2_COMB1.FCO
+Info:  0.0 21.0    Net u.add_result1_CCU2C_B0_41_COUT[179] budget 0.000000 ns (96,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_83$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.1  Source u.add_result1_CCU2C_B0_83$CCU2_COMB0.FCO
+Info:  0.0 21.1    Net u.add_result1_CCU2C_B0_83$CCU2_FCI_INT budget 0.000000 ns (96,24) -> (96,24)
+Info:                Sink u.add_result1_CCU2C_B0_83$CCU2_COMB1.FCI
+Info:  0.0 21.1  Source u.add_result1_CCU2C_B0_83$CCU2_COMB1.FCO
+Info:  0.0 21.1    Net u.add_result1_CCU2C_B0_41_COUT[181] budget 0.000000 ns (96,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_82$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.1  Source u.add_result1_CCU2C_B0_82$CCU2_COMB0.FCO
+Info:  0.0 21.1    Net u.add_result1_CCU2C_B0_82$CCU2_FCI_INT budget 0.000000 ns (97,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_82$CCU2_COMB1.FCI
+Info:  0.0 21.1  Source u.add_result1_CCU2C_B0_82$CCU2_COMB1.FCO
+Info:  0.0 21.1    Net u.add_result1_CCU2C_B0_41_COUT[183] budget 0.000000 ns (97,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_81$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.2  Source u.add_result1_CCU2C_B0_81$CCU2_COMB0.FCO
+Info:  0.0 21.2    Net u.add_result1_CCU2C_B0_81$CCU2_FCI_INT budget 0.000000 ns (97,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_81$CCU2_COMB1.FCI
+Info:  0.0 21.2  Source u.add_result1_CCU2C_B0_81$CCU2_COMB1.FCO
+Info:  0.0 21.2    Net u.add_result1_CCU2C_B0_41_COUT[185] budget 0.000000 ns (97,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_80$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.3  Source u.add_result1_CCU2C_B0_80$CCU2_COMB0.FCO
+Info:  0.0 21.3    Net u.add_result1_CCU2C_B0_80$CCU2_FCI_INT budget 0.000000 ns (97,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_80$CCU2_COMB1.FCI
+Info:  0.0 21.3  Source u.add_result1_CCU2C_B0_80$CCU2_COMB1.FCO
+Info:  0.0 21.3    Net u.add_result1_CCU2C_B0_41_COUT[187] budget 0.000000 ns (97,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_79$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.4  Source u.add_result1_CCU2C_B0_79$CCU2_COMB0.FCO
+Info:  0.0 21.4    Net u.add_result1_CCU2C_B0_79$CCU2_FCI_INT budget 0.000000 ns (97,24) -> (97,24)
+Info:                Sink u.add_result1_CCU2C_B0_79$CCU2_COMB1.FCI
+Info:  0.0 21.4  Source u.add_result1_CCU2C_B0_79$CCU2_COMB1.FCO
+Info:  0.0 21.4    Net u.add_result1_CCU2C_B0_41_COUT[189] budget 0.000000 ns (97,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_77$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.4  Source u.add_result1_CCU2C_B0_77$CCU2_COMB0.FCO
+Info:  0.0 21.4    Net u.add_result1_CCU2C_B0_77$CCU2_FCI_INT budget 0.000000 ns (98,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_77$CCU2_COMB1.FCI
+Info:  0.0 21.4  Source u.add_result1_CCU2C_B0_77$CCU2_COMB1.FCO
+Info:  0.0 21.4    Net u.add_result1_CCU2C_B0_41_COUT[191] budget 0.000000 ns (98,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_76$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.5  Source u.add_result1_CCU2C_B0_76$CCU2_COMB0.FCO
+Info:  0.0 21.5    Net u.add_result1_CCU2C_B0_76$CCU2_FCI_INT budget 0.000000 ns (98,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_76$CCU2_COMB1.FCI
+Info:  0.0 21.5  Source u.add_result1_CCU2C_B0_76$CCU2_COMB1.FCO
+Info:  0.0 21.5    Net u.add_result1_CCU2C_B0_41_COUT[193] budget 0.000000 ns (98,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_75$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.6  Source u.add_result1_CCU2C_B0_75$CCU2_COMB0.FCO
+Info:  0.0 21.6    Net u.add_result1_CCU2C_B0_75$CCU2_FCI_INT budget 0.000000 ns (98,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_75$CCU2_COMB1.FCI
+Info:  0.0 21.6  Source u.add_result1_CCU2C_B0_75$CCU2_COMB1.FCO
+Info:  0.0 21.6    Net u.add_result1_CCU2C_B0_41_COUT[195] budget 0.000000 ns (98,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_74$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 21.6  Source u.add_result1_CCU2C_B0_74$CCU2_COMB0.FCO
+Info:  0.0 21.6    Net u.add_result1_CCU2C_B0_74$CCU2_FCI_INT budget 0.000000 ns (98,24) -> (98,24)
+Info:                Sink u.add_result1_CCU2C_B0_74$CCU2_COMB1.FCI
+Info:  0.0 21.6  Source u.add_result1_CCU2C_B0_74$CCU2_COMB1.FCO
+Info:  0.0 21.6    Net u.add_result1_CCU2C_B0_41_COUT[197] budget 0.000000 ns (98,24) -> (99,24)
+Info:                Sink u.add_result1_CCU2C_B0_73$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.4 22.1  Source u.add_result1_CCU2C_B0_73$CCU2_COMB0.F
+Info:  1.2 23.3    Net u.corrected_result1_LUT4_Z_B[198] budget 0.000000 ns (99,24) -> (99,17)
+Info:                Sink u.corrected_result1_LUT4_Z_59.B
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:40.27-40.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:34.26-34.27
+Info:  0.2 23.5  Source u.corrected_result1_LUT4_Z_59.F
+Info:  1.5 25.0    Net u.corrected_result1[198] budget 0.000000 ns (99,17) -> (98,21)
+Info:                Sink u.add_result2_CCU2C_S0_74$CCU2_COMB1.A
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:26.18-26.33
+Info:  0.4 25.4  Source u.add_result2_CCU2C_S0_74$CCU2_COMB1.FCO
+Info:  0.0 25.4    Net u.add_result2_CCU2C_S0_41_COUT[197] budget 0.000000 ns (98,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_73$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 25.5  Source u.add_result2_CCU2C_S0_73$CCU2_COMB0.FCO
+Info:  0.0 25.5    Net u.add_result2_CCU2C_S0_73$CCU2_FCI_INT budget 0.000000 ns (99,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_73$CCU2_COMB1.FCI
+Info:  0.0 25.5  Source u.add_result2_CCU2C_S0_73$CCU2_COMB1.FCO
+Info:  0.0 25.5    Net u.add_result2_CCU2C_S0_41_COUT[199] budget 0.000000 ns (99,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_72$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 25.6  Source u.add_result2_CCU2C_S0_72$CCU2_COMB0.FCO
+Info:  0.0 25.6    Net u.add_result2_CCU2C_S0_72$CCU2_FCI_INT budget 0.000000 ns (99,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_72$CCU2_COMB1.FCI
+Info:  0.0 25.6  Source u.add_result2_CCU2C_S0_72$CCU2_COMB1.FCO
+Info:  0.0 25.6    Net u.add_result2_CCU2C_S0_41_COUT[201] budget 0.000000 ns (99,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_71$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 25.7  Source u.add_result2_CCU2C_S0_71$CCU2_COMB0.FCO
+Info:  0.0 25.7    Net u.add_result2_CCU2C_S0_71$CCU2_FCI_INT budget 0.000000 ns (99,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_71$CCU2_COMB1.FCI
+Info:  0.0 25.7  Source u.add_result2_CCU2C_S0_71$CCU2_COMB1.FCO
+Info:  0.0 25.7    Net u.add_result2_CCU2C_S0_41_COUT[203] budget 0.000000 ns (99,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_70$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 25.7  Source u.add_result2_CCU2C_S0_70$CCU2_COMB0.FCO
+Info:  0.0 25.7    Net u.add_result2_CCU2C_S0_70$CCU2_FCI_INT budget 0.000000 ns (99,21) -> (99,21)
+Info:                Sink u.add_result2_CCU2C_S0_70$CCU2_COMB1.FCI
+Info:  0.0 25.7  Source u.add_result2_CCU2C_S0_70$CCU2_COMB1.FCO
+Info:  0.0 25.7    Net u.add_result2_CCU2C_S0_41_COUT[205] budget 0.000000 ns (99,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_69$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 25.8  Source u.add_result2_CCU2C_S0_69$CCU2_COMB0.FCO
+Info:  0.0 25.8    Net u.add_result2_CCU2C_S0_69$CCU2_FCI_INT budget 0.000000 ns (100,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_69$CCU2_COMB1.FCI
+Info:  0.0 25.8  Source u.add_result2_CCU2C_S0_69$CCU2_COMB1.FCO
+Info:  0.0 25.8    Net u.add_result2_CCU2C_S0_41_COUT[207] budget 0.000000 ns (100,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_68$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 25.9  Source u.add_result2_CCU2C_S0_68$CCU2_COMB0.FCO
+Info:  0.0 25.9    Net u.add_result2_CCU2C_S0_68$CCU2_FCI_INT budget 0.000000 ns (100,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_68$CCU2_COMB1.FCI
+Info:  0.0 25.9  Source u.add_result2_CCU2C_S0_68$CCU2_COMB1.FCO
+Info:  0.0 25.9    Net u.add_result2_CCU2C_S0_41_COUT[209] budget 0.000000 ns (100,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_66$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 25.9  Source u.add_result2_CCU2C_S0_66$CCU2_COMB0.FCO
+Info:  0.0 25.9    Net u.add_result2_CCU2C_S0_66$CCU2_FCI_INT budget 0.000000 ns (100,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_66$CCU2_COMB1.FCI
+Info:  0.0 25.9  Source u.add_result2_CCU2C_S0_66$CCU2_COMB1.FCO
+Info:  0.0 25.9    Net u.add_result2_CCU2C_S0_41_COUT[211] budget 0.000000 ns (100,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_65$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.0  Source u.add_result2_CCU2C_S0_65$CCU2_COMB0.FCO
+Info:  0.0 26.0    Net u.add_result2_CCU2C_S0_65$CCU2_FCI_INT budget 0.000000 ns (100,21) -> (100,21)
+Info:                Sink u.add_result2_CCU2C_S0_65$CCU2_COMB1.FCI
+Info:  0.0 26.0  Source u.add_result2_CCU2C_S0_65$CCU2_COMB1.FCO
+Info:  0.0 26.0    Net u.add_result2_CCU2C_S0_41_COUT[213] budget 0.000000 ns (100,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_64$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.1  Source u.add_result2_CCU2C_S0_64$CCU2_COMB0.FCO
+Info:  0.0 26.1    Net u.add_result2_CCU2C_S0_64$CCU2_FCI_INT budget 0.000000 ns (101,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_64$CCU2_COMB1.FCI
+Info:  0.0 26.1  Source u.add_result2_CCU2C_S0_64$CCU2_COMB1.FCO
+Info:  0.0 26.1    Net u.add_result2_CCU2C_S0_41_COUT[215] budget 0.000000 ns (101,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_63$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.2  Source u.add_result2_CCU2C_S0_63$CCU2_COMB0.FCO
+Info:  0.0 26.2    Net u.add_result2_CCU2C_S0_63$CCU2_FCI_INT budget 0.000000 ns (101,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_63$CCU2_COMB1.FCI
+Info:  0.0 26.2  Source u.add_result2_CCU2C_S0_63$CCU2_COMB1.FCO
+Info:  0.0 26.2    Net u.add_result2_CCU2C_S0_41_COUT[217] budget 0.000000 ns (101,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_62$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.2  Source u.add_result2_CCU2C_S0_62$CCU2_COMB0.FCO
+Info:  0.0 26.2    Net u.add_result2_CCU2C_S0_62$CCU2_FCI_INT budget 0.000000 ns (101,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_62$CCU2_COMB1.FCI
+Info:  0.0 26.2  Source u.add_result2_CCU2C_S0_62$CCU2_COMB1.FCO
+Info:  0.0 26.2    Net u.add_result2_CCU2C_S0_41_COUT[219] budget 0.000000 ns (101,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_61$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.3  Source u.add_result2_CCU2C_S0_61$CCU2_COMB0.FCO
+Info:  0.0 26.3    Net u.add_result2_CCU2C_S0_61$CCU2_FCI_INT budget 0.000000 ns (101,21) -> (101,21)
+Info:                Sink u.add_result2_CCU2C_S0_61$CCU2_COMB1.FCI
+Info:  0.0 26.3  Source u.add_result2_CCU2C_S0_61$CCU2_COMB1.FCO
+Info:  0.0 26.3    Net u.add_result2_CCU2C_S0_41_COUT[221] budget 0.000000 ns (101,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_60$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.4  Source u.add_result2_CCU2C_S0_60$CCU2_COMB0.FCO
+Info:  0.0 26.4    Net u.add_result2_CCU2C_S0_60$CCU2_FCI_INT budget 0.000000 ns (102,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_60$CCU2_COMB1.FCI
+Info:  0.0 26.4  Source u.add_result2_CCU2C_S0_60$CCU2_COMB1.FCO
+Info:  0.0 26.4    Net u.add_result2_CCU2C_S0_41_COUT[223] budget 0.000000 ns (102,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_59$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.4  Source u.add_result2_CCU2C_S0_59$CCU2_COMB0.FCO
+Info:  0.0 26.4    Net u.add_result2_CCU2C_S0_59$CCU2_FCI_INT budget 0.000000 ns (102,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_59$CCU2_COMB1.FCI
+Info:  0.0 26.4  Source u.add_result2_CCU2C_S0_59$CCU2_COMB1.FCO
+Info:  0.0 26.4    Net u.add_result2_CCU2C_S0_41_COUT[225] budget 0.000000 ns (102,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_58$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.5  Source u.add_result2_CCU2C_S0_58$CCU2_COMB0.FCO
+Info:  0.0 26.5    Net u.add_result2_CCU2C_S0_58$CCU2_FCI_INT budget 0.000000 ns (102,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_58$CCU2_COMB1.FCI
+Info:  0.0 26.5  Source u.add_result2_CCU2C_S0_58$CCU2_COMB1.FCO
+Info:  0.0 26.5    Net u.add_result2_CCU2C_S0_41_COUT[227] budget 0.000000 ns (102,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_57$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.6  Source u.add_result2_CCU2C_S0_57$CCU2_COMB0.FCO
+Info:  0.0 26.6    Net u.add_result2_CCU2C_S0_57$CCU2_FCI_INT budget 0.000000 ns (102,21) -> (102,21)
+Info:                Sink u.add_result2_CCU2C_S0_57$CCU2_COMB1.FCI
+Info:  0.0 26.6  Source u.add_result2_CCU2C_S0_57$CCU2_COMB1.FCO
+Info:  0.0 26.6    Net u.add_result2_CCU2C_S0_41_COUT[229] budget 0.000000 ns (102,21) -> (103,21)
+Info:                Sink u.add_result2_CCU2C_S0_55$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.7  Source u.add_result2_CCU2C_S0_55$CCU2_COMB0.FCO
+Info:  0.0 26.7    Net u.add_result2_CCU2C_S0_55$CCU2_FCI_INT budget 0.000000 ns (103,21) -> (103,21)
+Info:                Sink u.add_result2_CCU2C_S0_55$CCU2_COMB1.FCI
+Info:  0.0 26.7  Source u.add_result2_CCU2C_S0_55$CCU2_COMB1.FCO
+Info:  0.0 26.7    Net u.add_result2_CCU2C_S0_41_COUT[231] budget 0.000000 ns (103,21) -> (103,21)
+Info:                Sink u.add_result2_CCU2C_S0_54$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 26.7  Source u.add_result2_CCU2C_S0_54$CCU2_COMB0.FCO
+Info:  0.0 26.7    Net u.add_result2_CCU2C_S0_54$CCU2_FCI_INT budget 0.000000 ns (103,21) -> (103,21)
+Info:                Sink u.add_result2_CCU2C_S0_54$CCU2_COMB1.FCI
+Info:  0.0 26.7  Source u.add_result2_CCU2C_S0_54$CCU2_COMB1.FCO
+Info:  0.0 26.7    Net u.add_result2_CCU2C_S0_41_COUT[233] budget 0.000000 ns (103,21) -> (103,21)
+Info:                Sink u.add_result2_CCU2C_S0_53$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:48.26-48.55
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.4 27.2  Source u.add_result2_CCU2C_S0_53$CCU2_COMB0.F
+Info:  1.2 28.3    Net u.add_result2[234] budget 0.000000 ns (103,21) -> (103,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_46$CCU2_COMB0.B
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:29.18-29.29
+Info:  0.4 28.8  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_46$CCU2_COMB0.FCO
+Info:  0.0 28.8    Net u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_46$CCU2_FCI_INT budget 0.000000 ns (103,20) -> (103,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_46$CCU2_COMB1.FCI
+Info:  0.0 28.8  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_46$CCU2_COMB1.FCO
+Info:  0.0 28.8    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[236] budget 0.000000 ns (103,20) -> (103,20)
+Info:                Sink u.corrected_result2_LUT4_Z_9_B_CCU2C_S0$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 28.8  Source u.corrected_result2_LUT4_Z_9_B_CCU2C_S0$CCU2_COMB0.FCO
+Info:  0.0 28.8    Net u.corrected_result2_LUT4_Z_9_B_CCU2C_S0$CCU2_FCI_INT budget 0.000000 ns (103,20) -> (103,20)
+Info:                Sink u.corrected_result2_LUT4_Z_9_B_CCU2C_S0$CCU2_COMB1.FCI
+Info:  0.0 28.8  Source u.corrected_result2_LUT4_Z_9_B_CCU2C_S0$CCU2_COMB1.FCO
+Info:  0.0 28.8    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[238] budget 0.000000 ns (103,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_9_B_CCU2C_S1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 28.9  Source u.corrected_result2_LUT4_Z_9_B_CCU2C_S1$CCU2_COMB0.FCO
+Info:  0.0 28.9    Net u.corrected_result2_LUT4_Z_9_B_CCU2C_S1$CCU2_FCI_INT budget 0.000000 ns (104,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_9_B_CCU2C_S1$CCU2_COMB1.FCI
+Info:  0.0 28.9  Source u.corrected_result2_LUT4_Z_9_B_CCU2C_S1$CCU2_COMB1.FCO
+Info:  0.0 28.9    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[240] budget 0.000000 ns (104,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_45$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 29.0  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_45$CCU2_COMB0.FCO
+Info:  0.0 29.0    Net u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_45$CCU2_FCI_INT budget 0.000000 ns (104,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_45$CCU2_COMB1.FCI
+Info:  0.0 29.0  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_45$CCU2_COMB1.FCO
+Info:  0.0 29.0    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[242] budget 0.000000 ns (104,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_8_B_CCU2C_S1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 29.1  Source u.corrected_result2_LUT4_Z_8_B_CCU2C_S1$CCU2_COMB0.FCO
+Info:  0.0 29.1    Net u.corrected_result2_LUT4_Z_8_B_CCU2C_S1$CCU2_FCI_INT budget 0.000000 ns (104,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_8_B_CCU2C_S1$CCU2_COMB1.FCI
+Info:  0.0 29.1  Source u.corrected_result2_LUT4_Z_8_B_CCU2C_S1$CCU2_COMB1.FCO
+Info:  0.0 29.1    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[244] budget 0.000000 ns (104,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_44$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 29.1  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_44$CCU2_COMB0.FCO
+Info:  0.0 29.1    Net u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_44$CCU2_FCI_INT budget 0.000000 ns (104,20) -> (104,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_44$CCU2_COMB1.FCI
+Info:  0.0 29.1  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_44$CCU2_COMB1.FCO
+Info:  0.0 29.1    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[246] budget 0.000000 ns (104,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_8_B_CCU2C_S0$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 29.2  Source u.corrected_result2_LUT4_Z_8_B_CCU2C_S0$CCU2_COMB0.FCO
+Info:  0.0 29.2    Net u.corrected_result2_LUT4_Z_8_B_CCU2C_S0$CCU2_FCI_INT budget 0.000000 ns (105,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_8_B_CCU2C_S0$CCU2_COMB1.FCI
+Info:  0.0 29.2  Source u.corrected_result2_LUT4_Z_8_B_CCU2C_S0$CCU2_COMB1.FCO
+Info:  0.0 29.2    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[248] budget 0.000000 ns (105,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_43$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 29.3  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_43$CCU2_COMB0.FCO
+Info:  0.0 29.3    Net u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_43$CCU2_FCI_INT budget 0.000000 ns (105,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_43$CCU2_COMB1.FCI
+Info:  0.0 29.3  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_43$CCU2_COMB1.FCO
+Info:  0.0 29.3    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[250] budget 0.000000 ns (105,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_41$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 29.3  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_41$CCU2_COMB0.FCO
+Info:  0.0 29.3    Net u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_41$CCU2_FCI_INT budget 0.000000 ns (105,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_41$CCU2_COMB1.FCI
+Info:  0.0 29.3  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_S0_CCU2C_S0_41$CCU2_COMB1.FCO
+Info:  0.0 29.3    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[252] budget 0.000000 ns (105,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_6_B_CCU2C_S1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 29.4  Source u.corrected_result2_LUT4_Z_6_B_CCU2C_S1$CCU2_COMB0.FCO
+Info:  0.0 29.4    Net u.corrected_result2_LUT4_Z_6_B_CCU2C_S1$CCU2_FCI_INT budget 0.000000 ns (105,20) -> (105,20)
+Info:                Sink u.corrected_result2_LUT4_Z_6_B_CCU2C_S1$CCU2_COMB1.FCI
+Info:  0.0 29.4  Source u.corrected_result2_LUT4_Z_6_B_CCU2C_S1$CCU2_COMB1.FCO
+Info:  0.0 29.4    Net u.corrected_result2_LUT4_Z_4_B_CCU2C_S1_COUT[254] budget 0.000000 ns (105,20) -> (106,20)
+Info:                Sink u.corrected_result2_LUT4_Z_B_CCU2C_S1_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.4 29.9  Source u.corrected_result2_LUT4_Z_B_CCU2C_S1_1$CCU2_COMB0.F
+Info:  1.6 31.4    Net u.corrected_result2_LUT4_Z_4_B[3] budget 0.007000 ns (106,20) -> (114,18)
+Info:                Sink u.corrected_result2_LUT4_Z_4_B_LUT4_C.D
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:3.29-3.131
+Info:                  rtl/field_mul_montgomery_fast.v:51.27-51.46
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:34.26-34.27
+Info:  0.2 31.7  Source u.corrected_result2_LUT4_Z_4_B_LUT4_C.F
+Info:  0.0 31.7    Net u.corrected_result2_LUT4_Z_4_B_LUT4_C_Z budget 0.006000 ns (114,18) -> (114,18)
+Info:                Sink u.corrected_result2_LUT4_Z_4_B_LUT4_C_Z_PFUMX_ALUT_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:133.22-133.24
+Info:  0.2 31.8  Source u.corrected_result2_LUT4_Z_4_B_LUT4_C_Z_PFUMX_ALUT_BLUT_LUT4_Z.OFX
+Info:  0.8 32.7    Net u.corrected_result2_LUT4_Z_B_LUT4_C_Z_PFUMX_ALUT_Z[3] budget 0.006000 ns (114,18) -> (113,18)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 32.9  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.F
+Info:  0.0 32.9    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1_PFUMX_Z_ALUT budget 0.006000 ns (113,18) -> (113,18)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:141.30-141.32
+Info:  0.2 33.1  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  0.0 33.1    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1 budget 0.000000 ns (113,18) -> (113,18)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:141.38-141.40
+Info:  0.2 33.3  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  1.1 34.4    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z[0] budget 0.007000 ns (113,18) -> (112,17)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_LUT4_A.A
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 34.6  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_LUT4_A.F
+Info:  0.0 34.6    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_LUT4_A_Z budget 0.007000 ns (112,17) -> (112,17)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_PFUMX_C0_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.46-157.48
+Info:  0.2 34.8  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_PFUMX_C0_BLUT_LUT4_Z.OFX
+Info:  0.0 34.8    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_PFUMX_C0_Z budget 0.000000 ns (112,17) -> (112,17)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_LUT4_A.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.62-157.64
+Info:  0.2 35.0  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_LUT4_A.OFX
+Info:  0.0 35.0    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_1_Z budget 0.000000 ns (112,17) -> (112,17)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_PFUMX_C0_1_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.70-157.72
+Info:  0.2 35.3  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_PFUMX_C0_1_ALUT_LUT4_Z.OFX
+Info:  1.0 36.3    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z[0] budget 0.007000 ns (112,17) -> (103,16)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_LUT4_A.A
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 36.5  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_LUT4_A.F
+Info:  0.0 36.5    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_LUT4_A_Z budget 0.007000 ns (103,16) -> (103,16)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_PFUMX_C0_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.46-157.48
+Info:  0.2 36.7  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_PFUMX_C0_BLUT_LUT4_Z.OFX
+Info:  0.0 36.7    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_PFUMX_C0_Z budget 0.000000 ns (103,16) -> (103,16)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_LUT4_A.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.62-157.64
+Info:  0.2 36.9  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_LUT4_A.OFX
+Info:  0.0 36.9    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_L6MUX21_SD_1_Z budget 0.000000 ns (103,16) -> (103,16)
+Info:                Sink u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_PFUMX_C0_1_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.70-157.72
+Info:  0.2 37.2  Source u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_PFUMX_C0_1_ALUT_LUT4_Z.OFX
+Info:  2.1 39.3    Net u.corrected_result2_LUT4_Z_40_B_LUT4_C_Z_PFUMX_ALUT_Z_L6MUX21_SD_Z_L6MUX21_SD_Z_L6MUX21_SD_Z[2] budget 0.007000 ns (103,16) -> (77,17)
+Info:                Sink u.result_TRELLIS_FF_Q_236_DI_PFUMX_Z_ALUT_LUT4_Z.C
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 39.5  Source u.result_TRELLIS_FF_Q_236_DI_PFUMX_Z_ALUT_LUT4_Z.F
+Info:  0.0 39.5    Net u.result_TRELLIS_FF_Q_236_DI_PFUMX_Z_ALUT budget 0.007000 ns (77,17) -> (77,17)
+Info:                Sink u.result_TRELLIS_FF_Q_236_DI_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:133.22-133.24
+Info:  0.2 39.7  Source u.result_TRELLIS_FF_Q_236_DI_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  1.2 40.8    Net u.result_TRELLIS_FF_Q_236_DI budget 0.007000 ns (77,17) -> (73,18)
+Info:                Sink u.result_TRELLIS_FF_Q_236.M
+Info:  0.0 40.8  Setup u.result_TRELLIS_FF_Q_236.M
+Info: 19.3 ns logic, 21.5 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk$TRELLIS_IO_IN':
+Info: curr total
+Info:  0.0  0.0  Source load$tr_io.O
+Info:  3.2  3.2    Net load$TRELLIS_IO_IN budget 9.670000 ns (126,14) -> (75,16)
+Info:                Sink out_TRELLIS_FF_Q_LSR_LUT4_Z.D
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:1.54-1.58
+Info:  0.2  3.5  Source out_TRELLIS_FF_Q_LSR_LUT4_Z.F
+Info:  0.6  4.0    Net out_TRELLIS_FF_Q_LSR budget 9.670000 ns (75,16) -> (75,18)
+Info:                Sink out_TRELLIS_FF_Q.LSR
+Info:  0.4  4.5  Setup out_TRELLIS_FF_Q.LSR
+Info: 0.7 ns logic, 3.8 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk$TRELLIS_IO_IN' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source so_TRELLIS_FF_Q.Q
+Info:  1.5  2.1    Net so$TRELLIS_IO_OUT budget 19.475000 ns (114,11) -> (126,11)
+Info:                Sink so$tr_io.I
+Info:                Defined in:
+Info:                  synth/out/montgomery_fast_top.v:1.72-1.74
+Info: 0.5 ns logic, 1.5 ns routing
+
+Warning: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 24.51 MHz (FAIL at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 4.47 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 2.06 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 27 endpoint(s)
+Info:          + represents [1,27) endpoint(s)
+Info: [-20803, -18810) |********+
+Info: [-18810, -16817) |+
+Info: [-16817, -14824) | 
+Info: [-14824, -12831) |+
+Info: [-12831, -10838) |*+
+Info: [-10838,  -8845) |**+
+Info: [ -8845,  -6852) |*+
+Info: [ -6852,  -4859) |*+
+Info: [ -4859,  -2866) |*+
+Info: [ -2866,   -873) |+
+Info: [  -873,   1120) | 
+Info: [  1120,   3113) | 
+Info: [  3113,   5106) | 
+Info: [  5106,   7099) | 
+Info: [  7099,   9092) | 
+Info: [  9092,  11085) | 
+Info: [ 11085,  13078) |+
+Info: [ 13078,  15071) |***********+
+Info: [ 15071,  17064) |************************************************************ 
+Info: [ 17064,  19057) |**********************************************************+
+1 warning, 0 errors
+
+Info: Program finished normally.

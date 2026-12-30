@@ -1,0 +1,1545 @@
+
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:      2962/83640     3%
+Info:         logic LUTs:   2198/83640     2%
+Info:         carry LUTs:    764/83640     0%
+Info:           RAM LUTs:      0/10455     0%
+Info:          RAMW LUTs:      0/20910     0%
+
+Info:      Total DFFs:       763/83640     0%
+
+Info: Packing IOs..
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     0 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info: Promoting globals...
+Info:     promoting clock net clk$TRELLIS_IO_IN to global network
+Info: Checksum: 0xb7bff441
+
+Info: Annotating ports with timing budgets for target frequency 50.00 MHz
+Info: Checksum: 0x1b4acc9c
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:     4/  365     1%
+Info: 	                DCCA:     1/   56     1%
+Info: 	              DP16KD:     0/  208     0%
+Info: 	          MULT18X18D:     0/  156     0%
+Info: 	              ALU54B:     0/   78     0%
+Info: 	             EHXPLLL:     0/    4     0%
+Info: 	             EXTREFB:     0/    2     0%
+Info: 	                DCUA:     0/    2     0%
+Info: 	           PCSCLKDIV:     0/    2     0%
+Info: 	             IOLOGIC:     0/  224     0%
+Info: 	            SIOLOGIC:     0/  141     0%
+Info: 	                 GSR:     0/    1     0%
+Info: 	               JTAGG:     0/    1     0%
+Info: 	                OSCG:     0/    1     0%
+Info: 	               SEDGA:     0/    1     0%
+Info: 	                 DTR:     0/    1     0%
+Info: 	             USRMCLK:     0/    1     0%
+Info: 	             CLKDIVF:     0/    4     0%
+Info: 	           ECLKSYNCB:     0/   10     0%
+Info: 	             DLLDELD:     0/    8     0%
+Info: 	              DDRDLL:     0/    4     0%
+Info: 	             DQSBUFM:     0/   14     0%
+Info: 	     TRELLIS_ECLKBUF:     0/    8     0%
+Info: 	        ECLKBRIDGECS:     0/    2     0%
+Info: 	                DCSC:     0/    2     0%
+Info: 	          TRELLIS_FF:   763/83640     0%
+Info: 	        TRELLIS_COMB:  2976/83640     3%
+Info: 	        TRELLIS_RAMW:     0/10455     0%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 1098 cells, random placement wirelen = 136974.
+Info:     at initial placer iter 0, wirelen = 2735
+Info:     at initial placer iter 1, wirelen = 3082
+Info:     at initial placer iter 2, wirelen = 3052
+Info:     at initial placer iter 3, wirelen = 3051
+Info: Running main analytical placer, max placement attempts per cell = 1752192.
+Info:     at iteration #1, type ALL: wirelen solved = 3069, spread = 12858, legal = 13310; time = 0.07s
+Info:     at iteration #2, type ALL: wirelen solved = 2574, spread = 15352, legal = 16065; time = 0.06s
+Info:     at iteration #3, type ALL: wirelen solved = 2737, spread = 14232, legal = 14722; time = 0.06s
+Info:     at iteration #4, type ALL: wirelen solved = 2783, spread = 13097, legal = 13947; time = 0.06s
+Info:     at iteration #5, type ALL: wirelen solved = 3208, spread = 14305, legal = 14971; time = 0.06s
+Info:     at iteration #6, type ALL: wirelen solved = 3514, spread = 14036, legal = 14405; time = 0.06s
+Info: HeAP Placer Time: 0.71s
+Info:   of which solving equations: 0.45s
+Info:   of which spreading cells: 0.03s
+Info:   of which strict legalisation: 0.02s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 2183, wirelen = 13310
+Info:   at iteration #5: temp = 0.000000, timing cost = 2032, wirelen = 10063
+Info:   at iteration #10: temp = 0.000000, timing cost = 1779, wirelen = 9388
+Info:   at iteration #15: temp = 0.000000, timing cost = 1667, wirelen = 9033
+Info:   at iteration #20: temp = 0.000000, timing cost = 1843, wirelen = 8756
+Info:   at iteration #25: temp = 0.000000, timing cost = 1764, wirelen = 8627
+Info:   at iteration #30: temp = 0.000000, timing cost = 1571, wirelen = 8555
+Info:   at iteration #31: temp = 0.000000, timing cost = 1743, wirelen = 8536 
+Info: SA placement time 4.70s
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 39.20 MHz (FAIL at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 18.66 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 3.53 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 8 endpoint(s)
+Info:          + represents [1,8) endpoint(s)
+Info: [ -5510,  -4278) |*********+
+Info: [ -4278,  -3046) |**************+
+Info: [ -3046,  -1814) |******+
+Info: [ -1814,   -582) |+
+Info: [  -582,    650) | 
+Info: [   650,   1882) |+
+Info: [  1882,   3114) |*+
+Info: [  3114,   4346) |*****+
+Info: [  4346,   5578) |********+
+Info: [  5578,   6810) |*********+
+Info: [  6810,   8042) |****+
+Info: [  8042,   9274) |+
+Info: [  9274,  10506) | 
+Info: [ 10506,  11738) | 
+Info: [ 11738,  12970) | 
+Info: [ 12970,  14202) | 
+Info: [ 14202,  15434) |+
+Info: [ 15434,  16666) |+
+Info: [ 16666,  17898) | 
+Info: [ 17898,  19130) |************************************************************ 
+Info: Checksum: 0x4e22287e
+Info: Routing globals...
+Info:     routing clock net $glbnet$clk$TRELLIS_IO_IN using global 0
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 10393 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      447        552 |  447   552 |      9901|       0.23       0.23|
+Info:       2000 |     1081        918 |  634   366 |      9543|       0.09       0.32|
+Info:       3000 |     1510       1489 |  429   571 |      9067|       0.09       0.41|
+Info:       4000 |     1897       2102 |  387   613 |      8639|       0.09       0.50|
+Info:       5000 |     2166       2833 |  269   731 |      8182|       0.10       0.59|
+Info:       6000 |     2540       3459 |  374   626 |      7820|       0.10       0.69|
+Info:       7000 |     2959       4040 |  419   581 |      7572|       0.11       0.80|
+Info:       8000 |     3405       4594 |  446   554 |      7455|       0.13       0.93|
+Info:       9000 |     3779       5220 |  374   626 |      7286|       0.13       1.07|
+Info:      10000 |     4123       5876 |  344   656 |      7007|       0.14       1.21|
+Info:      11000 |     4493       6506 |  370   630 |      6860|       0.15       1.36|
+Info:      12000 |     4902       7097 |  409   591 |      6605|       0.16       1.52|
+Info:      13000 |     5160       7839 |  258   742 |      6293|       0.13       1.65|
+Info:      14000 |     5587       8412 |  427   573 |      6184|       0.18       1.83|
+Info:      15000 |     6001       8998 |  414   586 |      6123|       0.18       2.02|
+Info:      16000 |     6209       9580 |  208   582 |      5468|       0.10       2.12|
+Info:      17000 |     6518      10131 |  309   551 |      4822|       0.08       2.20|
+Info:      18000 |     6903      10701 |  385   570 |      4476|       0.13       2.33|
+Info:      19000 |     7169      11174 |  266   473 |      3847|       0.08       2.41|
+Info:      20000 |     7288      11856 |  119   682 |      2980|       0.06       2.47|
+Info:      21000 |     7316      12747 |   28   891 |      2026|       0.07       2.53|
+Info:      22000 |     7338      13247 |   22   500 |      1064|       0.05       2.58|
+Info:      23000 |     7769      13816 |  431   569 |       727|       0.22       2.80|
+Info:      24000 |     8107      14454 |  338   638 |       287|       0.29       3.09|
+Info:      24430 |     8150      14814 |   43   360 |         0|       0.09       3.18|
+Info: Routing complete.
+Info: Router1 time 3.18s
+Info: Checksum: 0xfe44061b
+
+Info: Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source sr_TRELLIS_FF_Q_506.Q
+Info:  1.1  1.6    Net sr[1] budget 0.000000 ns (3,32) -> (4,32)
+Info:                Sink u.sum_CCU2C_S0_127$CCU2_COMB1.B
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:2.25-2.26
+Info:  0.4  2.1  Source u.sum_CCU2C_S0_127$CCU2_COMB1.FCO
+Info:  0.0  2.1    Net u.sum_CCU2C_S0_41_COUT[0] budget 0.000000 ns (4,32) -> (4,32)
+Info:                Sink u.sum_CCU2C_S0_38$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.1  Source u.sum_CCU2C_S0_38$CCU2_COMB0.FCO
+Info:  0.0  2.1    Net u.sum_CCU2C_S0_38$CCU2_FCI_INT budget 0.000000 ns (4,32) -> (4,32)
+Info:                Sink u.sum_CCU2C_S0_38$CCU2_COMB1.FCI
+Info:  0.0  2.1  Source u.sum_CCU2C_S0_38$CCU2_COMB1.FCO
+Info:  0.0  2.1    Net u.sum_CCU2C_S0_41_COUT[2] budget 0.000000 ns (4,32) -> (4,32)
+Info:                Sink u.sum_CCU2C_S0_27$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.2  Source u.sum_CCU2C_S0_27$CCU2_COMB0.FCO
+Info:  0.0  2.2    Net u.sum_CCU2C_S0_27$CCU2_FCI_INT budget 0.000000 ns (4,32) -> (4,32)
+Info:                Sink u.sum_CCU2C_S0_27$CCU2_COMB1.FCI
+Info:  0.0  2.2  Source u.sum_CCU2C_S0_27$CCU2_COMB1.FCO
+Info:  0.0  2.2    Net u.sum_CCU2C_S0_41_COUT[4] budget 0.000000 ns (4,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_16$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.3  Source u.sum_CCU2C_S0_16$CCU2_COMB0.FCO
+Info:  0.0  2.3    Net u.sum_CCU2C_S0_16$CCU2_FCI_INT budget 0.000000 ns (5,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_16$CCU2_COMB1.FCI
+Info:  0.0  2.3  Source u.sum_CCU2C_S0_16$CCU2_COMB1.FCO
+Info:  0.0  2.3    Net u.sum_CCU2C_S0_41_COUT[6] budget 0.000000 ns (5,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_5$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.3  Source u.sum_CCU2C_S0_5$CCU2_COMB0.FCO
+Info:  0.0  2.3    Net u.sum_CCU2C_S0_5$CCU2_FCI_INT budget 0.000000 ns (5,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_5$CCU2_COMB1.FCI
+Info:  0.0  2.3  Source u.sum_CCU2C_S0_5$CCU2_COMB1.FCO
+Info:  0.0  2.3    Net u.sum_CCU2C_S0_41_COUT[8] budget 0.000000 ns (5,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_121$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.4  Source u.sum_CCU2C_S0_121$CCU2_COMB0.FCO
+Info:  0.0  2.4    Net u.sum_CCU2C_S0_121$CCU2_FCI_INT budget 0.000000 ns (5,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_121$CCU2_COMB1.FCI
+Info:  0.0  2.4  Source u.sum_CCU2C_S0_121$CCU2_COMB1.FCO
+Info:  0.0  2.4    Net u.sum_CCU2C_S0_41_COUT[10] budget 0.000000 ns (5,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_110$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.5  Source u.sum_CCU2C_S0_110$CCU2_COMB0.FCO
+Info:  0.0  2.5    Net u.sum_CCU2C_S0_110$CCU2_FCI_INT budget 0.000000 ns (5,32) -> (5,32)
+Info:                Sink u.sum_CCU2C_S0_110$CCU2_COMB1.FCI
+Info:  0.0  2.5  Source u.sum_CCU2C_S0_110$CCU2_COMB1.FCO
+Info:  0.0  2.5    Net u.sum_CCU2C_S0_41_COUT[12] budget 0.000000 ns (5,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_99$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.6  Source u.sum_CCU2C_S0_99$CCU2_COMB0.FCO
+Info:  0.0  2.6    Net u.sum_CCU2C_S0_99$CCU2_FCI_INT budget 0.000000 ns (6,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_99$CCU2_COMB1.FCI
+Info:  0.0  2.6  Source u.sum_CCU2C_S0_99$CCU2_COMB1.FCO
+Info:  0.0  2.6    Net u.sum_CCU2C_S0_41_COUT[14] budget 0.000000 ns (6,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_88$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.6  Source u.sum_CCU2C_S0_88$CCU2_COMB0.FCO
+Info:  0.0  2.6    Net u.sum_CCU2C_S0_88$CCU2_FCI_INT budget 0.000000 ns (6,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_88$CCU2_COMB1.FCI
+Info:  0.0  2.6  Source u.sum_CCU2C_S0_88$CCU2_COMB1.FCO
+Info:  0.0  2.6    Net u.sum_CCU2C_S0_41_COUT[16] budget 0.000000 ns (6,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_77$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.7  Source u.sum_CCU2C_S0_77$CCU2_COMB0.FCO
+Info:  0.0  2.7    Net u.sum_CCU2C_S0_77$CCU2_FCI_INT budget 0.000000 ns (6,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_77$CCU2_COMB1.FCI
+Info:  0.0  2.7  Source u.sum_CCU2C_S0_77$CCU2_COMB1.FCO
+Info:  0.0  2.7    Net u.sum_CCU2C_S0_41_COUT[18] budget 0.000000 ns (6,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_66$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.8  Source u.sum_CCU2C_S0_66$CCU2_COMB0.FCO
+Info:  0.0  2.8    Net u.sum_CCU2C_S0_66$CCU2_FCI_INT budget 0.000000 ns (6,32) -> (6,32)
+Info:                Sink u.sum_CCU2C_S0_66$CCU2_COMB1.FCI
+Info:  0.0  2.8  Source u.sum_CCU2C_S0_66$CCU2_COMB1.FCO
+Info:  0.0  2.8    Net u.sum_CCU2C_S0_41_COUT[20] budget 0.000000 ns (6,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_55$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.8  Source u.sum_CCU2C_S0_55$CCU2_COMB0.FCO
+Info:  0.0  2.8    Net u.sum_CCU2C_S0_55$CCU2_FCI_INT budget 0.000000 ns (7,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_55$CCU2_COMB1.FCI
+Info:  0.0  2.8  Source u.sum_CCU2C_S0_55$CCU2_COMB1.FCO
+Info:  0.0  2.8    Net u.sum_CCU2C_S0_41_COUT[22] budget 0.000000 ns (7,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_44$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.9  Source u.sum_CCU2C_S0_44$CCU2_COMB0.FCO
+Info:  0.0  2.9    Net u.sum_CCU2C_S0_44$CCU2_FCI_INT budget 0.000000 ns (7,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_44$CCU2_COMB1.FCI
+Info:  0.0  2.9  Source u.sum_CCU2C_S0_44$CCU2_COMB1.FCO
+Info:  0.0  2.9    Net u.sum_CCU2C_S0_41_COUT[24] budget 0.000000 ns (7,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_40$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.0  Source u.sum_CCU2C_S0_40$CCU2_COMB0.FCO
+Info:  0.0  3.0    Net u.sum_CCU2C_S0_40$CCU2_FCI_INT budget 0.000000 ns (7,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_40$CCU2_COMB1.FCI
+Info:  0.0  3.0  Source u.sum_CCU2C_S0_40$CCU2_COMB1.FCO
+Info:  0.0  3.0    Net u.sum_CCU2C_S0_41_COUT[26] budget 0.000000 ns (7,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_39$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.1  Source u.sum_CCU2C_S0_39$CCU2_COMB0.FCO
+Info:  0.0  3.1    Net u.sum_CCU2C_S0_39$CCU2_FCI_INT budget 0.000000 ns (7,32) -> (7,32)
+Info:                Sink u.sum_CCU2C_S0_39$CCU2_COMB1.FCI
+Info:  0.0  3.1  Source u.sum_CCU2C_S0_39$CCU2_COMB1.FCO
+Info:  0.0  3.1    Net u.sum_CCU2C_S0_41_COUT[28] budget 0.000000 ns (7,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_37$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.1  Source u.sum_CCU2C_S0_37$CCU2_COMB0.FCO
+Info:  0.0  3.1    Net u.sum_CCU2C_S0_37$CCU2_FCI_INT budget 0.000000 ns (8,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_37$CCU2_COMB1.FCI
+Info:  0.0  3.1  Source u.sum_CCU2C_S0_37$CCU2_COMB1.FCO
+Info:  0.0  3.1    Net u.sum_CCU2C_S0_41_COUT[30] budget 0.000000 ns (8,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_36$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.2  Source u.sum_CCU2C_S0_36$CCU2_COMB0.FCO
+Info:  0.0  3.2    Net u.sum_CCU2C_S0_36$CCU2_FCI_INT budget 0.000000 ns (8,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_36$CCU2_COMB1.FCI
+Info:  0.0  3.2  Source u.sum_CCU2C_S0_36$CCU2_COMB1.FCO
+Info:  0.0  3.2    Net u.sum_CCU2C_S0_41_COUT[32] budget 0.000000 ns (8,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_35$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.3  Source u.sum_CCU2C_S0_35$CCU2_COMB0.FCO
+Info:  0.0  3.3    Net u.sum_CCU2C_S0_35$CCU2_FCI_INT budget 0.000000 ns (8,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_35$CCU2_COMB1.FCI
+Info:  0.0  3.3  Source u.sum_CCU2C_S0_35$CCU2_COMB1.FCO
+Info:  0.0  3.3    Net u.sum_CCU2C_S0_41_COUT[34] budget 0.000000 ns (8,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_34$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.3  Source u.sum_CCU2C_S0_34$CCU2_COMB0.FCO
+Info:  0.0  3.3    Net u.sum_CCU2C_S0_34$CCU2_FCI_INT budget 0.000000 ns (8,32) -> (8,32)
+Info:                Sink u.sum_CCU2C_S0_34$CCU2_COMB1.FCI
+Info:  0.0  3.3  Source u.sum_CCU2C_S0_34$CCU2_COMB1.FCO
+Info:  0.0  3.3    Net u.sum_CCU2C_S0_41_COUT[36] budget 0.000000 ns (8,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_33$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.4  Source u.sum_CCU2C_S0_33$CCU2_COMB0.FCO
+Info:  0.0  3.4    Net u.sum_CCU2C_S0_33$CCU2_FCI_INT budget 0.000000 ns (9,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_33$CCU2_COMB1.FCI
+Info:  0.0  3.4  Source u.sum_CCU2C_S0_33$CCU2_COMB1.FCO
+Info:  0.0  3.4    Net u.sum_CCU2C_S0_41_COUT[38] budget 0.000000 ns (9,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_32$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.5  Source u.sum_CCU2C_S0_32$CCU2_COMB0.FCO
+Info:  0.0  3.5    Net u.sum_CCU2C_S0_32$CCU2_FCI_INT budget 0.000000 ns (9,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_32$CCU2_COMB1.FCI
+Info:  0.0  3.5  Source u.sum_CCU2C_S0_32$CCU2_COMB1.FCO
+Info:  0.0  3.5    Net u.sum_CCU2C_S0_41_COUT[40] budget 0.000000 ns (9,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_31$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.5  Source u.sum_CCU2C_S0_31$CCU2_COMB0.FCO
+Info:  0.0  3.5    Net u.sum_CCU2C_S0_31$CCU2_FCI_INT budget 0.000000 ns (9,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_31$CCU2_COMB1.FCI
+Info:  0.0  3.5  Source u.sum_CCU2C_S0_31$CCU2_COMB1.FCO
+Info:  0.0  3.5    Net u.sum_CCU2C_S0_41_COUT[42] budget 0.000000 ns (9,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_30$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.6  Source u.sum_CCU2C_S0_30$CCU2_COMB0.FCO
+Info:  0.0  3.6    Net u.sum_CCU2C_S0_30$CCU2_FCI_INT budget 0.000000 ns (9,32) -> (9,32)
+Info:                Sink u.sum_CCU2C_S0_30$CCU2_COMB1.FCI
+Info:  0.0  3.6  Source u.sum_CCU2C_S0_30$CCU2_COMB1.FCO
+Info:  0.0  3.6    Net u.sum_CCU2C_S0_41_COUT[44] budget 0.000000 ns (9,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_29$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.7  Source u.sum_CCU2C_S0_29$CCU2_COMB0.FCO
+Info:  0.0  3.7    Net u.sum_CCU2C_S0_29$CCU2_FCI_INT budget 0.000000 ns (10,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_29$CCU2_COMB1.FCI
+Info:  0.0  3.7  Source u.sum_CCU2C_S0_29$CCU2_COMB1.FCO
+Info:  0.0  3.7    Net u.sum_CCU2C_S0_41_COUT[46] budget 0.000000 ns (10,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_28$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.8  Source u.sum_CCU2C_S0_28$CCU2_COMB0.FCO
+Info:  0.0  3.8    Net u.sum_CCU2C_S0_28$CCU2_FCI_INT budget 0.000000 ns (10,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_28$CCU2_COMB1.FCI
+Info:  0.0  3.8  Source u.sum_CCU2C_S0_28$CCU2_COMB1.FCO
+Info:  0.0  3.8    Net u.sum_CCU2C_S0_41_COUT[48] budget 0.000000 ns (10,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_26$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.8  Source u.sum_CCU2C_S0_26$CCU2_COMB0.FCO
+Info:  0.0  3.8    Net u.sum_CCU2C_S0_26$CCU2_FCI_INT budget 0.000000 ns (10,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_26$CCU2_COMB1.FCI
+Info:  0.0  3.8  Source u.sum_CCU2C_S0_26$CCU2_COMB1.FCO
+Info:  0.0  3.8    Net u.sum_CCU2C_S0_41_COUT[50] budget 0.000000 ns (10,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_25$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.9  Source u.sum_CCU2C_S0_25$CCU2_COMB0.FCO
+Info:  0.0  3.9    Net u.sum_CCU2C_S0_25$CCU2_FCI_INT budget 0.000000 ns (10,32) -> (10,32)
+Info:                Sink u.sum_CCU2C_S0_25$CCU2_COMB1.FCI
+Info:  0.0  3.9  Source u.sum_CCU2C_S0_25$CCU2_COMB1.FCO
+Info:  0.0  3.9    Net u.sum_CCU2C_S0_41_COUT[52] budget 0.000000 ns (10,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_24$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.0  Source u.sum_CCU2C_S0_24$CCU2_COMB0.FCO
+Info:  0.0  4.0    Net u.sum_CCU2C_S0_24$CCU2_FCI_INT budget 0.000000 ns (11,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_24$CCU2_COMB1.FCI
+Info:  0.0  4.0  Source u.sum_CCU2C_S0_24$CCU2_COMB1.FCO
+Info:  0.0  4.0    Net u.sum_CCU2C_S0_41_COUT[54] budget 0.000000 ns (11,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_23$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.0  Source u.sum_CCU2C_S0_23$CCU2_COMB0.FCO
+Info:  0.0  4.0    Net u.sum_CCU2C_S0_23$CCU2_FCI_INT budget 0.000000 ns (11,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_23$CCU2_COMB1.FCI
+Info:  0.0  4.0  Source u.sum_CCU2C_S0_23$CCU2_COMB1.FCO
+Info:  0.0  4.0    Net u.sum_CCU2C_S0_41_COUT[56] budget 0.000000 ns (11,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_22$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.1  Source u.sum_CCU2C_S0_22$CCU2_COMB0.FCO
+Info:  0.0  4.1    Net u.sum_CCU2C_S0_22$CCU2_FCI_INT budget 0.000000 ns (11,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_22$CCU2_COMB1.FCI
+Info:  0.0  4.1  Source u.sum_CCU2C_S0_22$CCU2_COMB1.FCO
+Info:  0.0  4.1    Net u.sum_CCU2C_S0_41_COUT[58] budget 0.000000 ns (11,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_21$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.2  Source u.sum_CCU2C_S0_21$CCU2_COMB0.FCO
+Info:  0.0  4.2    Net u.sum_CCU2C_S0_21$CCU2_FCI_INT budget 0.000000 ns (11,32) -> (11,32)
+Info:                Sink u.sum_CCU2C_S0_21$CCU2_COMB1.FCI
+Info:  0.0  4.2  Source u.sum_CCU2C_S0_21$CCU2_COMB1.FCO
+Info:  0.0  4.2    Net u.sum_CCU2C_S0_41_COUT[60] budget 0.000000 ns (11,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_20$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.3  Source u.sum_CCU2C_S0_20$CCU2_COMB0.FCO
+Info:  0.0  4.3    Net u.sum_CCU2C_S0_20$CCU2_FCI_INT budget 0.000000 ns (12,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_20$CCU2_COMB1.FCI
+Info:  0.0  4.3  Source u.sum_CCU2C_S0_20$CCU2_COMB1.FCO
+Info:  0.0  4.3    Net u.sum_CCU2C_S0_41_COUT[62] budget 0.000000 ns (12,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_19$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.3  Source u.sum_CCU2C_S0_19$CCU2_COMB0.FCO
+Info:  0.0  4.3    Net u.sum_CCU2C_S0_19$CCU2_FCI_INT budget 0.000000 ns (12,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_19$CCU2_COMB1.FCI
+Info:  0.0  4.3  Source u.sum_CCU2C_S0_19$CCU2_COMB1.FCO
+Info:  0.0  4.3    Net u.sum_CCU2C_S0_41_COUT[64] budget 0.000000 ns (12,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_18$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.4  Source u.sum_CCU2C_S0_18$CCU2_COMB0.FCO
+Info:  0.0  4.4    Net u.sum_CCU2C_S0_18$CCU2_FCI_INT budget 0.000000 ns (12,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_18$CCU2_COMB1.FCI
+Info:  0.0  4.4  Source u.sum_CCU2C_S0_18$CCU2_COMB1.FCO
+Info:  0.0  4.4    Net u.sum_CCU2C_S0_41_COUT[66] budget 0.000000 ns (12,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_17$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.5  Source u.sum_CCU2C_S0_17$CCU2_COMB0.FCO
+Info:  0.0  4.5    Net u.sum_CCU2C_S0_17$CCU2_FCI_INT budget 0.000000 ns (12,32) -> (12,32)
+Info:                Sink u.sum_CCU2C_S0_17$CCU2_COMB1.FCI
+Info:  0.0  4.5  Source u.sum_CCU2C_S0_17$CCU2_COMB1.FCO
+Info:  0.0  4.5    Net u.sum_CCU2C_S0_41_COUT[68] budget 0.000000 ns (12,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_15$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.5  Source u.sum_CCU2C_S0_15$CCU2_COMB0.FCO
+Info:  0.0  4.5    Net u.sum_CCU2C_S0_15$CCU2_FCI_INT budget 0.000000 ns (13,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_15$CCU2_COMB1.FCI
+Info:  0.0  4.5  Source u.sum_CCU2C_S0_15$CCU2_COMB1.FCO
+Info:  0.0  4.5    Net u.sum_CCU2C_S0_41_COUT[70] budget 0.000000 ns (13,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_14$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.6  Source u.sum_CCU2C_S0_14$CCU2_COMB0.FCO
+Info:  0.0  4.6    Net u.sum_CCU2C_S0_14$CCU2_FCI_INT budget 0.000000 ns (13,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_14$CCU2_COMB1.FCI
+Info:  0.0  4.6  Source u.sum_CCU2C_S0_14$CCU2_COMB1.FCO
+Info:  0.0  4.6    Net u.sum_CCU2C_S0_41_COUT[72] budget 0.000000 ns (13,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_13$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.7  Source u.sum_CCU2C_S0_13$CCU2_COMB0.FCO
+Info:  0.0  4.7    Net u.sum_CCU2C_S0_13$CCU2_FCI_INT budget 0.000000 ns (13,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_13$CCU2_COMB1.FCI
+Info:  0.0  4.7  Source u.sum_CCU2C_S0_13$CCU2_COMB1.FCO
+Info:  0.0  4.7    Net u.sum_CCU2C_S0_41_COUT[74] budget 0.000000 ns (13,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_12$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.8  Source u.sum_CCU2C_S0_12$CCU2_COMB0.FCO
+Info:  0.0  4.8    Net u.sum_CCU2C_S0_12$CCU2_FCI_INT budget 0.000000 ns (13,32) -> (13,32)
+Info:                Sink u.sum_CCU2C_S0_12$CCU2_COMB1.FCI
+Info:  0.0  4.8  Source u.sum_CCU2C_S0_12$CCU2_COMB1.FCO
+Info:  0.0  4.8    Net u.sum_CCU2C_S0_41_COUT[76] budget 0.000000 ns (13,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_11$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.8  Source u.sum_CCU2C_S0_11$CCU2_COMB0.FCO
+Info:  0.0  4.8    Net u.sum_CCU2C_S0_11$CCU2_FCI_INT budget 0.000000 ns (14,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_11$CCU2_COMB1.FCI
+Info:  0.0  4.8  Source u.sum_CCU2C_S0_11$CCU2_COMB1.FCO
+Info:  0.0  4.8    Net u.sum_CCU2C_S0_41_COUT[78] budget 0.000000 ns (14,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_10$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.9  Source u.sum_CCU2C_S0_10$CCU2_COMB0.FCO
+Info:  0.0  4.9    Net u.sum_CCU2C_S0_10$CCU2_FCI_INT budget 0.000000 ns (14,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_10$CCU2_COMB1.FCI
+Info:  0.0  4.9  Source u.sum_CCU2C_S0_10$CCU2_COMB1.FCO
+Info:  0.0  4.9    Net u.sum_CCU2C_S0_41_COUT[80] budget 0.000000 ns (14,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_9$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.0  Source u.sum_CCU2C_S0_9$CCU2_COMB0.FCO
+Info:  0.0  5.0    Net u.sum_CCU2C_S0_9$CCU2_FCI_INT budget 0.000000 ns (14,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_9$CCU2_COMB1.FCI
+Info:  0.0  5.0  Source u.sum_CCU2C_S0_9$CCU2_COMB1.FCO
+Info:  0.0  5.0    Net u.sum_CCU2C_S0_41_COUT[82] budget 0.000000 ns (14,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_8$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.0  Source u.sum_CCU2C_S0_8$CCU2_COMB0.FCO
+Info:  0.0  5.0    Net u.sum_CCU2C_S0_8$CCU2_FCI_INT budget 0.000000 ns (14,32) -> (14,32)
+Info:                Sink u.sum_CCU2C_S0_8$CCU2_COMB1.FCI
+Info:  0.0  5.0  Source u.sum_CCU2C_S0_8$CCU2_COMB1.FCO
+Info:  0.0  5.0    Net u.sum_CCU2C_S0_41_COUT[84] budget 0.000000 ns (14,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_7$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.1  Source u.sum_CCU2C_S0_7$CCU2_COMB0.FCO
+Info:  0.0  5.1    Net u.sum_CCU2C_S0_7$CCU2_FCI_INT budget 0.000000 ns (15,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_7$CCU2_COMB1.FCI
+Info:  0.0  5.1  Source u.sum_CCU2C_S0_7$CCU2_COMB1.FCO
+Info:  0.0  5.1    Net u.sum_CCU2C_S0_41_COUT[86] budget 0.000000 ns (15,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_6$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.2  Source u.sum_CCU2C_S0_6$CCU2_COMB0.FCO
+Info:  0.0  5.2    Net u.sum_CCU2C_S0_6$CCU2_FCI_INT budget 0.000000 ns (15,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_6$CCU2_COMB1.FCI
+Info:  0.0  5.2  Source u.sum_CCU2C_S0_6$CCU2_COMB1.FCO
+Info:  0.0  5.2    Net u.sum_CCU2C_S0_41_COUT[88] budget 0.000000 ns (15,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_4$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.3  Source u.sum_CCU2C_S0_4$CCU2_COMB0.FCO
+Info:  0.0  5.3    Net u.sum_CCU2C_S0_4$CCU2_FCI_INT budget 0.000000 ns (15,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_4$CCU2_COMB1.FCI
+Info:  0.0  5.3  Source u.sum_CCU2C_S0_4$CCU2_COMB1.FCO
+Info:  0.0  5.3    Net u.sum_CCU2C_S0_41_COUT[90] budget 0.000000 ns (15,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_3$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.3  Source u.sum_CCU2C_S0_3$CCU2_COMB0.FCO
+Info:  0.0  5.3    Net u.sum_CCU2C_S0_3$CCU2_FCI_INT budget 0.000000 ns (15,32) -> (15,32)
+Info:                Sink u.sum_CCU2C_S0_3$CCU2_COMB1.FCI
+Info:  0.0  5.3  Source u.sum_CCU2C_S0_3$CCU2_COMB1.FCO
+Info:  0.0  5.3    Net u.sum_CCU2C_S0_41_COUT[92] budget 0.000000 ns (15,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0_2$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.4  Source u.sum_CCU2C_S0_2$CCU2_COMB0.FCO
+Info:  0.0  5.4    Net u.sum_CCU2C_S0_2$CCU2_FCI_INT budget 0.000000 ns (16,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0_2$CCU2_COMB1.FCI
+Info:  0.0  5.4  Source u.sum_CCU2C_S0_2$CCU2_COMB1.FCO
+Info:  0.0  5.4    Net u.sum_CCU2C_S0_41_COUT[94] budget 0.000000 ns (16,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.5  Source u.sum_CCU2C_S0_1$CCU2_COMB0.FCO
+Info:  0.0  5.5    Net u.sum_CCU2C_S0_1$CCU2_FCI_INT budget 0.000000 ns (16,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0_1$CCU2_COMB1.FCI
+Info:  0.0  5.5  Source u.sum_CCU2C_S0_1$CCU2_COMB1.FCO
+Info:  0.0  5.5    Net u.sum_CCU2C_S0_41_COUT[96] budget 0.000000 ns (16,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.5  Source u.sum_CCU2C_S0$CCU2_COMB0.FCO
+Info:  0.0  5.5    Net u.sum_CCU2C_S0$CCU2_FCI_INT budget 0.000000 ns (16,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0$CCU2_COMB1.FCI
+Info:  0.0  5.5  Source u.sum_CCU2C_S0$CCU2_COMB1.FCO
+Info:  0.0  5.5    Net u.sum_CCU2C_S0_41_COUT[98] budget 0.000000 ns (16,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0_126$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.6  Source u.sum_CCU2C_S0_126$CCU2_COMB0.FCO
+Info:  0.0  5.6    Net u.sum_CCU2C_S0_126$CCU2_FCI_INT budget 0.000000 ns (16,32) -> (16,32)
+Info:                Sink u.sum_CCU2C_S0_126$CCU2_COMB1.FCI
+Info:  0.0  5.6  Source u.sum_CCU2C_S0_126$CCU2_COMB1.FCO
+Info:  0.0  5.6    Net u.sum_CCU2C_S0_41_COUT[100] budget 0.000000 ns (16,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_125$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.7  Source u.sum_CCU2C_S0_125$CCU2_COMB0.FCO
+Info:  0.0  5.7    Net u.sum_CCU2C_S0_125$CCU2_FCI_INT budget 0.000000 ns (17,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_125$CCU2_COMB1.FCI
+Info:  0.0  5.7  Source u.sum_CCU2C_S0_125$CCU2_COMB1.FCO
+Info:  0.0  5.7    Net u.sum_CCU2C_S0_41_COUT[102] budget 0.000000 ns (17,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_124$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.8  Source u.sum_CCU2C_S0_124$CCU2_COMB0.FCO
+Info:  0.0  5.8    Net u.sum_CCU2C_S0_124$CCU2_FCI_INT budget 0.000000 ns (17,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_124$CCU2_COMB1.FCI
+Info:  0.0  5.8  Source u.sum_CCU2C_S0_124$CCU2_COMB1.FCO
+Info:  0.0  5.8    Net u.sum_CCU2C_S0_41_COUT[104] budget 0.000000 ns (17,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_123$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.8  Source u.sum_CCU2C_S0_123$CCU2_COMB0.FCO
+Info:  0.0  5.8    Net u.sum_CCU2C_S0_123$CCU2_FCI_INT budget 0.000000 ns (17,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_123$CCU2_COMB1.FCI
+Info:  0.0  5.8  Source u.sum_CCU2C_S0_123$CCU2_COMB1.FCO
+Info:  0.0  5.8    Net u.sum_CCU2C_S0_41_COUT[106] budget 0.000000 ns (17,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_122$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.9  Source u.sum_CCU2C_S0_122$CCU2_COMB0.FCO
+Info:  0.0  5.9    Net u.sum_CCU2C_S0_122$CCU2_FCI_INT budget 0.000000 ns (17,32) -> (17,32)
+Info:                Sink u.sum_CCU2C_S0_122$CCU2_COMB1.FCI
+Info:  0.0  5.9  Source u.sum_CCU2C_S0_122$CCU2_COMB1.FCO
+Info:  0.0  5.9    Net u.sum_CCU2C_S0_41_COUT[108] budget 0.000000 ns (17,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_120$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.0  Source u.sum_CCU2C_S0_120$CCU2_COMB0.FCO
+Info:  0.0  6.0    Net u.sum_CCU2C_S0_120$CCU2_FCI_INT budget 0.000000 ns (18,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_120$CCU2_COMB1.FCI
+Info:  0.0  6.0  Source u.sum_CCU2C_S0_120$CCU2_COMB1.FCO
+Info:  0.0  6.0    Net u.sum_CCU2C_S0_41_COUT[110] budget 0.000000 ns (18,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_119$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.0  Source u.sum_CCU2C_S0_119$CCU2_COMB0.FCO
+Info:  0.0  6.0    Net u.sum_CCU2C_S0_119$CCU2_FCI_INT budget 0.000000 ns (18,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_119$CCU2_COMB1.FCI
+Info:  0.0  6.0  Source u.sum_CCU2C_S0_119$CCU2_COMB1.FCO
+Info:  0.0  6.0    Net u.sum_CCU2C_S0_41_COUT[112] budget 0.000000 ns (18,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_118$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.1  Source u.sum_CCU2C_S0_118$CCU2_COMB0.FCO
+Info:  0.0  6.1    Net u.sum_CCU2C_S0_118$CCU2_FCI_INT budget 0.000000 ns (18,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_118$CCU2_COMB1.FCI
+Info:  0.0  6.1  Source u.sum_CCU2C_S0_118$CCU2_COMB1.FCO
+Info:  0.0  6.1    Net u.sum_CCU2C_S0_41_COUT[114] budget 0.000000 ns (18,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_117$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.2  Source u.sum_CCU2C_S0_117$CCU2_COMB0.FCO
+Info:  0.0  6.2    Net u.sum_CCU2C_S0_117$CCU2_FCI_INT budget 0.000000 ns (18,32) -> (18,32)
+Info:                Sink u.sum_CCU2C_S0_117$CCU2_COMB1.FCI
+Info:  0.0  6.2  Source u.sum_CCU2C_S0_117$CCU2_COMB1.FCO
+Info:  0.0  6.2    Net u.sum_CCU2C_S0_41_COUT[116] budget 0.000000 ns (18,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_116$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.2  Source u.sum_CCU2C_S0_116$CCU2_COMB0.FCO
+Info:  0.0  6.2    Net u.sum_CCU2C_S0_116$CCU2_FCI_INT budget 0.000000 ns (19,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_116$CCU2_COMB1.FCI
+Info:  0.0  6.2  Source u.sum_CCU2C_S0_116$CCU2_COMB1.FCO
+Info:  0.0  6.2    Net u.sum_CCU2C_S0_41_COUT[118] budget 0.000000 ns (19,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_115$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.3  Source u.sum_CCU2C_S0_115$CCU2_COMB0.FCO
+Info:  0.0  6.3    Net u.sum_CCU2C_S0_115$CCU2_FCI_INT budget 0.000000 ns (19,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_115$CCU2_COMB1.FCI
+Info:  0.0  6.3  Source u.sum_CCU2C_S0_115$CCU2_COMB1.FCO
+Info:  0.0  6.3    Net u.sum_CCU2C_S0_41_COUT[120] budget 0.000000 ns (19,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_114$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.4  Source u.sum_CCU2C_S0_114$CCU2_COMB0.FCO
+Info:  0.0  6.4    Net u.sum_CCU2C_S0_114$CCU2_FCI_INT budget 0.000000 ns (19,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_114$CCU2_COMB1.FCI
+Info:  0.0  6.4  Source u.sum_CCU2C_S0_114$CCU2_COMB1.FCO
+Info:  0.0  6.4    Net u.sum_CCU2C_S0_41_COUT[122] budget 0.000000 ns (19,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_113$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.5  Source u.sum_CCU2C_S0_113$CCU2_COMB0.FCO
+Info:  0.0  6.5    Net u.sum_CCU2C_S0_113$CCU2_FCI_INT budget 0.000000 ns (19,32) -> (19,32)
+Info:                Sink u.sum_CCU2C_S0_113$CCU2_COMB1.FCI
+Info:  0.0  6.5  Source u.sum_CCU2C_S0_113$CCU2_COMB1.FCO
+Info:  0.0  6.5    Net u.sum_CCU2C_S0_41_COUT[124] budget 0.000000 ns (19,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_112$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.5  Source u.sum_CCU2C_S0_112$CCU2_COMB0.FCO
+Info:  0.0  6.5    Net u.sum_CCU2C_S0_112$CCU2_FCI_INT budget 0.000000 ns (20,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_112$CCU2_COMB1.FCI
+Info:  0.0  6.5  Source u.sum_CCU2C_S0_112$CCU2_COMB1.FCO
+Info:  0.0  6.5    Net u.sum_CCU2C_S0_41_COUT[126] budget 0.000000 ns (20,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_111$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.6  Source u.sum_CCU2C_S0_111$CCU2_COMB0.FCO
+Info:  0.0  6.6    Net u.sum_CCU2C_S0_111$CCU2_FCI_INT budget 0.000000 ns (20,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_111$CCU2_COMB1.FCI
+Info:  0.0  6.6  Source u.sum_CCU2C_S0_111$CCU2_COMB1.FCO
+Info:  0.0  6.6    Net u.sum_CCU2C_S0_41_COUT[128] budget 0.000000 ns (20,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_109$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.7  Source u.sum_CCU2C_S0_109$CCU2_COMB0.FCO
+Info:  0.0  6.7    Net u.sum_CCU2C_S0_109$CCU2_FCI_INT budget 0.000000 ns (20,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_109$CCU2_COMB1.FCI
+Info:  0.0  6.7  Source u.sum_CCU2C_S0_109$CCU2_COMB1.FCO
+Info:  0.0  6.7    Net u.sum_CCU2C_S0_41_COUT[130] budget 0.000000 ns (20,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_108$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.7  Source u.sum_CCU2C_S0_108$CCU2_COMB0.FCO
+Info:  0.0  6.7    Net u.sum_CCU2C_S0_108$CCU2_FCI_INT budget 0.000000 ns (20,32) -> (20,32)
+Info:                Sink u.sum_CCU2C_S0_108$CCU2_COMB1.FCI
+Info:  0.0  6.7  Source u.sum_CCU2C_S0_108$CCU2_COMB1.FCO
+Info:  0.0  6.7    Net u.sum_CCU2C_S0_41_COUT[132] budget 0.000000 ns (20,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_107$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.8  Source u.sum_CCU2C_S0_107$CCU2_COMB0.FCO
+Info:  0.0  6.8    Net u.sum_CCU2C_S0_107$CCU2_FCI_INT budget 0.000000 ns (21,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_107$CCU2_COMB1.FCI
+Info:  0.0  6.8  Source u.sum_CCU2C_S0_107$CCU2_COMB1.FCO
+Info:  0.0  6.8    Net u.sum_CCU2C_S0_41_COUT[134] budget 0.000000 ns (21,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_106$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.9  Source u.sum_CCU2C_S0_106$CCU2_COMB0.FCO
+Info:  0.0  6.9    Net u.sum_CCU2C_S0_106$CCU2_FCI_INT budget 0.000000 ns (21,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_106$CCU2_COMB1.FCI
+Info:  0.0  6.9  Source u.sum_CCU2C_S0_106$CCU2_COMB1.FCO
+Info:  0.0  6.9    Net u.sum_CCU2C_S0_41_COUT[136] budget 0.000000 ns (21,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_105$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.0  Source u.sum_CCU2C_S0_105$CCU2_COMB0.FCO
+Info:  0.0  7.0    Net u.sum_CCU2C_S0_105$CCU2_FCI_INT budget 0.000000 ns (21,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_105$CCU2_COMB1.FCI
+Info:  0.0  7.0  Source u.sum_CCU2C_S0_105$CCU2_COMB1.FCO
+Info:  0.0  7.0    Net u.sum_CCU2C_S0_41_COUT[138] budget 0.000000 ns (21,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_104$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.0  Source u.sum_CCU2C_S0_104$CCU2_COMB0.FCO
+Info:  0.0  7.0    Net u.sum_CCU2C_S0_104$CCU2_FCI_INT budget 0.000000 ns (21,32) -> (21,32)
+Info:                Sink u.sum_CCU2C_S0_104$CCU2_COMB1.FCI
+Info:  0.0  7.0  Source u.sum_CCU2C_S0_104$CCU2_COMB1.FCO
+Info:  0.0  7.0    Net u.sum_CCU2C_S0_41_COUT[140] budget 0.000000 ns (21,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_103$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.1  Source u.sum_CCU2C_S0_103$CCU2_COMB0.FCO
+Info:  0.0  7.1    Net u.sum_CCU2C_S0_103$CCU2_FCI_INT budget 0.000000 ns (22,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_103$CCU2_COMB1.FCI
+Info:  0.0  7.1  Source u.sum_CCU2C_S0_103$CCU2_COMB1.FCO
+Info:  0.0  7.1    Net u.sum_CCU2C_S0_41_COUT[142] budget 0.000000 ns (22,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_102$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.2  Source u.sum_CCU2C_S0_102$CCU2_COMB0.FCO
+Info:  0.0  7.2    Net u.sum_CCU2C_S0_102$CCU2_FCI_INT budget 0.000000 ns (22,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_102$CCU2_COMB1.FCI
+Info:  0.0  7.2  Source u.sum_CCU2C_S0_102$CCU2_COMB1.FCO
+Info:  0.0  7.2    Net u.sum_CCU2C_S0_41_COUT[144] budget 0.000000 ns (22,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_101$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.2  Source u.sum_CCU2C_S0_101$CCU2_COMB0.FCO
+Info:  0.0  7.2    Net u.sum_CCU2C_S0_101$CCU2_FCI_INT budget 0.000000 ns (22,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_101$CCU2_COMB1.FCI
+Info:  0.0  7.2  Source u.sum_CCU2C_S0_101$CCU2_COMB1.FCO
+Info:  0.0  7.2    Net u.sum_CCU2C_S0_41_COUT[146] budget 0.000000 ns (22,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_100$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.3  Source u.sum_CCU2C_S0_100$CCU2_COMB0.FCO
+Info:  0.0  7.3    Net u.sum_CCU2C_S0_100$CCU2_FCI_INT budget 0.000000 ns (22,32) -> (22,32)
+Info:                Sink u.sum_CCU2C_S0_100$CCU2_COMB1.FCI
+Info:  0.0  7.3  Source u.sum_CCU2C_S0_100$CCU2_COMB1.FCO
+Info:  0.0  7.3    Net u.sum_CCU2C_S0_41_COUT[148] budget 0.000000 ns (22,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_98$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.4  Source u.sum_CCU2C_S0_98$CCU2_COMB0.FCO
+Info:  0.0  7.4    Net u.sum_CCU2C_S0_98$CCU2_FCI_INT budget 0.000000 ns (23,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_98$CCU2_COMB1.FCI
+Info:  0.0  7.4  Source u.sum_CCU2C_S0_98$CCU2_COMB1.FCO
+Info:  0.0  7.4    Net u.sum_CCU2C_S0_41_COUT[150] budget 0.000000 ns (23,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_97$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.5  Source u.sum_CCU2C_S0_97$CCU2_COMB0.FCO
+Info:  0.0  7.5    Net u.sum_CCU2C_S0_97$CCU2_FCI_INT budget 0.000000 ns (23,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_97$CCU2_COMB1.FCI
+Info:  0.0  7.5  Source u.sum_CCU2C_S0_97$CCU2_COMB1.FCO
+Info:  0.0  7.5    Net u.sum_CCU2C_S0_41_COUT[152] budget 0.000000 ns (23,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_96$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.5  Source u.sum_CCU2C_S0_96$CCU2_COMB0.FCO
+Info:  0.0  7.5    Net u.sum_CCU2C_S0_96$CCU2_FCI_INT budget 0.000000 ns (23,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_96$CCU2_COMB1.FCI
+Info:  0.0  7.5  Source u.sum_CCU2C_S0_96$CCU2_COMB1.FCO
+Info:  0.0  7.5    Net u.sum_CCU2C_S0_41_COUT[154] budget 0.000000 ns (23,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_95$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.6  Source u.sum_CCU2C_S0_95$CCU2_COMB0.FCO
+Info:  0.0  7.6    Net u.sum_CCU2C_S0_95$CCU2_FCI_INT budget 0.000000 ns (23,32) -> (23,32)
+Info:                Sink u.sum_CCU2C_S0_95$CCU2_COMB1.FCI
+Info:  0.0  7.6  Source u.sum_CCU2C_S0_95$CCU2_COMB1.FCO
+Info:  0.0  7.6    Net u.sum_CCU2C_S0_41_COUT[156] budget 0.000000 ns (23,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_94$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.7  Source u.sum_CCU2C_S0_94$CCU2_COMB0.FCO
+Info:  0.0  7.7    Net u.sum_CCU2C_S0_94$CCU2_FCI_INT budget 0.000000 ns (24,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_94$CCU2_COMB1.FCI
+Info:  0.0  7.7  Source u.sum_CCU2C_S0_94$CCU2_COMB1.FCO
+Info:  0.0  7.7    Net u.sum_CCU2C_S0_41_COUT[158] budget 0.000000 ns (24,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_93$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.7  Source u.sum_CCU2C_S0_93$CCU2_COMB0.FCO
+Info:  0.0  7.7    Net u.sum_CCU2C_S0_93$CCU2_FCI_INT budget 0.000000 ns (24,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_93$CCU2_COMB1.FCI
+Info:  0.0  7.7  Source u.sum_CCU2C_S0_93$CCU2_COMB1.FCO
+Info:  0.0  7.7    Net u.sum_CCU2C_S0_41_COUT[160] budget 0.000000 ns (24,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_92$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.8  Source u.sum_CCU2C_S0_92$CCU2_COMB0.FCO
+Info:  0.0  7.8    Net u.sum_CCU2C_S0_92$CCU2_FCI_INT budget 0.000000 ns (24,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_92$CCU2_COMB1.FCI
+Info:  0.0  7.8  Source u.sum_CCU2C_S0_92$CCU2_COMB1.FCO
+Info:  0.0  7.8    Net u.sum_CCU2C_S0_41_COUT[162] budget 0.000000 ns (24,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_91$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.9  Source u.sum_CCU2C_S0_91$CCU2_COMB0.FCO
+Info:  0.0  7.9    Net u.sum_CCU2C_S0_91$CCU2_FCI_INT budget 0.000000 ns (24,32) -> (24,32)
+Info:                Sink u.sum_CCU2C_S0_91$CCU2_COMB1.FCI
+Info:  0.0  7.9  Source u.sum_CCU2C_S0_91$CCU2_COMB1.FCO
+Info:  0.0  7.9    Net u.sum_CCU2C_S0_41_COUT[164] budget 0.000000 ns (24,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_90$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.0  Source u.sum_CCU2C_S0_90$CCU2_COMB0.FCO
+Info:  0.0  8.0    Net u.sum_CCU2C_S0_90$CCU2_FCI_INT budget 0.000000 ns (25,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_90$CCU2_COMB1.FCI
+Info:  0.0  8.0  Source u.sum_CCU2C_S0_90$CCU2_COMB1.FCO
+Info:  0.0  8.0    Net u.sum_CCU2C_S0_41_COUT[166] budget 0.000000 ns (25,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_89$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.0  Source u.sum_CCU2C_S0_89$CCU2_COMB0.FCO
+Info:  0.0  8.0    Net u.sum_CCU2C_S0_89$CCU2_FCI_INT budget 0.000000 ns (25,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_89$CCU2_COMB1.FCI
+Info:  0.0  8.0  Source u.sum_CCU2C_S0_89$CCU2_COMB1.FCO
+Info:  0.0  8.0    Net u.sum_CCU2C_S0_41_COUT[168] budget 0.000000 ns (25,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_87$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.1  Source u.sum_CCU2C_S0_87$CCU2_COMB0.FCO
+Info:  0.0  8.1    Net u.sum_CCU2C_S0_87$CCU2_FCI_INT budget 0.000000 ns (25,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_87$CCU2_COMB1.FCI
+Info:  0.0  8.1  Source u.sum_CCU2C_S0_87$CCU2_COMB1.FCO
+Info:  0.0  8.1    Net u.sum_CCU2C_S0_41_COUT[170] budget 0.000000 ns (25,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_86$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.2  Source u.sum_CCU2C_S0_86$CCU2_COMB0.FCO
+Info:  0.0  8.2    Net u.sum_CCU2C_S0_86$CCU2_FCI_INT budget 0.000000 ns (25,32) -> (25,32)
+Info:                Sink u.sum_CCU2C_S0_86$CCU2_COMB1.FCI
+Info:  0.0  8.2  Source u.sum_CCU2C_S0_86$CCU2_COMB1.FCO
+Info:  0.0  8.2    Net u.sum_CCU2C_S0_41_COUT[172] budget 0.000000 ns (25,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_85$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.2  Source u.sum_CCU2C_S0_85$CCU2_COMB0.FCO
+Info:  0.0  8.2    Net u.sum_CCU2C_S0_85$CCU2_FCI_INT budget 0.000000 ns (26,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_85$CCU2_COMB1.FCI
+Info:  0.0  8.2  Source u.sum_CCU2C_S0_85$CCU2_COMB1.FCO
+Info:  0.0  8.2    Net u.sum_CCU2C_S0_41_COUT[174] budget 0.000000 ns (26,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_84$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.3  Source u.sum_CCU2C_S0_84$CCU2_COMB0.FCO
+Info:  0.0  8.3    Net u.sum_CCU2C_S0_84$CCU2_FCI_INT budget 0.000000 ns (26,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_84$CCU2_COMB1.FCI
+Info:  0.0  8.3  Source u.sum_CCU2C_S0_84$CCU2_COMB1.FCO
+Info:  0.0  8.3    Net u.sum_CCU2C_S0_41_COUT[176] budget 0.000000 ns (26,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_83$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.4  Source u.sum_CCU2C_S0_83$CCU2_COMB0.FCO
+Info:  0.0  8.4    Net u.sum_CCU2C_S0_83$CCU2_FCI_INT budget 0.000000 ns (26,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_83$CCU2_COMB1.FCI
+Info:  0.0  8.4  Source u.sum_CCU2C_S0_83$CCU2_COMB1.FCO
+Info:  0.0  8.4    Net u.sum_CCU2C_S0_41_COUT[178] budget 0.000000 ns (26,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_82$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.4  Source u.sum_CCU2C_S0_82$CCU2_COMB0.FCO
+Info:  0.0  8.4    Net u.sum_CCU2C_S0_82$CCU2_FCI_INT budget 0.000000 ns (26,32) -> (26,32)
+Info:                Sink u.sum_CCU2C_S0_82$CCU2_COMB1.FCI
+Info:  0.0  8.4  Source u.sum_CCU2C_S0_82$CCU2_COMB1.FCO
+Info:  0.0  8.4    Net u.sum_CCU2C_S0_41_COUT[180] budget 0.000000 ns (26,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_81$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.5  Source u.sum_CCU2C_S0_81$CCU2_COMB0.FCO
+Info:  0.0  8.5    Net u.sum_CCU2C_S0_81$CCU2_FCI_INT budget 0.000000 ns (27,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_81$CCU2_COMB1.FCI
+Info:  0.0  8.5  Source u.sum_CCU2C_S0_81$CCU2_COMB1.FCO
+Info:  0.0  8.5    Net u.sum_CCU2C_S0_41_COUT[182] budget 0.000000 ns (27,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_80$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.6  Source u.sum_CCU2C_S0_80$CCU2_COMB0.FCO
+Info:  0.0  8.6    Net u.sum_CCU2C_S0_80$CCU2_FCI_INT budget 0.000000 ns (27,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_80$CCU2_COMB1.FCI
+Info:  0.0  8.6  Source u.sum_CCU2C_S0_80$CCU2_COMB1.FCO
+Info:  0.0  8.6    Net u.sum_CCU2C_S0_41_COUT[184] budget 0.000000 ns (27,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_79$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.7  Source u.sum_CCU2C_S0_79$CCU2_COMB0.FCO
+Info:  0.0  8.7    Net u.sum_CCU2C_S0_79$CCU2_FCI_INT budget 0.000000 ns (27,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_79$CCU2_COMB1.FCI
+Info:  0.0  8.7  Source u.sum_CCU2C_S0_79$CCU2_COMB1.FCO
+Info:  0.0  8.7    Net u.sum_CCU2C_S0_41_COUT[186] budget 0.000000 ns (27,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_78$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.7  Source u.sum_CCU2C_S0_78$CCU2_COMB0.FCO
+Info:  0.0  8.7    Net u.sum_CCU2C_S0_78$CCU2_FCI_INT budget 0.000000 ns (27,32) -> (27,32)
+Info:                Sink u.sum_CCU2C_S0_78$CCU2_COMB1.FCI
+Info:  0.0  8.7  Source u.sum_CCU2C_S0_78$CCU2_COMB1.FCO
+Info:  0.0  8.7    Net u.sum_CCU2C_S0_41_COUT[188] budget 0.000000 ns (27,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_76$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.8  Source u.sum_CCU2C_S0_76$CCU2_COMB0.FCO
+Info:  0.0  8.8    Net u.sum_CCU2C_S0_76$CCU2_FCI_INT budget 0.000000 ns (28,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_76$CCU2_COMB1.FCI
+Info:  0.0  8.8  Source u.sum_CCU2C_S0_76$CCU2_COMB1.FCO
+Info:  0.0  8.8    Net u.sum_CCU2C_S0_41_COUT[190] budget 0.000000 ns (28,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_75$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.9  Source u.sum_CCU2C_S0_75$CCU2_COMB0.FCO
+Info:  0.0  8.9    Net u.sum_CCU2C_S0_75$CCU2_FCI_INT budget 0.000000 ns (28,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_75$CCU2_COMB1.FCI
+Info:  0.0  8.9  Source u.sum_CCU2C_S0_75$CCU2_COMB1.FCO
+Info:  0.0  8.9    Net u.sum_CCU2C_S0_41_COUT[192] budget 0.000000 ns (28,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_74$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.9  Source u.sum_CCU2C_S0_74$CCU2_COMB0.FCO
+Info:  0.0  8.9    Net u.sum_CCU2C_S0_74$CCU2_FCI_INT budget 0.000000 ns (28,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_74$CCU2_COMB1.FCI
+Info:  0.0  8.9  Source u.sum_CCU2C_S0_74$CCU2_COMB1.FCO
+Info:  0.0  8.9    Net u.sum_CCU2C_S0_41_COUT[194] budget 0.000000 ns (28,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_73$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.0  Source u.sum_CCU2C_S0_73$CCU2_COMB0.FCO
+Info:  0.0  9.0    Net u.sum_CCU2C_S0_73$CCU2_FCI_INT budget 0.000000 ns (28,32) -> (28,32)
+Info:                Sink u.sum_CCU2C_S0_73$CCU2_COMB1.FCI
+Info:  0.0  9.0  Source u.sum_CCU2C_S0_73$CCU2_COMB1.FCO
+Info:  0.0  9.0    Net u.sum_CCU2C_S0_41_COUT[196] budget 0.000000 ns (28,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_72$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.1  Source u.sum_CCU2C_S0_72$CCU2_COMB0.FCO
+Info:  0.0  9.1    Net u.sum_CCU2C_S0_72$CCU2_FCI_INT budget 0.000000 ns (29,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_72$CCU2_COMB1.FCI
+Info:  0.0  9.1  Source u.sum_CCU2C_S0_72$CCU2_COMB1.FCO
+Info:  0.0  9.1    Net u.sum_CCU2C_S0_41_COUT[198] budget 0.000000 ns (29,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_71$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.2  Source u.sum_CCU2C_S0_71$CCU2_COMB0.FCO
+Info:  0.0  9.2    Net u.sum_CCU2C_S0_71$CCU2_FCI_INT budget 0.000000 ns (29,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_71$CCU2_COMB1.FCI
+Info:  0.0  9.2  Source u.sum_CCU2C_S0_71$CCU2_COMB1.FCO
+Info:  0.0  9.2    Net u.sum_CCU2C_S0_41_COUT[200] budget 0.000000 ns (29,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_70$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.2  Source u.sum_CCU2C_S0_70$CCU2_COMB0.FCO
+Info:  0.0  9.2    Net u.sum_CCU2C_S0_70$CCU2_FCI_INT budget 0.000000 ns (29,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_70$CCU2_COMB1.FCI
+Info:  0.0  9.2  Source u.sum_CCU2C_S0_70$CCU2_COMB1.FCO
+Info:  0.0  9.2    Net u.sum_CCU2C_S0_41_COUT[202] budget 0.000000 ns (29,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_69$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.3  Source u.sum_CCU2C_S0_69$CCU2_COMB0.FCO
+Info:  0.0  9.3    Net u.sum_CCU2C_S0_69$CCU2_FCI_INT budget 0.000000 ns (29,32) -> (29,32)
+Info:                Sink u.sum_CCU2C_S0_69$CCU2_COMB1.FCI
+Info:  0.0  9.3  Source u.sum_CCU2C_S0_69$CCU2_COMB1.FCO
+Info:  0.0  9.3    Net u.sum_CCU2C_S0_41_COUT[204] budget 0.000000 ns (29,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_68$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.4  Source u.sum_CCU2C_S0_68$CCU2_COMB0.FCO
+Info:  0.0  9.4    Net u.sum_CCU2C_S0_68$CCU2_FCI_INT budget 0.000000 ns (30,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_68$CCU2_COMB1.FCI
+Info:  0.0  9.4  Source u.sum_CCU2C_S0_68$CCU2_COMB1.FCO
+Info:  0.0  9.4    Net u.sum_CCU2C_S0_41_COUT[206] budget 0.000000 ns (30,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_67$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.4  Source u.sum_CCU2C_S0_67$CCU2_COMB0.FCO
+Info:  0.0  9.4    Net u.sum_CCU2C_S0_67$CCU2_FCI_INT budget 0.000000 ns (30,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_67$CCU2_COMB1.FCI
+Info:  0.0  9.4  Source u.sum_CCU2C_S0_67$CCU2_COMB1.FCO
+Info:  0.0  9.4    Net u.sum_CCU2C_S0_41_COUT[208] budget 0.000000 ns (30,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_65$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.5  Source u.sum_CCU2C_S0_65$CCU2_COMB0.FCO
+Info:  0.0  9.5    Net u.sum_CCU2C_S0_65$CCU2_FCI_INT budget 0.000000 ns (30,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_65$CCU2_COMB1.FCI
+Info:  0.0  9.5  Source u.sum_CCU2C_S0_65$CCU2_COMB1.FCO
+Info:  0.0  9.5    Net u.sum_CCU2C_S0_41_COUT[210] budget 0.000000 ns (30,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_64$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.6  Source u.sum_CCU2C_S0_64$CCU2_COMB0.FCO
+Info:  0.0  9.6    Net u.sum_CCU2C_S0_64$CCU2_FCI_INT budget 0.000000 ns (30,32) -> (30,32)
+Info:                Sink u.sum_CCU2C_S0_64$CCU2_COMB1.FCI
+Info:  0.0  9.6  Source u.sum_CCU2C_S0_64$CCU2_COMB1.FCO
+Info:  0.0  9.6    Net u.sum_CCU2C_S0_41_COUT[212] budget 0.000000 ns (30,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_63$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.7  Source u.sum_CCU2C_S0_63$CCU2_COMB0.FCO
+Info:  0.0  9.7    Net u.sum_CCU2C_S0_63$CCU2_FCI_INT budget 0.000000 ns (31,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_63$CCU2_COMB1.FCI
+Info:  0.0  9.7  Source u.sum_CCU2C_S0_63$CCU2_COMB1.FCO
+Info:  0.0  9.7    Net u.sum_CCU2C_S0_41_COUT[214] budget 0.000000 ns (31,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_62$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.7  Source u.sum_CCU2C_S0_62$CCU2_COMB0.FCO
+Info:  0.0  9.7    Net u.sum_CCU2C_S0_62$CCU2_FCI_INT budget 0.000000 ns (31,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_62$CCU2_COMB1.FCI
+Info:  0.0  9.7  Source u.sum_CCU2C_S0_62$CCU2_COMB1.FCO
+Info:  0.0  9.7    Net u.sum_CCU2C_S0_41_COUT[216] budget 0.000000 ns (31,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_61$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.8  Source u.sum_CCU2C_S0_61$CCU2_COMB0.FCO
+Info:  0.0  9.8    Net u.sum_CCU2C_S0_61$CCU2_FCI_INT budget 0.000000 ns (31,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_61$CCU2_COMB1.FCI
+Info:  0.0  9.8  Source u.sum_CCU2C_S0_61$CCU2_COMB1.FCO
+Info:  0.0  9.8    Net u.sum_CCU2C_S0_41_COUT[218] budget 0.000000 ns (31,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_60$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.9  Source u.sum_CCU2C_S0_60$CCU2_COMB0.FCO
+Info:  0.0  9.9    Net u.sum_CCU2C_S0_60$CCU2_FCI_INT budget 0.000000 ns (31,32) -> (31,32)
+Info:                Sink u.sum_CCU2C_S0_60$CCU2_COMB1.FCI
+Info:  0.0  9.9  Source u.sum_CCU2C_S0_60$CCU2_COMB1.FCO
+Info:  0.0  9.9    Net u.sum_CCU2C_S0_41_COUT[220] budget 0.000000 ns (31,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_59$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.9  Source u.sum_CCU2C_S0_59$CCU2_COMB0.FCO
+Info:  0.0  9.9    Net u.sum_CCU2C_S0_59$CCU2_FCI_INT budget 0.000000 ns (32,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_59$CCU2_COMB1.FCI
+Info:  0.0  9.9  Source u.sum_CCU2C_S0_59$CCU2_COMB1.FCO
+Info:  0.0  9.9    Net u.sum_CCU2C_S0_41_COUT[222] budget 0.000000 ns (32,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_58$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.0  Source u.sum_CCU2C_S0_58$CCU2_COMB0.FCO
+Info:  0.0 10.0    Net u.sum_CCU2C_S0_58$CCU2_FCI_INT budget 0.000000 ns (32,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_58$CCU2_COMB1.FCI
+Info:  0.0 10.0  Source u.sum_CCU2C_S0_58$CCU2_COMB1.FCO
+Info:  0.0 10.0    Net u.sum_CCU2C_S0_41_COUT[224] budget 0.000000 ns (32,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_57$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.1  Source u.sum_CCU2C_S0_57$CCU2_COMB0.FCO
+Info:  0.0 10.1    Net u.sum_CCU2C_S0_57$CCU2_FCI_INT budget 0.000000 ns (32,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_57$CCU2_COMB1.FCI
+Info:  0.0 10.1  Source u.sum_CCU2C_S0_57$CCU2_COMB1.FCO
+Info:  0.0 10.1    Net u.sum_CCU2C_S0_41_COUT[226] budget 0.000000 ns (32,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_56$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.2  Source u.sum_CCU2C_S0_56$CCU2_COMB0.FCO
+Info:  0.0 10.2    Net u.sum_CCU2C_S0_56$CCU2_FCI_INT budget 0.000000 ns (32,32) -> (32,32)
+Info:                Sink u.sum_CCU2C_S0_56$CCU2_COMB1.FCI
+Info:  0.0 10.2  Source u.sum_CCU2C_S0_56$CCU2_COMB1.FCO
+Info:  0.0 10.2    Net u.sum_CCU2C_S0_41_COUT[228] budget 0.000000 ns (32,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_54$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.2  Source u.sum_CCU2C_S0_54$CCU2_COMB0.FCO
+Info:  0.0 10.2    Net u.sum_CCU2C_S0_54$CCU2_FCI_INT budget 0.000000 ns (33,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_54$CCU2_COMB1.FCI
+Info:  0.0 10.2  Source u.sum_CCU2C_S0_54$CCU2_COMB1.FCO
+Info:  0.0 10.2    Net u.sum_CCU2C_S0_41_COUT[230] budget 0.000000 ns (33,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_53$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.3  Source u.sum_CCU2C_S0_53$CCU2_COMB0.FCO
+Info:  0.0 10.3    Net u.sum_CCU2C_S0_53$CCU2_FCI_INT budget 0.000000 ns (33,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_53$CCU2_COMB1.FCI
+Info:  0.0 10.3  Source u.sum_CCU2C_S0_53$CCU2_COMB1.FCO
+Info:  0.0 10.3    Net u.sum_CCU2C_S0_41_COUT[232] budget 0.000000 ns (33,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_52$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.4  Source u.sum_CCU2C_S0_52$CCU2_COMB0.FCO
+Info:  0.0 10.4    Net u.sum_CCU2C_S0_52$CCU2_FCI_INT budget 0.000000 ns (33,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_52$CCU2_COMB1.FCI
+Info:  0.0 10.4  Source u.sum_CCU2C_S0_52$CCU2_COMB1.FCO
+Info:  0.0 10.4    Net u.sum_CCU2C_S0_41_COUT[234] budget 0.000000 ns (33,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_51$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.4  Source u.sum_CCU2C_S0_51$CCU2_COMB0.FCO
+Info:  0.0 10.4    Net u.sum_CCU2C_S0_51$CCU2_FCI_INT budget 0.000000 ns (33,32) -> (33,32)
+Info:                Sink u.sum_CCU2C_S0_51$CCU2_COMB1.FCI
+Info:  0.0 10.4  Source u.sum_CCU2C_S0_51$CCU2_COMB1.FCO
+Info:  0.0 10.4    Net u.sum_CCU2C_S0_41_COUT[236] budget 0.000000 ns (33,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_50$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.5  Source u.sum_CCU2C_S0_50$CCU2_COMB0.FCO
+Info:  0.0 10.5    Net u.sum_CCU2C_S0_50$CCU2_FCI_INT budget 0.000000 ns (34,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_50$CCU2_COMB1.FCI
+Info:  0.0 10.5  Source u.sum_CCU2C_S0_50$CCU2_COMB1.FCO
+Info:  0.0 10.5    Net u.sum_CCU2C_S0_41_COUT[238] budget 0.000000 ns (34,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_49$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.6  Source u.sum_CCU2C_S0_49$CCU2_COMB0.FCO
+Info:  0.0 10.6    Net u.sum_CCU2C_S0_49$CCU2_FCI_INT budget 0.000000 ns (34,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_49$CCU2_COMB1.FCI
+Info:  0.0 10.6  Source u.sum_CCU2C_S0_49$CCU2_COMB1.FCO
+Info:  0.0 10.6    Net u.sum_CCU2C_S0_41_COUT[240] budget 0.000000 ns (34,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_48$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.6  Source u.sum_CCU2C_S0_48$CCU2_COMB0.FCO
+Info:  0.0 10.6    Net u.sum_CCU2C_S0_48$CCU2_FCI_INT budget 0.000000 ns (34,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_48$CCU2_COMB1.FCI
+Info:  0.0 10.6  Source u.sum_CCU2C_S0_48$CCU2_COMB1.FCO
+Info:  0.0 10.6    Net u.sum_CCU2C_S0_41_COUT[242] budget 0.000000 ns (34,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_47$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.7  Source u.sum_CCU2C_S0_47$CCU2_COMB0.FCO
+Info:  0.0 10.7    Net u.sum_CCU2C_S0_47$CCU2_FCI_INT budget 0.000000 ns (34,32) -> (34,32)
+Info:                Sink u.sum_CCU2C_S0_47$CCU2_COMB1.FCI
+Info:  0.0 10.7  Source u.sum_CCU2C_S0_47$CCU2_COMB1.FCO
+Info:  0.0 10.7    Net u.sum_CCU2C_S0_41_COUT[244] budget 0.000000 ns (34,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_46$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.8  Source u.sum_CCU2C_S0_46$CCU2_COMB0.FCO
+Info:  0.0 10.8    Net u.sum_CCU2C_S0_46$CCU2_FCI_INT budget 0.000000 ns (35,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_46$CCU2_COMB1.FCI
+Info:  0.0 10.8  Source u.sum_CCU2C_S0_46$CCU2_COMB1.FCO
+Info:  0.0 10.8    Net u.sum_CCU2C_S0_41_COUT[246] budget 0.000000 ns (35,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_45$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.9  Source u.sum_CCU2C_S0_45$CCU2_COMB0.FCO
+Info:  0.0 10.9    Net u.sum_CCU2C_S0_45$CCU2_FCI_INT budget 0.000000 ns (35,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_45$CCU2_COMB1.FCI
+Info:  0.0 10.9  Source u.sum_CCU2C_S0_45$CCU2_COMB1.FCO
+Info:  0.0 10.9    Net u.sum_CCU2C_S0_41_COUT[248] budget 0.000000 ns (35,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_43$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.9  Source u.sum_CCU2C_S0_43$CCU2_COMB0.FCO
+Info:  0.0 10.9    Net u.sum_CCU2C_S0_43$CCU2_FCI_INT budget 0.000000 ns (35,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_43$CCU2_COMB1.FCI
+Info:  0.0 10.9  Source u.sum_CCU2C_S0_43$CCU2_COMB1.FCO
+Info:  0.0 10.9    Net u.sum_CCU2C_S0_41_COUT[250] budget 0.000000 ns (35,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_42$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 11.0  Source u.sum_CCU2C_S0_42$CCU2_COMB0.FCO
+Info:  0.0 11.0    Net u.sum_CCU2C_S0_42$CCU2_FCI_INT budget 0.000000 ns (35,32) -> (35,32)
+Info:                Sink u.sum_CCU2C_S0_42$CCU2_COMB1.FCI
+Info:  0.0 11.0  Source u.sum_CCU2C_S0_42$CCU2_COMB1.FCO
+Info:  0.0 11.0    Net u.sum_CCU2C_S0_41_COUT[252] budget 0.000000 ns (35,32) -> (36,32)
+Info:                Sink u.sum_CCU2C_S0_41$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:12.18-12.39
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.4 11.4  Source u.sum_CCU2C_S0_41$CCU2_COMB0.F
+Info:  1.2 12.6    Net u.sum[254] budget 1.168000 ns (36,32) -> (33,33)
+Info:                Sink u.sum_LUT4_A_13.M
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:3.13-3.56
+Info:                  rtl/field_add.v:9.18-9.21
+Info:  0.3 12.9  Source u.sum_LUT4_A_13.OFX
+Info:  1.0 13.9    Net u.sum_LUT4_C_3_Z[3] budget 0.584000 ns (33,33) -> (27,30)
+Info:                Sink u.sum_LUT4_C_3_Z_LUT4_A.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 14.1  Source u.sum_LUT4_C_3_Z_LUT4_A.F
+Info:  0.0 14.1    Net u.sum_LUT4_C_3_Z_LUT4_A_Z budget 0.583000 ns (27,30) -> (27,30)
+Info:                Sink u.sum_LUT4_C_3_Z_PFUMX_C0_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:141.30-141.32
+Info:  0.2 14.3  Source u.sum_LUT4_C_3_Z_PFUMX_C0_BLUT_LUT4_Z.OFX
+Info:  0.0 14.3    Net u.sum_LUT4_C_3_Z_PFUMX_C0_Z budget 0.000000 ns (27,30) -> (27,30)
+Info:                Sink u.sum_LUT4_C_3_Z_LUT4_A.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:141.38-141.40
+Info:  0.2 14.5  Source u.sum_LUT4_C_3_Z_LUT4_A.OFX
+Info:  0.9 15.5    Net u.sum_LUT4_B_Z_PFUMX_C0_Z[1] budget 0.778000 ns (27,30) -> (24,24)
+Info:                Sink y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 15.7  Source y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.F
+Info:  0.0 15.7    Net y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT budget 0.622000 ns (24,24) -> (24,24)
+Info:                Sink y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.46-157.48
+Info:  0.2 15.9  Source y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  0.0 15.9    Net y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1 budget 0.000000 ns (24,24) -> (24,24)
+Info:                Sink y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.62-157.64
+Info:  0.2 16.1  Source y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.0 16.1    Net y_PFUMX_Z_C0_L6MUX21_Z_D1 budget 0.000000 ns (24,24) -> (24,24)
+Info:                Sink y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.70-157.72
+Info:  0.2 16.3  Source y_PFUMX_Z_C0_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  2.1 18.4    Net y_PFUMX_Z_C0[3] budget 0.747000 ns (24,24) -> (4,21)
+Info:                Sink load_L6MUX21_SD_243_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 18.7  Source load_L6MUX21_SD_243_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.F
+Info:  0.0 18.7    Net load_L6MUX21_SD_243_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT budget 0.746000 ns (4,21) -> (4,21)
+Info:                Sink load_L6MUX21_SD_243_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.46-157.48
+Info:  0.2 18.8  Source load_L6MUX21_SD_243_D1_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  0.0 18.8    Net load_L6MUX21_SD_243_D1_L6MUX21_Z_D1 budget 0.000000 ns (4,21) -> (4,21)
+Info:                Sink load_L6MUX21_SD_243_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.62-157.64
+Info:  0.2 19.1  Source load_L6MUX21_SD_243_D1_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.0 19.1    Net load_L6MUX21_SD_243_D1 budget 0.000000 ns (4,21) -> (4,21)
+Info:                Sink load_L6MUX21_SD_243_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.70-157.72
+Info:  0.2 19.3  Source load_L6MUX21_SD_243_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.7 20.0    Net out_TRELLIS_FF_Q_9_DI[10] budget 1.742000 ns (4,21) -> (4,20)
+Info:                Sink out_TRELLIS_FF_Q_244.M
+Info:  0.0 20.0  Setup out_TRELLIS_FF_Q_244.M
+Info: 13.0 ns logic, 6.9 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk$TRELLIS_IO_IN':
+Info: curr total
+Info:  0.0  0.0  Source load$tr_io.O
+Info:  7.3  7.3    Net load$TRELLIS_IO_IN budget 9.872000 ns (126,26) -> (5,23)
+Info:                Sink load_L6MUX21_SD_228_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.3  7.6  Source load_L6MUX21_SD_228_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.7  8.2    Net out_TRELLIS_FF_Q_9_DI[25] budget 1.742000 ns (5,23) -> (5,21)
+Info:                Sink out_TRELLIS_FF_Q_229.M
+Info:  0.0  8.2  Setup out_TRELLIS_FF_Q_229.M
+Info: 0.3 ns logic, 8.0 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk$TRELLIS_IO_IN' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source so_TRELLIS_FF_Q.Q
+Info:  1.6  2.2    Net so$TRELLIS_IO_OUT budget 19.475000 ns (17,20) -> (0,20)
+Info:                Sink so$tr_io.I
+Info:                Defined in:
+Info:                  synth/out/field_add_top.v:1.72-1.74
+Info: 0.5 ns logic, 1.6 ns routing
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 50.09 MHz (PASS at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 8.23 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 2.15 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 7 endpoint(s)
+Info:          + represents [1,7) endpoint(s)
+Info: [    35,    989) |****************+
+Info: [   989,   1943) |***************+
+Info: [  1943,   2897) | 
+Info: [  2897,   3851) | 
+Info: [  3851,   4805) | 
+Info: [  4805,   5759) | 
+Info: [  5759,   6713) | 
+Info: [  6713,   7667) | 
+Info: [  7667,   8621) | 
+Info: [  8621,   9575) | 
+Info: [  9575,  10529) | 
+Info: [ 10529,  11483) | 
+Info: [ 11483,  12437) |*+
+Info: [ 12437,  13391) |**********+
+Info: [ 13391,  14345) |******************+
+Info: [ 14345,  15299) |*+
+Info: [ 15299,  16253) | 
+Info: [ 16253,  17207) | 
+Info: [ 17207,  18161) |****+
+Info: [ 18161,  19115) |************************************************************ 
+
+Info: Program finished normally.

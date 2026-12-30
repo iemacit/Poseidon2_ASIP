@@ -1,0 +1,1488 @@
+
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:      1748/83640     2%
+Info:         logic LUTs:   1240/83640     1%
+Info:         carry LUTs:    508/83640     0%
+Info:           RAM LUTs:      0/10455     0%
+Info:          RAMW LUTs:      0/20910     0%
+
+Info:      Total DFFs:       763/83640     0%
+
+Info: Packing IOs..
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     1 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info: Promoting globals...
+Info:     promoting clock net clk$TRELLIS_IO_IN to global network
+Info: Checksum: 0x82fc4954
+
+Info: Annotating ports with timing budgets for target frequency 50.00 MHz
+Info: Checksum: 0x1337518b
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:     4/  365     1%
+Info: 	                DCCA:     1/   56     1%
+Info: 	              DP16KD:     0/  208     0%
+Info: 	          MULT18X18D:     0/  156     0%
+Info: 	              ALU54B:     0/   78     0%
+Info: 	             EHXPLLL:     0/    4     0%
+Info: 	             EXTREFB:     0/    2     0%
+Info: 	                DCUA:     0/    2     0%
+Info: 	           PCSCLKDIV:     0/    2     0%
+Info: 	             IOLOGIC:     0/  224     0%
+Info: 	            SIOLOGIC:     0/  141     0%
+Info: 	                 GSR:     0/    1     0%
+Info: 	               JTAGG:     0/    1     0%
+Info: 	                OSCG:     0/    1     0%
+Info: 	               SEDGA:     0/    1     0%
+Info: 	                 DTR:     0/    1     0%
+Info: 	             USRMCLK:     0/    1     0%
+Info: 	             CLKDIVF:     0/    4     0%
+Info: 	           ECLKSYNCB:     0/   10     0%
+Info: 	             DLLDELD:     0/    8     0%
+Info: 	              DDRDLL:     0/    4     0%
+Info: 	             DQSBUFM:     0/   14     0%
+Info: 	     TRELLIS_ECLKBUF:     0/    8     0%
+Info: 	        ECLKBRIDGECS:     0/    2     0%
+Info: 	                DCSC:     0/    2     0%
+Info: 	          TRELLIS_FF:   763/83640     0%
+Info: 	        TRELLIS_COMB:  1758/83640     2%
+Info: 	        TRELLIS_RAMW:     0/10455     0%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 1669 cells, random placement wirelen = 184468.
+Info:     at initial placer iter 0, wirelen = 5025
+Info:     at initial placer iter 1, wirelen = 4216
+Info:     at initial placer iter 2, wirelen = 4177
+Info:     at initial placer iter 3, wirelen = 4175
+Info: Running main analytical placer, max placement attempts per cell = 797584.
+Info:     at iteration #1, type ALL: wirelen solved = 4154, spread = 12173, legal = 12629; time = 0.05s
+Info:     at iteration #2, type ALL: wirelen solved = 1875, spread = 13983, legal = 14146; time = 0.05s
+Info:     at iteration #3, type ALL: wirelen solved = 1976, spread = 14819, legal = 14849; time = 0.04s
+Info:     at iteration #4, type ALL: wirelen solved = 2308, spread = 16389, legal = 16444; time = 0.05s
+Info:     at iteration #5, type ALL: wirelen solved = 2633, spread = 16673, legal = 17095; time = 0.04s
+Info:     at iteration #6, type ALL: wirelen solved = 2704, spread = 14462, legal = 14725; time = 0.04s
+Info: HeAP Placer Time: 0.53s
+Info:   of which solving equations: 0.34s
+Info:   of which spreading cells: 0.04s
+Info:   of which strict legalisation: 0.01s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 709, wirelen = 12629
+Info:   at iteration #5: temp = 0.000000, timing cost = 630, wirelen = 8677
+Info:   at iteration #10: temp = 0.000000, timing cost = 601, wirelen = 7904
+Info:   at iteration #15: temp = 0.000000, timing cost = 560, wirelen = 7569
+Info:   at iteration #20: temp = 0.000000, timing cost = 569, wirelen = 7337
+Info:   at iteration #25: temp = 0.000000, timing cost = 551, wirelen = 7199
+Info:   at iteration #29: temp = 0.000000, timing cost = 542, wirelen = 7133 
+Info: SA placement time 3.31s
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 50.19 MHz (PASS at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 17.42 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 3.64 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 8 endpoint(s)
+Info:          + represents [1,8) endpoint(s)
+Info: [    75,   1030) |******+
+Info: [  1030,   1985) |***************+
+Info: [  1985,   2940) |*******+
+Info: [  2940,   3895) |******+
+Info: [  3895,   4850) |********+
+Info: [  4850,   5805) |******+
+Info: [  5805,   6760) |******+
+Info: [  6760,   7715) |***+
+Info: [  7715,   8670) |+
+Info: [  8670,   9625) | 
+Info: [  9625,  10580) | 
+Info: [ 10580,  11535) | 
+Info: [ 11535,  12490) | 
+Info: [ 12490,  13445) | 
+Info: [ 13445,  14400) | 
+Info: [ 14400,  15355) |+
+Info: [ 15355,  16310) | 
+Info: [ 16310,  17265) |+
+Info: [ 17265,  18220) | 
+Info: [ 18220,  19175) |************************************************************ 
+Info: Checksum: 0x2b18506a
+Info: Routing globals...
+Info:     routing clock net $glbnet$clk$TRELLIS_IO_IN using global 0
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 5627 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      330        669 |  330   669 |      5034|       0.14       0.14|
+Info:       2000 |      692       1307 |  362   638 |      4470|       0.15       0.28|
+Info:       3000 |     1171       1828 |  479   521 |      4094|       0.21       0.49|
+Info:       4000 |     1622       2243 |  451   415 |      3713|       0.18       0.67|
+Info:       5000 |     2108       2645 |  486   402 |      3306|       0.19       0.87|
+Info:       6000 |     2603       3046 |  495   401 |      2932|       0.19       1.05|
+Info:       7000 |     3187       3432 |  584   386 |      2713|       0.23       1.29|
+Info:       8000 |     3823       3791 |  636   359 |      2508|       0.25       1.54|
+Info:       9000 |     4344       4136 |  521   345 |      2144|       0.20       1.74|
+Info:      10000 |     4924       4541 |  580   405 |      1941|       0.16       1.90|
+Info:      11000 |     5479       4981 |  555   440 |      1640|       0.18       2.08|
+Info:      12000 |     6054       5406 |  575   425 |      1394|       0.19       2.28|
+Info:      13000 |     6415       6045 |  361   639 |       842|       0.18       2.46|
+Info:      14000 |     6973       6487 |  558   442 |       552|       0.36       2.82|
+Info:      15000 |     7276       7154 |  303   667 |        14|       0.32       3.14|
+Info:      15028 |     7284       7175 |    8    21 |         0|       0.01       3.15|
+Info: Routing complete.
+Info: Router1 time 3.15s
+Info: Checksum: 0xbe9faa92
+
+Info: Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source sr_TRELLIS_FF_Q_507.Q
+Info:  1.0  1.5    Net sr[0] budget 0.000000 ns (2,29) -> (3,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0$CCU2_COMB0.A
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:9.18-9.23
+Info:  0.4  1.9  Source u.result_LUT4_Z_C_CCU2C_S0$CCU2_COMB0.FCO
+Info:  0.0  1.9    Net u.result_LUT4_Z_C_CCU2C_S0$CCU2_FCI_INT budget 0.000000 ns (3,29) -> (3,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0$CCU2_COMB1.FCI
+Info:  0.0  1.9  Source u.result_LUT4_Z_C_CCU2C_S0$CCU2_COMB1.FCO
+Info:  0.0  1.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[2] budget 0.000000 ns (3,29) -> (3,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_38$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_38$CCU2_COMB0.FCO
+Info:  0.0  2.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_38$CCU2_FCI_INT budget 0.000000 ns (3,29) -> (3,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_38$CCU2_COMB1.FCI
+Info:  0.0  2.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_38$CCU2_COMB1.FCO
+Info:  0.0  2.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[4] budget 0.000000 ns (3,29) -> (3,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_27$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_27$CCU2_COMB0.FCO
+Info:  0.0  2.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_27$CCU2_FCI_INT budget 0.000000 ns (3,29) -> (3,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_27$CCU2_COMB1.FCI
+Info:  0.0  2.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_27$CCU2_COMB1.FCO
+Info:  0.0  2.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[6] budget 0.000000 ns (3,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_16$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_16$CCU2_COMB0.FCO
+Info:  0.0  2.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_16$CCU2_FCI_INT budget 0.000000 ns (4,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_16$CCU2_COMB1.FCI
+Info:  0.0  2.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_16$CCU2_COMB1.FCO
+Info:  0.0  2.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[8] budget 0.000000 ns (4,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_5$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_5$CCU2_COMB0.FCO
+Info:  0.0  2.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_5$CCU2_FCI_INT budget 0.000000 ns (4,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_5$CCU2_COMB1.FCI
+Info:  0.0  2.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_5$CCU2_COMB1.FCO
+Info:  0.0  2.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[10] budget 0.000000 ns (4,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_119$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_119$CCU2_COMB0.FCO
+Info:  0.0  2.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_119$CCU2_FCI_INT budget 0.000000 ns (4,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_119$CCU2_COMB1.FCI
+Info:  0.0  2.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_119$CCU2_COMB1.FCO
+Info:  0.0  2.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[12] budget 0.000000 ns (4,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_108$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_108$CCU2_COMB0.FCO
+Info:  0.0  2.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_108$CCU2_FCI_INT budget 0.000000 ns (4,29) -> (4,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_108$CCU2_COMB1.FCI
+Info:  0.0  2.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_108$CCU2_COMB1.FCO
+Info:  0.0  2.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[14] budget 0.000000 ns (4,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_97$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_97$CCU2_COMB0.FCO
+Info:  0.0  2.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_97$CCU2_FCI_INT budget 0.000000 ns (5,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_97$CCU2_COMB1.FCI
+Info:  0.0  2.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_97$CCU2_COMB1.FCO
+Info:  0.0  2.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[16] budget 0.000000 ns (5,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_86$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_86$CCU2_COMB0.FCO
+Info:  0.0  2.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_86$CCU2_FCI_INT budget 0.000000 ns (5,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_86$CCU2_COMB1.FCI
+Info:  0.0  2.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_86$CCU2_COMB1.FCO
+Info:  0.0  2.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[18] budget 0.000000 ns (5,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_75$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_75$CCU2_COMB0.FCO
+Info:  0.0  2.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_75$CCU2_FCI_INT budget 0.000000 ns (5,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_75$CCU2_COMB1.FCI
+Info:  0.0  2.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_75$CCU2_COMB1.FCO
+Info:  0.0  2.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[20] budget 0.000000 ns (5,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_64$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_64$CCU2_COMB0.FCO
+Info:  0.0  2.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_64$CCU2_FCI_INT budget 0.000000 ns (5,29) -> (5,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_64$CCU2_COMB1.FCI
+Info:  0.0  2.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_64$CCU2_COMB1.FCO
+Info:  0.0  2.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[22] budget 0.000000 ns (5,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_53$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_53$CCU2_COMB0.FCO
+Info:  0.0  2.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_53$CCU2_FCI_INT budget 0.000000 ns (6,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_53$CCU2_COMB1.FCI
+Info:  0.0  2.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_53$CCU2_COMB1.FCO
+Info:  0.0  2.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[24] budget 0.000000 ns (6,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_42$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_42$CCU2_COMB0.FCO
+Info:  0.0  2.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_42$CCU2_FCI_INT budget 0.000000 ns (6,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_42$CCU2_COMB1.FCI
+Info:  0.0  2.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_42$CCU2_COMB1.FCO
+Info:  0.0  2.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[26] budget 0.000000 ns (6,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_40$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_40$CCU2_COMB0.FCO
+Info:  0.0  2.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_40$CCU2_FCI_INT budget 0.000000 ns (6,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_40$CCU2_COMB1.FCI
+Info:  0.0  2.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_40$CCU2_COMB1.FCO
+Info:  0.0  2.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[28] budget 0.000000 ns (6,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_39$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  2.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_39$CCU2_COMB0.FCO
+Info:  0.0  2.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_39$CCU2_FCI_INT budget 0.000000 ns (6,29) -> (6,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_39$CCU2_COMB1.FCI
+Info:  0.0  2.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_39$CCU2_COMB1.FCO
+Info:  0.0  2.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[30] budget 0.000000 ns (6,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_37$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_37$CCU2_COMB0.FCO
+Info:  0.0  3.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_37$CCU2_FCI_INT budget 0.000000 ns (7,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_37$CCU2_COMB1.FCI
+Info:  0.0  3.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_37$CCU2_COMB1.FCO
+Info:  0.0  3.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[32] budget 0.000000 ns (7,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_36$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_36$CCU2_COMB0.FCO
+Info:  0.0  3.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_36$CCU2_FCI_INT budget 0.000000 ns (7,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_36$CCU2_COMB1.FCI
+Info:  0.0  3.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_36$CCU2_COMB1.FCO
+Info:  0.0  3.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[34] budget 0.000000 ns (7,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_35$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_35$CCU2_COMB0.FCO
+Info:  0.0  3.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_35$CCU2_FCI_INT budget 0.000000 ns (7,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_35$CCU2_COMB1.FCI
+Info:  0.0  3.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_35$CCU2_COMB1.FCO
+Info:  0.0  3.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[36] budget 0.000000 ns (7,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_34$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_34$CCU2_COMB0.FCO
+Info:  0.0  3.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_34$CCU2_FCI_INT budget 0.000000 ns (7,29) -> (7,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_34$CCU2_COMB1.FCI
+Info:  0.0  3.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_34$CCU2_COMB1.FCO
+Info:  0.0  3.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[38] budget 0.000000 ns (7,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_33$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_33$CCU2_COMB0.FCO
+Info:  0.0  3.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_33$CCU2_FCI_INT budget 0.000000 ns (8,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_33$CCU2_COMB1.FCI
+Info:  0.0  3.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_33$CCU2_COMB1.FCO
+Info:  0.0  3.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[40] budget 0.000000 ns (8,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_32$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_32$CCU2_COMB0.FCO
+Info:  0.0  3.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_32$CCU2_FCI_INT budget 0.000000 ns (8,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_32$CCU2_COMB1.FCI
+Info:  0.0  3.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_32$CCU2_COMB1.FCO
+Info:  0.0  3.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[42] budget 0.000000 ns (8,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_31$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_31$CCU2_COMB0.FCO
+Info:  0.0  3.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_31$CCU2_FCI_INT budget 0.000000 ns (8,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_31$CCU2_COMB1.FCI
+Info:  0.0  3.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_31$CCU2_COMB1.FCO
+Info:  0.0  3.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[44] budget 0.000000 ns (8,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_30$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_30$CCU2_COMB0.FCO
+Info:  0.0  3.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_30$CCU2_FCI_INT budget 0.000000 ns (8,29) -> (8,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_30$CCU2_COMB1.FCI
+Info:  0.0  3.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_30$CCU2_COMB1.FCO
+Info:  0.0  3.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[46] budget 0.000000 ns (8,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_29$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_29$CCU2_COMB0.FCO
+Info:  0.0  3.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_29$CCU2_FCI_INT budget 0.000000 ns (9,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_29$CCU2_COMB1.FCI
+Info:  0.0  3.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_29$CCU2_COMB1.FCO
+Info:  0.0  3.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[48] budget 0.000000 ns (9,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_28$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_28$CCU2_COMB0.FCO
+Info:  0.0  3.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_28$CCU2_FCI_INT budget 0.000000 ns (9,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_28$CCU2_COMB1.FCI
+Info:  0.0  3.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_28$CCU2_COMB1.FCO
+Info:  0.0  3.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[50] budget 0.000000 ns (9,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_26$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_26$CCU2_COMB0.FCO
+Info:  0.0  3.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_26$CCU2_FCI_INT budget 0.000000 ns (9,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_26$CCU2_COMB1.FCI
+Info:  0.0  3.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_26$CCU2_COMB1.FCO
+Info:  0.0  3.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[52] budget 0.000000 ns (9,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_25$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_25$CCU2_COMB0.FCO
+Info:  0.0  3.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_25$CCU2_FCI_INT budget 0.000000 ns (9,29) -> (9,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_25$CCU2_COMB1.FCI
+Info:  0.0  3.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_25$CCU2_COMB1.FCO
+Info:  0.0  3.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[54] budget 0.000000 ns (9,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_24$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_24$CCU2_COMB0.FCO
+Info:  0.0  3.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_24$CCU2_FCI_INT budget 0.000000 ns (10,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_24$CCU2_COMB1.FCI
+Info:  0.0  3.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_24$CCU2_COMB1.FCO
+Info:  0.0  3.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[56] budget 0.000000 ns (10,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_23$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  3.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_23$CCU2_COMB0.FCO
+Info:  0.0  3.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_23$CCU2_FCI_INT budget 0.000000 ns (10,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_23$CCU2_COMB1.FCI
+Info:  0.0  3.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_23$CCU2_COMB1.FCO
+Info:  0.0  3.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[58] budget 0.000000 ns (10,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_22$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_22$CCU2_COMB0.FCO
+Info:  0.0  4.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_22$CCU2_FCI_INT budget 0.000000 ns (10,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_22$CCU2_COMB1.FCI
+Info:  0.0  4.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_22$CCU2_COMB1.FCO
+Info:  0.0  4.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[60] budget 0.000000 ns (10,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_21$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_21$CCU2_COMB0.FCO
+Info:  0.0  4.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_21$CCU2_FCI_INT budget 0.000000 ns (10,29) -> (10,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_21$CCU2_COMB1.FCI
+Info:  0.0  4.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_21$CCU2_COMB1.FCO
+Info:  0.0  4.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[62] budget 0.000000 ns (10,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_20$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_20$CCU2_COMB0.FCO
+Info:  0.0  4.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_20$CCU2_FCI_INT budget 0.000000 ns (11,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_20$CCU2_COMB1.FCI
+Info:  0.0  4.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_20$CCU2_COMB1.FCO
+Info:  0.0  4.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[64] budget 0.000000 ns (11,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_19$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_19$CCU2_COMB0.FCO
+Info:  0.0  4.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_19$CCU2_FCI_INT budget 0.000000 ns (11,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_19$CCU2_COMB1.FCI
+Info:  0.0  4.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_19$CCU2_COMB1.FCO
+Info:  0.0  4.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[66] budget 0.000000 ns (11,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_18$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_18$CCU2_COMB0.FCO
+Info:  0.0  4.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_18$CCU2_FCI_INT budget 0.000000 ns (11,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_18$CCU2_COMB1.FCI
+Info:  0.0  4.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_18$CCU2_COMB1.FCO
+Info:  0.0  4.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[68] budget 0.000000 ns (11,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_17$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_17$CCU2_COMB0.FCO
+Info:  0.0  4.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_17$CCU2_FCI_INT budget 0.000000 ns (11,29) -> (11,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_17$CCU2_COMB1.FCI
+Info:  0.0  4.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_17$CCU2_COMB1.FCO
+Info:  0.0  4.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[70] budget 0.000000 ns (11,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_15$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_15$CCU2_COMB0.FCO
+Info:  0.0  4.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_15$CCU2_FCI_INT budget 0.000000 ns (12,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_15$CCU2_COMB1.FCI
+Info:  0.0  4.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_15$CCU2_COMB1.FCO
+Info:  0.0  4.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[72] budget 0.000000 ns (12,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_14$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_14$CCU2_COMB0.FCO
+Info:  0.0  4.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_14$CCU2_FCI_INT budget 0.000000 ns (12,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_14$CCU2_COMB1.FCI
+Info:  0.0  4.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_14$CCU2_COMB1.FCO
+Info:  0.0  4.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[74] budget 0.000000 ns (12,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_13$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_13$CCU2_COMB0.FCO
+Info:  0.0  4.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_13$CCU2_FCI_INT budget 0.000000 ns (12,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_13$CCU2_COMB1.FCI
+Info:  0.0  4.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_13$CCU2_COMB1.FCO
+Info:  0.0  4.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[76] budget 0.000000 ns (12,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_12$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_12$CCU2_COMB0.FCO
+Info:  0.0  4.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_12$CCU2_FCI_INT budget 0.000000 ns (12,29) -> (12,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_12$CCU2_COMB1.FCI
+Info:  0.0  4.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_12$CCU2_COMB1.FCO
+Info:  0.0  4.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[78] budget 0.000000 ns (12,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_11$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_11$CCU2_COMB0.FCO
+Info:  0.0  4.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_11$CCU2_FCI_INT budget 0.000000 ns (13,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_11$CCU2_COMB1.FCI
+Info:  0.0  4.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_11$CCU2_COMB1.FCO
+Info:  0.0  4.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[80] budget 0.000000 ns (13,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_10$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_10$CCU2_COMB0.FCO
+Info:  0.0  4.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_10$CCU2_FCI_INT budget 0.000000 ns (13,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_10$CCU2_COMB1.FCI
+Info:  0.0  4.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_10$CCU2_COMB1.FCO
+Info:  0.0  4.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[82] budget 0.000000 ns (13,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_9$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_9$CCU2_COMB0.FCO
+Info:  0.0  4.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_9$CCU2_FCI_INT budget 0.000000 ns (13,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_9$CCU2_COMB1.FCI
+Info:  0.0  4.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_9$CCU2_COMB1.FCO
+Info:  0.0  4.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[84] budget 0.000000 ns (13,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_8$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  4.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_8$CCU2_COMB0.FCO
+Info:  0.0  4.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_8$CCU2_FCI_INT budget 0.000000 ns (13,29) -> (13,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_8$CCU2_COMB1.FCI
+Info:  0.0  4.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_8$CCU2_COMB1.FCO
+Info:  0.0  4.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[86] budget 0.000000 ns (13,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_7$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_7$CCU2_COMB0.FCO
+Info:  0.0  5.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_7$CCU2_FCI_INT budget 0.000000 ns (14,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_7$CCU2_COMB1.FCI
+Info:  0.0  5.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_7$CCU2_COMB1.FCO
+Info:  0.0  5.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[88] budget 0.000000 ns (14,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_6$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_6$CCU2_COMB0.FCO
+Info:  0.0  5.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_6$CCU2_FCI_INT budget 0.000000 ns (14,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_6$CCU2_COMB1.FCI
+Info:  0.0  5.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_6$CCU2_COMB1.FCO
+Info:  0.0  5.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[90] budget 0.000000 ns (14,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_4$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_4$CCU2_COMB0.FCO
+Info:  0.0  5.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_4$CCU2_FCI_INT budget 0.000000 ns (14,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_4$CCU2_COMB1.FCI
+Info:  0.0  5.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_4$CCU2_COMB1.FCO
+Info:  0.0  5.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[92] budget 0.000000 ns (14,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_3$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_3$CCU2_COMB0.FCO
+Info:  0.0  5.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_3$CCU2_FCI_INT budget 0.000000 ns (14,29) -> (14,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_3$CCU2_COMB1.FCI
+Info:  0.0  5.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_3$CCU2_COMB1.FCO
+Info:  0.0  5.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[94] budget 0.000000 ns (14,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_2$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_2$CCU2_COMB0.FCO
+Info:  0.0  5.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_2$CCU2_FCI_INT budget 0.000000 ns (15,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_2$CCU2_COMB1.FCI
+Info:  0.0  5.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_2$CCU2_COMB1.FCO
+Info:  0.0  5.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[96] budget 0.000000 ns (15,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_1$CCU2_COMB0.FCO
+Info:  0.0  5.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_1$CCU2_FCI_INT budget 0.000000 ns (15,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_1$CCU2_COMB1.FCI
+Info:  0.0  5.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_1$CCU2_COMB1.FCO
+Info:  0.0  5.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[98] budget 0.000000 ns (15,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT$CCU2_COMB0.FCO
+Info:  0.0  5.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT$CCU2_FCI_INT budget 0.000000 ns (15,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT$CCU2_COMB1.FCI
+Info:  0.0  5.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT$CCU2_COMB1.FCO
+Info:  0.0  5.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[100] budget 0.000000 ns (15,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_124$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_124$CCU2_COMB0.FCO
+Info:  0.0  5.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_124$CCU2_FCI_INT budget 0.000000 ns (15,29) -> (15,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_124$CCU2_COMB1.FCI
+Info:  0.0  5.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_124$CCU2_COMB1.FCO
+Info:  0.0  5.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[102] budget 0.000000 ns (15,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_123$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_123$CCU2_COMB0.FCO
+Info:  0.0  5.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_123$CCU2_FCI_INT budget 0.000000 ns (16,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_123$CCU2_COMB1.FCI
+Info:  0.0  5.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_123$CCU2_COMB1.FCO
+Info:  0.0  5.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[104] budget 0.000000 ns (16,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_122$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_122$CCU2_COMB0.FCO
+Info:  0.0  5.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_122$CCU2_FCI_INT budget 0.000000 ns (16,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_122$CCU2_COMB1.FCI
+Info:  0.0  5.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_122$CCU2_COMB1.FCO
+Info:  0.0  5.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[106] budget 0.000000 ns (16,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_121$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_121$CCU2_COMB0.FCO
+Info:  0.0  5.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_121$CCU2_FCI_INT budget 0.000000 ns (16,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_121$CCU2_COMB1.FCI
+Info:  0.0  5.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_121$CCU2_COMB1.FCO
+Info:  0.0  5.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[108] budget 0.000000 ns (16,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_120$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_120$CCU2_COMB0.FCO
+Info:  0.0  5.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_120$CCU2_FCI_INT budget 0.000000 ns (16,29) -> (16,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_120$CCU2_COMB1.FCI
+Info:  0.0  5.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_120$CCU2_COMB1.FCO
+Info:  0.0  5.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[110] budget 0.000000 ns (16,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_118$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_118$CCU2_COMB0.FCO
+Info:  0.0  5.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_118$CCU2_FCI_INT budget 0.000000 ns (17,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_118$CCU2_COMB1.FCI
+Info:  0.0  5.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_118$CCU2_COMB1.FCO
+Info:  0.0  5.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[112] budget 0.000000 ns (17,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_117$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_117$CCU2_COMB0.FCO
+Info:  0.0  5.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_117$CCU2_FCI_INT budget 0.000000 ns (17,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_117$CCU2_COMB1.FCI
+Info:  0.0  5.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_117$CCU2_COMB1.FCO
+Info:  0.0  5.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[114] budget 0.000000 ns (17,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_116$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_116$CCU2_COMB0.FCO
+Info:  0.0  6.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_116$CCU2_FCI_INT budget 0.000000 ns (17,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_116$CCU2_COMB1.FCI
+Info:  0.0  6.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_116$CCU2_COMB1.FCO
+Info:  0.0  6.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[116] budget 0.000000 ns (17,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_115$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_115$CCU2_COMB0.FCO
+Info:  0.0  6.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_115$CCU2_FCI_INT budget 0.000000 ns (17,29) -> (17,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_115$CCU2_COMB1.FCI
+Info:  0.0  6.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_115$CCU2_COMB1.FCO
+Info:  0.0  6.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[118] budget 0.000000 ns (17,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_114$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_114$CCU2_COMB0.FCO
+Info:  0.0  6.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_114$CCU2_FCI_INT budget 0.000000 ns (18,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_114$CCU2_COMB1.FCI
+Info:  0.0  6.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_114$CCU2_COMB1.FCO
+Info:  0.0  6.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[120] budget 0.000000 ns (18,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_113$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_113$CCU2_COMB0.FCO
+Info:  0.0  6.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_113$CCU2_FCI_INT budget 0.000000 ns (18,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_113$CCU2_COMB1.FCI
+Info:  0.0  6.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_113$CCU2_COMB1.FCO
+Info:  0.0  6.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[122] budget 0.000000 ns (18,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_112$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_112$CCU2_COMB0.FCO
+Info:  0.0  6.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_112$CCU2_FCI_INT budget 0.000000 ns (18,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_112$CCU2_COMB1.FCI
+Info:  0.0  6.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_112$CCU2_COMB1.FCO
+Info:  0.0  6.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[124] budget 0.000000 ns (18,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_111$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_111$CCU2_COMB0.FCO
+Info:  0.0  6.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_111$CCU2_FCI_INT budget 0.000000 ns (18,29) -> (18,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_111$CCU2_COMB1.FCI
+Info:  0.0  6.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_111$CCU2_COMB1.FCO
+Info:  0.0  6.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[126] budget 0.000000 ns (18,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_110$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_110$CCU2_COMB0.FCO
+Info:  0.0  6.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_110$CCU2_FCI_INT budget 0.000000 ns (19,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_110$CCU2_COMB1.FCI
+Info:  0.0  6.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_110$CCU2_COMB1.FCO
+Info:  0.0  6.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[128] budget 0.000000 ns (19,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_109$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_109$CCU2_COMB0.FCO
+Info:  0.0  6.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_109$CCU2_FCI_INT budget 0.000000 ns (19,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_109$CCU2_COMB1.FCI
+Info:  0.0  6.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_109$CCU2_COMB1.FCO
+Info:  0.0  6.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[130] budget 0.000000 ns (19,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_107$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_107$CCU2_COMB0.FCO
+Info:  0.0  6.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_107$CCU2_FCI_INT budget 0.000000 ns (19,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_107$CCU2_COMB1.FCI
+Info:  0.0  6.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_107$CCU2_COMB1.FCO
+Info:  0.0  6.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[132] budget 0.000000 ns (19,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_106$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_106$CCU2_COMB0.FCO
+Info:  0.0  6.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_106$CCU2_FCI_INT budget 0.000000 ns (19,29) -> (19,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_106$CCU2_COMB1.FCI
+Info:  0.0  6.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_106$CCU2_COMB1.FCO
+Info:  0.0  6.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[134] budget 0.000000 ns (19,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_105$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_105$CCU2_COMB0.FCO
+Info:  0.0  6.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_105$CCU2_FCI_INT budget 0.000000 ns (20,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_105$CCU2_COMB1.FCI
+Info:  0.0  6.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_105$CCU2_COMB1.FCO
+Info:  0.0  6.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[136] budget 0.000000 ns (20,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_104$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_104$CCU2_COMB0.FCO
+Info:  0.0  6.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_104$CCU2_FCI_INT budget 0.000000 ns (20,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_104$CCU2_COMB1.FCI
+Info:  0.0  6.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_104$CCU2_COMB1.FCO
+Info:  0.0  6.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[138] budget 0.000000 ns (20,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_103$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_103$CCU2_COMB0.FCO
+Info:  0.0  6.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_103$CCU2_FCI_INT budget 0.000000 ns (20,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_103$CCU2_COMB1.FCI
+Info:  0.0  6.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_103$CCU2_COMB1.FCO
+Info:  0.0  6.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[140] budget 0.000000 ns (20,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_102$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  6.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_102$CCU2_COMB0.FCO
+Info:  0.0  6.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_102$CCU2_FCI_INT budget 0.000000 ns (20,29) -> (20,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_102$CCU2_COMB1.FCI
+Info:  0.0  6.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_102$CCU2_COMB1.FCO
+Info:  0.0  6.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[142] budget 0.000000 ns (20,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_101$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_101$CCU2_COMB0.FCO
+Info:  0.0  7.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_101$CCU2_FCI_INT budget 0.000000 ns (21,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_101$CCU2_COMB1.FCI
+Info:  0.0  7.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_101$CCU2_COMB1.FCO
+Info:  0.0  7.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[144] budget 0.000000 ns (21,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_100$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_100$CCU2_COMB0.FCO
+Info:  0.0  7.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_100$CCU2_FCI_INT budget 0.000000 ns (21,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_100$CCU2_COMB1.FCI
+Info:  0.0  7.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_100$CCU2_COMB1.FCO
+Info:  0.0  7.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[146] budget 0.000000 ns (21,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_99$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_99$CCU2_COMB0.FCO
+Info:  0.0  7.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_99$CCU2_FCI_INT budget 0.000000 ns (21,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_99$CCU2_COMB1.FCI
+Info:  0.0  7.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_99$CCU2_COMB1.FCO
+Info:  0.0  7.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[148] budget 0.000000 ns (21,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_98$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_98$CCU2_COMB0.FCO
+Info:  0.0  7.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_98$CCU2_FCI_INT budget 0.000000 ns (21,29) -> (21,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_98$CCU2_COMB1.FCI
+Info:  0.0  7.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_98$CCU2_COMB1.FCO
+Info:  0.0  7.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[150] budget 0.000000 ns (21,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_96$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_96$CCU2_COMB0.FCO
+Info:  0.0  7.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_96$CCU2_FCI_INT budget 0.000000 ns (22,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_96$CCU2_COMB1.FCI
+Info:  0.0  7.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_96$CCU2_COMB1.FCO
+Info:  0.0  7.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[152] budget 0.000000 ns (22,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_95$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_95$CCU2_COMB0.FCO
+Info:  0.0  7.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_95$CCU2_FCI_INT budget 0.000000 ns (22,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_95$CCU2_COMB1.FCI
+Info:  0.0  7.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_95$CCU2_COMB1.FCO
+Info:  0.0  7.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[154] budget 0.000000 ns (22,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_94$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_94$CCU2_COMB0.FCO
+Info:  0.0  7.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_94$CCU2_FCI_INT budget 0.000000 ns (22,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_94$CCU2_COMB1.FCI
+Info:  0.0  7.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_94$CCU2_COMB1.FCO
+Info:  0.0  7.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[156] budget 0.000000 ns (22,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_93$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_93$CCU2_COMB0.FCO
+Info:  0.0  7.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_93$CCU2_FCI_INT budget 0.000000 ns (22,29) -> (22,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_93$CCU2_COMB1.FCI
+Info:  0.0  7.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_93$CCU2_COMB1.FCO
+Info:  0.0  7.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[158] budget 0.000000 ns (22,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_92$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_92$CCU2_COMB0.FCO
+Info:  0.0  7.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_92$CCU2_FCI_INT budget 0.000000 ns (23,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_92$CCU2_COMB1.FCI
+Info:  0.0  7.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_92$CCU2_COMB1.FCO
+Info:  0.0  7.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[160] budget 0.000000 ns (23,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_91$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_91$CCU2_COMB0.FCO
+Info:  0.0  7.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_91$CCU2_FCI_INT budget 0.000000 ns (23,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_91$CCU2_COMB1.FCI
+Info:  0.0  7.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_91$CCU2_COMB1.FCO
+Info:  0.0  7.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[162] budget 0.000000 ns (23,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_90$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_90$CCU2_COMB0.FCO
+Info:  0.0  7.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_90$CCU2_FCI_INT budget 0.000000 ns (23,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_90$CCU2_COMB1.FCI
+Info:  0.0  7.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_90$CCU2_COMB1.FCO
+Info:  0.0  7.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[164] budget 0.000000 ns (23,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_89$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_89$CCU2_COMB0.FCO
+Info:  0.0  7.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_89$CCU2_FCI_INT budget 0.000000 ns (23,29) -> (23,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_89$CCU2_COMB1.FCI
+Info:  0.0  7.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_89$CCU2_COMB1.FCO
+Info:  0.0  7.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[166] budget 0.000000 ns (23,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_88$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_88$CCU2_COMB0.FCO
+Info:  0.0  7.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_88$CCU2_FCI_INT budget 0.000000 ns (24,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_88$CCU2_COMB1.FCI
+Info:  0.0  7.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_88$CCU2_COMB1.FCO
+Info:  0.0  7.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[168] budget 0.000000 ns (24,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_87$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  7.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_87$CCU2_COMB0.FCO
+Info:  0.0  7.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_87$CCU2_FCI_INT budget 0.000000 ns (24,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_87$CCU2_COMB1.FCI
+Info:  0.0  7.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_87$CCU2_COMB1.FCO
+Info:  0.0  7.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[170] budget 0.000000 ns (24,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_85$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_85$CCU2_COMB0.FCO
+Info:  0.0  8.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_85$CCU2_FCI_INT budget 0.000000 ns (24,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_85$CCU2_COMB1.FCI
+Info:  0.0  8.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_85$CCU2_COMB1.FCO
+Info:  0.0  8.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[172] budget 0.000000 ns (24,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_84$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_84$CCU2_COMB0.FCO
+Info:  0.0  8.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_84$CCU2_FCI_INT budget 0.000000 ns (24,29) -> (24,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_84$CCU2_COMB1.FCI
+Info:  0.0  8.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_84$CCU2_COMB1.FCO
+Info:  0.0  8.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[174] budget 0.000000 ns (24,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_83$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_83$CCU2_COMB0.FCO
+Info:  0.0  8.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_83$CCU2_FCI_INT budget 0.000000 ns (25,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_83$CCU2_COMB1.FCI
+Info:  0.0  8.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_83$CCU2_COMB1.FCO
+Info:  0.0  8.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[176] budget 0.000000 ns (25,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_82$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_82$CCU2_COMB0.FCO
+Info:  0.0  8.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_82$CCU2_FCI_INT budget 0.000000 ns (25,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_82$CCU2_COMB1.FCI
+Info:  0.0  8.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_82$CCU2_COMB1.FCO
+Info:  0.0  8.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[178] budget 0.000000 ns (25,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_81$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_81$CCU2_COMB0.FCO
+Info:  0.0  8.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_81$CCU2_FCI_INT budget 0.000000 ns (25,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_81$CCU2_COMB1.FCI
+Info:  0.0  8.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_81$CCU2_COMB1.FCO
+Info:  0.0  8.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[180] budget 0.000000 ns (25,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_80$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_80$CCU2_COMB0.FCO
+Info:  0.0  8.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_80$CCU2_FCI_INT budget 0.000000 ns (25,29) -> (25,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_80$CCU2_COMB1.FCI
+Info:  0.0  8.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_80$CCU2_COMB1.FCO
+Info:  0.0  8.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[182] budget 0.000000 ns (25,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_79$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_79$CCU2_COMB0.FCO
+Info:  0.0  8.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_79$CCU2_FCI_INT budget 0.000000 ns (26,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_79$CCU2_COMB1.FCI
+Info:  0.0  8.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_79$CCU2_COMB1.FCO
+Info:  0.0  8.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[184] budget 0.000000 ns (26,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_78$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_78$CCU2_COMB0.FCO
+Info:  0.0  8.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_78$CCU2_FCI_INT budget 0.000000 ns (26,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_78$CCU2_COMB1.FCI
+Info:  0.0  8.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_78$CCU2_COMB1.FCO
+Info:  0.0  8.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[186] budget 0.000000 ns (26,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_77$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_77$CCU2_COMB0.FCO
+Info:  0.0  8.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_77$CCU2_FCI_INT budget 0.000000 ns (26,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_77$CCU2_COMB1.FCI
+Info:  0.0  8.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_77$CCU2_COMB1.FCO
+Info:  0.0  8.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[188] budget 0.000000 ns (26,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_76$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_76$CCU2_COMB0.FCO
+Info:  0.0  8.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_76$CCU2_FCI_INT budget 0.000000 ns (26,29) -> (26,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_76$CCU2_COMB1.FCI
+Info:  0.0  8.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_76$CCU2_COMB1.FCO
+Info:  0.0  8.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[190] budget 0.000000 ns (26,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_74$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_74$CCU2_COMB0.FCO
+Info:  0.0  8.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_74$CCU2_FCI_INT budget 0.000000 ns (27,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_74$CCU2_COMB1.FCI
+Info:  0.0  8.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_74$CCU2_COMB1.FCO
+Info:  0.0  8.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[192] budget 0.000000 ns (27,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_73$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_73$CCU2_COMB0.FCO
+Info:  0.0  8.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_73$CCU2_FCI_INT budget 0.000000 ns (27,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_73$CCU2_COMB1.FCI
+Info:  0.0  8.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_73$CCU2_COMB1.FCO
+Info:  0.0  8.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[194] budget 0.000000 ns (27,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_72$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_72$CCU2_COMB0.FCO
+Info:  0.0  8.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_72$CCU2_FCI_INT budget 0.000000 ns (27,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_72$CCU2_COMB1.FCI
+Info:  0.0  8.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_72$CCU2_COMB1.FCO
+Info:  0.0  8.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[196] budget 0.000000 ns (27,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_71$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  8.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_71$CCU2_COMB0.FCO
+Info:  0.0  8.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_71$CCU2_FCI_INT budget 0.000000 ns (27,29) -> (27,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_71$CCU2_COMB1.FCI
+Info:  0.0  8.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_71$CCU2_COMB1.FCO
+Info:  0.0  8.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[198] budget 0.000000 ns (27,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_70$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_70$CCU2_COMB0.FCO
+Info:  0.0  9.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_70$CCU2_FCI_INT budget 0.000000 ns (28,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_70$CCU2_COMB1.FCI
+Info:  0.0  9.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_70$CCU2_COMB1.FCO
+Info:  0.0  9.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[200] budget 0.000000 ns (28,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_69$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_69$CCU2_COMB0.FCO
+Info:  0.0  9.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_69$CCU2_FCI_INT budget 0.000000 ns (28,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_69$CCU2_COMB1.FCI
+Info:  0.0  9.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_69$CCU2_COMB1.FCO
+Info:  0.0  9.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[202] budget 0.000000 ns (28,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_68$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_68$CCU2_COMB0.FCO
+Info:  0.0  9.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_68$CCU2_FCI_INT budget 0.000000 ns (28,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_68$CCU2_COMB1.FCI
+Info:  0.0  9.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_68$CCU2_COMB1.FCO
+Info:  0.0  9.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[204] budget 0.000000 ns (28,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_67$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_67$CCU2_COMB0.FCO
+Info:  0.0  9.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_67$CCU2_FCI_INT budget 0.000000 ns (28,29) -> (28,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_67$CCU2_COMB1.FCI
+Info:  0.0  9.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_67$CCU2_COMB1.FCO
+Info:  0.0  9.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[206] budget 0.000000 ns (28,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_66$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_66$CCU2_COMB0.FCO
+Info:  0.0  9.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_66$CCU2_FCI_INT budget 0.000000 ns (29,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_66$CCU2_COMB1.FCI
+Info:  0.0  9.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_66$CCU2_COMB1.FCO
+Info:  0.0  9.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[208] budget 0.000000 ns (29,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_65$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_65$CCU2_COMB0.FCO
+Info:  0.0  9.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_65$CCU2_FCI_INT budget 0.000000 ns (29,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_65$CCU2_COMB1.FCI
+Info:  0.0  9.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_65$CCU2_COMB1.FCO
+Info:  0.0  9.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[210] budget 0.000000 ns (29,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_63$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_63$CCU2_COMB0.FCO
+Info:  0.0  9.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_63$CCU2_FCI_INT budget 0.000000 ns (29,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_63$CCU2_COMB1.FCI
+Info:  0.0  9.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_63$CCU2_COMB1.FCO
+Info:  0.0  9.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[212] budget 0.000000 ns (29,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_62$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_62$CCU2_COMB0.FCO
+Info:  0.0  9.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_62$CCU2_FCI_INT budget 0.000000 ns (29,29) -> (29,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_62$CCU2_COMB1.FCI
+Info:  0.0  9.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_62$CCU2_COMB1.FCO
+Info:  0.0  9.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[214] budget 0.000000 ns (29,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_61$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_61$CCU2_COMB0.FCO
+Info:  0.0  9.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_61$CCU2_FCI_INT budget 0.000000 ns (30,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_61$CCU2_COMB1.FCI
+Info:  0.0  9.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_61$CCU2_COMB1.FCO
+Info:  0.0  9.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[216] budget 0.000000 ns (30,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_60$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_60$CCU2_COMB0.FCO
+Info:  0.0  9.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_60$CCU2_FCI_INT budget 0.000000 ns (30,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_60$CCU2_COMB1.FCI
+Info:  0.0  9.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_60$CCU2_COMB1.FCO
+Info:  0.0  9.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[218] budget 0.000000 ns (30,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_59$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_59$CCU2_COMB0.FCO
+Info:  0.0  9.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_59$CCU2_FCI_INT budget 0.000000 ns (30,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_59$CCU2_COMB1.FCI
+Info:  0.0  9.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_59$CCU2_COMB1.FCO
+Info:  0.0  9.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[220] budget 0.000000 ns (30,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_58$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_58$CCU2_COMB0.FCO
+Info:  0.0  9.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_58$CCU2_FCI_INT budget 0.000000 ns (30,29) -> (30,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_58$CCU2_COMB1.FCI
+Info:  0.0  9.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_58$CCU2_COMB1.FCO
+Info:  0.0  9.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[222] budget 0.000000 ns (30,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_57$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_57$CCU2_COMB0.FCO
+Info:  0.0  9.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_57$CCU2_FCI_INT budget 0.000000 ns (31,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_57$CCU2_COMB1.FCI
+Info:  0.0  9.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_57$CCU2_COMB1.FCO
+Info:  0.0  9.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[224] budget 0.000000 ns (31,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_56$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  9.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_56$CCU2_COMB0.FCO
+Info:  0.0  9.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_56$CCU2_FCI_INT budget 0.000000 ns (31,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_56$CCU2_COMB1.FCI
+Info:  0.0  9.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_56$CCU2_COMB1.FCO
+Info:  0.0  9.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[226] budget 0.000000 ns (31,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_55$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_55$CCU2_COMB0.FCO
+Info:  0.0 10.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_55$CCU2_FCI_INT budget 0.000000 ns (31,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_55$CCU2_COMB1.FCI
+Info:  0.0 10.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_55$CCU2_COMB1.FCO
+Info:  0.0 10.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[228] budget 0.000000 ns (31,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_54$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_54$CCU2_COMB0.FCO
+Info:  0.0 10.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_54$CCU2_FCI_INT budget 0.000000 ns (31,29) -> (31,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_54$CCU2_COMB1.FCI
+Info:  0.0 10.0  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_54$CCU2_COMB1.FCO
+Info:  0.0 10.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[230] budget 0.000000 ns (31,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_52$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_52$CCU2_COMB0.FCO
+Info:  0.0 10.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_52$CCU2_FCI_INT budget 0.000000 ns (32,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_52$CCU2_COMB1.FCI
+Info:  0.0 10.1  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_52$CCU2_COMB1.FCO
+Info:  0.0 10.1    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[232] budget 0.000000 ns (32,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_51$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_51$CCU2_COMB0.FCO
+Info:  0.0 10.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_51$CCU2_FCI_INT budget 0.000000 ns (32,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_51$CCU2_COMB1.FCI
+Info:  0.0 10.2  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_51$CCU2_COMB1.FCO
+Info:  0.0 10.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[234] budget 0.000000 ns (32,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_50$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_50$CCU2_COMB0.FCO
+Info:  0.0 10.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_50$CCU2_FCI_INT budget 0.000000 ns (32,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_50$CCU2_COMB1.FCI
+Info:  0.0 10.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_50$CCU2_COMB1.FCO
+Info:  0.0 10.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[236] budget 0.000000 ns (32,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_49$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_49$CCU2_COMB0.FCO
+Info:  0.0 10.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_49$CCU2_FCI_INT budget 0.000000 ns (32,29) -> (32,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_49$CCU2_COMB1.FCI
+Info:  0.0 10.3  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_49$CCU2_COMB1.FCO
+Info:  0.0 10.3    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[238] budget 0.000000 ns (32,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_48$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_48$CCU2_COMB0.FCO
+Info:  0.0 10.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_48$CCU2_FCI_INT budget 0.000000 ns (33,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_48$CCU2_COMB1.FCI
+Info:  0.0 10.4  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_48$CCU2_COMB1.FCO
+Info:  0.0 10.4    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[240] budget 0.000000 ns (33,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_47$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_47$CCU2_COMB0.FCO
+Info:  0.0 10.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_47$CCU2_FCI_INT budget 0.000000 ns (33,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_47$CCU2_COMB1.FCI
+Info:  0.0 10.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_47$CCU2_COMB1.FCO
+Info:  0.0 10.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[242] budget 0.000000 ns (33,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_46$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_46$CCU2_COMB0.FCO
+Info:  0.0 10.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_46$CCU2_FCI_INT budget 0.000000 ns (33,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_46$CCU2_COMB1.FCI
+Info:  0.0 10.5  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_46$CCU2_COMB1.FCO
+Info:  0.0 10.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[244] budget 0.000000 ns (33,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_45$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_45$CCU2_COMB0.FCO
+Info:  0.0 10.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_45$CCU2_FCI_INT budget 0.000000 ns (33,29) -> (33,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_45$CCU2_COMB1.FCI
+Info:  0.0 10.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_45$CCU2_COMB1.FCO
+Info:  0.0 10.6    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[246] budget 0.000000 ns (33,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_44$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_44$CCU2_COMB0.FCO
+Info:  0.0 10.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_44$CCU2_FCI_INT budget 0.000000 ns (34,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_44$CCU2_COMB1.FCI
+Info:  0.0 10.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_44$CCU2_COMB1.FCO
+Info:  0.0 10.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[248] budget 0.000000 ns (34,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_43$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_43$CCU2_COMB0.FCO
+Info:  0.0 10.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_43$CCU2_FCI_INT budget 0.000000 ns (34,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_43$CCU2_COMB1.FCI
+Info:  0.0 10.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_43$CCU2_COMB1.FCO
+Info:  0.0 10.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[250] budget 0.000000 ns (34,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_41$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_41$CCU2_COMB0.FCO
+Info:  0.0 10.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_41$CCU2_FCI_INT budget 0.000000 ns (34,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_41$CCU2_COMB1.FCI
+Info:  0.0 10.8  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_41$CCU2_COMB1.FCO
+Info:  0.0 10.8    Net u.result_LUT4_Z_C_CCU2C_S0_COUT[252] budget 0.000000 ns (34,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_ALUT_LUT4_Z_B_CCU2C_S1_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:3.13-3.56
+Info:                  rtl/field_sub.v:19.20-19.33
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1 10.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_ALUT_LUT4_Z_B_CCU2C_S1_1$CCU2_COMB0.FCO
+Info:  0.0 10.9    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_ALUT_LUT4_Z_B_CCU2C_S1_1$CCU2_FCI_INT budget 0.000000 ns (34,29) -> (34,29)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_ALUT_LUT4_Z_B_CCU2C_S1_1$CCU2_COMB1.FCI
+Info:  0.0 10.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_ALUT_LUT4_Z_B_CCU2C_S1_1$CCU2_COMB1.FCO
+Info:  0.0 10.9    Net $nextpnr_CCU2C_1$CIN budget 0.000000 ns (34,29) -> (35,29)
+Info:                Sink $nextpnr_CCU2C_1$CCU2_COMB0.FCI
+Info:  0.4 11.3  Source $nextpnr_CCU2C_1$CCU2_COMB0.F
+Info:  1.9 13.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_ALUT_LUT4_Z_B_CCU2C_S1_1_COUT[6] budget 2.695000 ns (35,29) -> (20,24)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_S1_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.3 13.5  Source u.result_LUT4_Z_C_CCU2C_S0_S1_L6MUX21_Z_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  2.0 15.5    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_100_S0[3] budget 2.695000 ns (20,24) -> (4,21)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_2_ALUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 15.7  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_2_ALUT_LUT4_Z.F
+Info:  0.0 15.7    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_2_ALUT budget 1.796000 ns (4,21) -> (4,21)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_2_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:133.22-133.24
+Info:  0.2 15.9  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_2_BLUT_LUT4_Z.OFX
+Info:  0.3 16.2    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z[1] budget 1.796000 ns (4,21) -> (4,21)
+Info:                Sink out_TRELLIS_FF_Q_220.M
+Info:  0.0 16.2  Setup out_TRELLIS_FF_Q_220.M
+Info: 11.0 ns logic, 5.2 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk$TRELLIS_IO_IN':
+Info: curr total
+Info:  0.0  0.0  Source load$tr_io.O
+Info:  7.3  7.3    Net load$TRELLIS_IO_IN budget 9.872000 ns (126,26) -> (10,24)
+Info:                Sink u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_34_S0_LUT4_B_Z_PFUMX_ALUT_BLUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.3  7.6  Source u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_34_S0_LUT4_B_Z_PFUMX_ALUT_BLUT_LUT4_Z.OFX
+Info:  0.5  8.0    Net u.result_LUT4_Z_C_CCU2C_S0_COUT_CCU2C_COUT_S0_LUT4_B_Z_PFUMX_ALUT_Z[36] budget 1.796000 ns (10,24) -> (10,24)
+Info:                Sink out_TRELLIS_FF_Q_185.M
+Info:  0.0  8.0  Setup out_TRELLIS_FF_Q_185.M
+Info: 0.3 ns logic, 7.8 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk$TRELLIS_IO_IN' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source so_TRELLIS_FF_Q.Q
+Info:  1.8  2.3    Net so$TRELLIS_IO_OUT budget 19.475000 ns (18,26) -> (0,26)
+Info:                Sink so$tr_io.I
+Info:                Defined in:
+Info:                  synth/out/field_sub_top.v:1.72-1.74
+Info: 0.5 ns logic, 1.8 ns routing
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 61.64 MHz (PASS at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 8.01 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 2.32 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 6 endpoint(s)
+Info:          + represents [1,6) endpoint(s)
+Info: [  3777,   4541) |*****************+
+Info: [  4541,   5305) |*********************+
+Info: [  5305,   6069) |+
+Info: [  6069,   6833) | 
+Info: [  6833,   7597) | 
+Info: [  7597,   8361) | 
+Info: [  8361,   9125) | 
+Info: [  9125,   9889) | 
+Info: [  9889,  10653) | 
+Info: [ 10653,  11417) | 
+Info: [ 11417,  12181) |*+
+Info: [ 12181,  12945) |*****************+
+Info: [ 12945,  13709) |****************+
+Info: [ 13709,  14473) |****+
+Info: [ 14473,  15237) | 
+Info: [ 15237,  16001) | 
+Info: [ 16001,  16765) | 
+Info: [ 16765,  17529) |+
+Info: [ 17529,  18293) |******************+
+Info: [ 18293,  19057) |************************************************************ 
+
+Info: Program finished normally.
