@@ -10,7 +10,7 @@
   "static_custom_instruction_sites": 5,
   "message_length_example": 2,
   "dynamic_custom_instructions": 15,
-  "dynamic_standard_instructions": 68,
-  "dynamic_total_instructions": 83,
+  "dynamic_standard_instructions": 76,
+  "dynamic_total_instructions": 91,
   "instruction_count_method": "Calculated from optimized disassembly loop structure; not hardware execution measurement."
 }
