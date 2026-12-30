@@ -6,7 +6,10 @@ module poseidon2_rv64_decoder #(
     input wire rst_n,
 
     input wire instr_valid,
+    // rs1/rs2 index bits are read by the CPU register file, not here
+    /* verilator lint_off UNUSEDSIGNAL */
     input wire [31:0] instruction,
+    /* verilator lint_on UNUSEDSIGNAL */
 
     input wire [63:0] rs1_data,
     input wire [63:0] rs2_data,

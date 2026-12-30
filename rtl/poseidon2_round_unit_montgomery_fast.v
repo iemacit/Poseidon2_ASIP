@@ -35,7 +35,10 @@ module poseidon2_round_unit_montgomery_fast (
     wire [253:0] internal0, internal1, internal2;
 
     wire sbox_done0, sbox_done1, sbox_done2;
+    // completion is tracked with done
+    /* verilator lint_off UNUSEDSIGNAL */
     wire sbox_busy0, sbox_busy1, sbox_busy2;
+    /* verilator lint_on UNUSEDSIGNAL */
 
     wire sbox_start0, sbox_start1, sbox_start2;
 

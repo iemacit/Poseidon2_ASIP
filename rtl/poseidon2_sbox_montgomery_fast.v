@@ -39,7 +39,10 @@ module poseidon2_sbox_montgomery_fast (
 
     wire [253:0] mul_result;
     reg mul_start;
+    // completion is tracked with done
+    /* verilator lint_off UNUSEDSIGNAL */
     wire mul_busy;
+    /* verilator lint_on UNUSEDSIGNAL */
     wire mul_done;
 
     // Yeni hýzlý Montgomery çarpýcýsý

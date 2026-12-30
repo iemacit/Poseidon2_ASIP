@@ -12,7 +12,10 @@ module field_add (
     assign sum = {1'b0, a} + {1'b0, b};
     assign modulus_extended = {1'b0, P};
 
+    // carry bit is zero after reduction
+    /* verilator lint_off UNUSEDSIGNAL */
     wire [254:0] reduced;
+    /* verilator lint_on UNUSEDSIGNAL */
     assign reduced = sum - modulus_extended;
 
     assign result = (sum >= modulus_extended)

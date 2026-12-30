@@ -9,7 +9,10 @@ module poseidon2_rv64_accelerator #(
     input wire cmd_valid,
     input wire [2:0] cmd,
     input wire [63:0] rs1_data,
+    // only rs2[9:0] is defined by P2LOAD
+    /* verilator lint_off UNUSEDSIGNAL */
     input wire [63:0] rs2_data,
+    /* verilator lint_on UNUSEDSIGNAL */
 
     output reg cmd_ready,
     output reg [63:0] rd_data,
@@ -36,11 +39,12 @@ module poseidon2_rv64_accelerator #(
     reg operation_done;
 
     wire [253:0] hash_result;
+    // completion is tracked with done
+    /* verilator lint_off UNUSEDSIGNAL */
     wire sponge_busy;
+    /* verilator lint_on UNUSEDSIGNAL */
     wire sponge_done;
-
-    integer element_index;
-    integer chunk_index;
+
 
     assign busy = active;
     assign done = operation_done;
@@ -72,6 +76,9 @@ module poseidon2_rv64_accelerator #(
         .busy(sponge_busy),
         .done(sponge_done)
     );
+
+    wire [31:0] element_index = {24'd0, rs2_data[7:0]};
+    wire [31:0] chunk_index = {30'd0, rs2_data[9:8]};
 
     // RV64 command execution
     always @(posedge clk or negedge rst_n) begin
@@ -105,8 +112,8 @@ module poseidon2_rv64_accelerator #(
                     // rs2_data[9:8] = chunk index
 
                     P2LOAD: begin
-                        element_index = {24'd0, rs2_data[7:0]};
-                        chunk_index = {30'd0, rs2_data[9:8]};
+                        
+                        
 
                         if (element_index < MAX_MSG_ELEMENTS) begin
 

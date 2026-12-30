@@ -52,7 +52,10 @@ module field_mul_montgomery_fast (
 
     assign shifted_result2 = corrected_result2 >> 1;
 
+    // upper bits are zero after reduction
+    /* verilator lint_off UNUSEDSIGNAL */
     wire [257:0] reduced_result = shifted_result2 - P_EXT;
+    /* verilator lint_on UNUSEDSIGNAL */
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin

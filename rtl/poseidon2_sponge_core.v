@@ -45,7 +45,10 @@ module poseidon2_sponge_core #(
     wire [253:0] perm_out1;
     wire [253:0] perm_out2;
 
+    // completion is tracked with done
+    /* verilator lint_off UNUSEDSIGNAL */
     wire permutation_busy;
+    /* verilator lint_on UNUSEDSIGNAL */
     wire permutation_done;
 
     integer element0_index;

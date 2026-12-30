@@ -31,7 +31,10 @@ module poseidon2_iterative_core_montgomery_fast (
     wire [253:0] next0, next1, next2;
 
     wire is_partial;
+    // completion is tracked with done
+    /* verilator lint_off UNUSEDSIGNAL */
     wire round_busy;
+    /* verilator lint_on UNUSEDSIGNAL */
     wire round_done;
     wire round_start;
 
