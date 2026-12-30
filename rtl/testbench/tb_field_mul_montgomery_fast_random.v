@@ -2,6 +2,8 @@
 
 module tb_field_mul_montgomery_fast_random;
 
+    localparam integer TOTAL_TESTS = 10000;
+
     reg clk;
     reg rst_n;
     reg start;
@@ -13,10 +15,11 @@ module tb_field_mul_montgomery_fast_random;
     wire busy;
     wire done;
 
-    reg [255:0] vectors [0:299];
+    reg [255:0] vectors [0:TOTAL_TESTS*3-1];
 
     integer i;
     integer errors;
+    integer passed;
     integer timeout_count;
     integer total_cycles;
 
@@ -40,6 +43,7 @@ module tb_field_mul_montgomery_fast_random;
         a = 0;
         b = 0;
         errors = 0;
+        passed = 0;
         total_cycles = 0;
 
         $readmemh("rtl/testbench/montgomery_vectors.hex", vectors);
@@ -47,8 +51,7 @@ module tb_field_mul_montgomery_fast_random;
         repeat (3) @(negedge clk);
         rst_n = 1;
 
-        for (i = 0; i < 100; i = i + 1) begin
-
+        for (i = 0; i < TOTAL_TESTS; i = i + 1) begin
             @(negedge clk);
             a = vectors[i*3][253:0];
             b = vectors[i*3+1][253:0];
@@ -76,20 +79,21 @@ module tb_field_mul_montgomery_fast_random;
                 errors = errors + 1;
             end
             else begin
-                $display("Test %0d passed!", i + 1);
+                passed = passed + 1;
             end
         end
 
         $display("--------------------------------");
-        $display("Total tests: 100");
-        $display("Passed: %0d", 100-errors);
+        $display("Total tests: %0d", TOTAL_TESTS);
+        $display("Passed: %0d", passed);
         $display("Failed: %0d", errors);
+        $display("Busy clock cycles: %0d", total_cycles);
         $display("--------------------------------");
 
         if (errors == 0)
-            $display("All 100 FAST Montgomery tests passed!");
+            $display("SUCCESS: ALL %0d FAST MONTGOMERY TESTS PASSED!", TOTAL_TESTS);
         else
-            $display("FAST Montgomery tests FAILED!");
+            $display("ERROR: FAST MONTGOMERY TESTS FAILED!");
 
         $finish;
     end
